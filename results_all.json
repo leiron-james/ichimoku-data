@@ -1,7 +1,7 @@
 {
   "meta": {
     "run_date": "2027-01-01",
-    "run_utc": "2027-01-01T00:54:54Z"
+    "run_utc": "2027-01-01T20:12:48Z"
   },
   "signals": [
     {
@@ -2205,8 +2205,8 @@
     "ACN": {
       "cons": "Buy",
       "sb": 0,
-      "buy": 36,
-      "hold": 17,
+      "buy": 35,
+      "hold": 18,
       "sell": 1,
       "pt_avg": 243.28,
       "pt_median": 247.5,
@@ -2216,8 +2216,8 @@
     "AMZN": {
       "cons": "Buy",
       "sb": 0,
-      "buy": 86,
-      "hold": 9,
+      "buy": 85,
+      "hold": 10,
       "sell": 1,
       "pt_avg": 328.52,
       "pt_median": 329,
@@ -3037,139 +3037,139 @@
   ],
   "news": [
     {
-      "sym": "NVDA",
-      "title": "Nvidia (NVDA) Registers a Bigger Fall Than the Market: Important Facts to Note",
-      "site": "zacks.com",
-      "published": "2026-12-31 18:46:14",
-      "url": "https://www.zacks.com/stock/news/3053696/nvidia-nvda-registers-a-bigger-fall-than-the-market-important-facts-to-note?cid=CS-STOCKNEWSAPI-FT-fundamental_analysis|yseop_template_6-3053696"
+      "sym": "GOOG",
+      "title": "Oracle vs. Alphabet: Which Is the Better AI Cloud Stock to Own for the Next 3 Years?",
+      "site": "fool.com",
+      "published": "2027-01-01 14:00:03",
+      "url": "https://www.fool.com/investing/2027/01/01/oracle-vs-alphabet-which-is-the-better-ai-cloud-stock-to-own-for-the-next-3-years/"
     },
     {
-      "sym": "NVDA",
-      "title": "SpaceX Is Reportedly Nvidia's Biggest Customer. Is That Good News or Bad News for SpaceX Stock?",
-      "site": "fool.com",
-      "published": "2026-12-31 18:45:01",
-      "url": "https://www.fool.com/investing/2026/12/31/spacex-is-reportedly-nvidias-biggest-customer-is-that-good-news-or-bad-news-for-spacex-stock/"
-    },
-    {
-      "sym": "NVDA",
-      "title": "Prediction: Nvidia Stock Will Trade at This Price by the End of 2027",
-      "site": "fool.com",
-      "published": "2026-12-31 17:33:01",
-      "url": "https://www.fool.com/investing/2026/12/31/prediction-nvidia-stock-will-trade-at-this-price-by-the-end-of-2027/"
-    },
-    {
-      "sym": "NVDA",
-      "title": "Stock Market Today, Dec. 31: Nvidia Ends 2026 Down Amid AI Chip Probe Fallout",
-      "site": "fool.com",
-      "published": "2026-12-31 17:19:21",
-      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/31/stock-market-today-dec-31-nvidia-ends-2026-down-amid-ai-chip-probe-fallout/"
-    },
-    {
-      "sym": "NVDA",
-      "title": "3 Tech Giants to Buy in January and Hold for 20 Years",
-      "site": "fool.com",
-      "published": "2026-12-31 17:16:02",
-      "url": "https://www.fool.com/investing/2026/12/31/3-tech-giants-to-buy-in-january-and-hold-for-20-years/"
+      "sym": "FDS",
+      "title": "Quality Cash Flow Formula - A Promising Start",
+      "site": "seekingalpha.com",
+      "published": "2027-01-01 13:51:15",
+      "url": "https://seekingalpha.com/article/4981450-quality-cash-flow-formula-a-promising-start"
     },
     {
       "sym": "GOOG",
-      "title": "3 Tech Giants to Buy in January and Hold for 20 Years",
-      "site": "fool.com",
-      "published": "2026-12-31 17:16:02",
-      "url": "https://www.fool.com/investing/2026/12/31/3-tech-giants-to-buy-in-january-and-hold-for-20-years/"
+      "title": "New York's AI safety law takes effect, requiring developers to report critical incidents within 72 hours",
+      "site": "nypost.com",
+      "published": "2027-01-01 13:32:04",
+      "url": "https://nypost.com/2027/01/01/business/new-yorks-ai-safety-law-takes-effect-requiring-developers-to-report-critical-incidents-within-72-hours/"
     },
     {
-      "sym": "AMZN",
-      "title": "3 Tech Giants to Buy in January and Hold for 20 Years",
-      "site": "fool.com",
-      "published": "2026-12-31 17:16:02",
-      "url": "https://www.fool.com/investing/2026/12/31/3-tech-giants-to-buy-in-january-and-hold-for-20-years/"
+      "sym": "GOOG",
+      "title": "Billionaire Chris Hohn Has $4.9 Billion Invested in These 2 Railroad Stocks, More Than His Entire Google Stake",
+      "site": "247wallst.com",
+      "published": "2027-01-01 13:27:01",
+      "url": "https://247wallst.com/investing/2027/01/01/billionaire-chris-hohn-has-4-9-billion-invested-in-these-2-railroad-stocks-more-than-his-entire-google-stake/"
     },
     {
-      "sym": "AMZN",
-      "title": "Johnson: AMZN is the Real Winner of the AI Wars",
-      "site": "youtube.com",
-      "published": "2026-12-31 17:00:12",
-      "url": "https://www.youtube.com/watch?v=P4-uIUQDiB0"
+      "sym": "AAPL",
+      "title": "Everyone Is Chasing Flashy AI While Apple Collects a Toll on Two Billion Devices\u2014I'm Still Buying",
+      "site": "247wallst.com",
+      "published": "2027-01-01 12:45:43",
+      "url": "https://247wallst.com/investing/2027/01/01/everyone-is-chasing-flashy-ai-while-apple-collects-a-toll-on-two-billion-devices-im-still-buying/"
+    },
+    {
+      "sym": "NVDA",
+      "title": "Trump's Best Big Stock Buy of 2026 Nearly Tripled",
+      "site": "247wallst.com",
+      "published": "2027-01-01 12:43:49",
+      "url": "https://247wallst.com/investing/2027/01/01/trumps-best-big-stock-buy-of-2026-nearly-tripled/"
+    },
+    {
+      "sym": "NVDA",
+      "title": "\u2018NVIDIA Is Rigorous About Consistent Pricing,' Says Elon Musk. NVDA Sank 27% in 2026.",
+      "site": "247wallst.com",
+      "published": "2027-01-01 12:05:45",
+      "url": "https://247wallst.com/investing/2027/01/01/nvidia-is-rigorous-about-consistent-pricing-says-elon-musk-nvda-sank-27-in-2026-heres-what-it-means-for-a-64-year-old-with-200000-in-nvidia/"
     },
     {
       "sym": "NOW",
-      "title": "ServiceNow, Inc. (NOW) Investors: February 11, 2027, Filing Deadline in Securities Fraud Class Action - Contact Kessler Topaz Meltzer & Check, LLP",
-      "site": "prnewswire.com",
-      "published": "2026-12-31 16:59:00",
-      "url": "https://www.prnewswire.com/news-releases/servicenow-inc-now-investors-february-11-2027-filing-deadline-in-securities-fraud-class-action---contact-kessler-topaz-meltzer--check-llp-302976079.html"
+      "title": "Wall Street Sees 84% Upside in ServiceNow, One of 2026's Worst Stocks",
+      "site": "247wallst.com",
+      "published": "2027-01-01 11:57:18",
+      "url": "https://247wallst.com/investing/2027/01/01/wall-street-sees-84-upside-in-servicenow-one-of-2026s-worst-stocks/"
     },
     {
       "sym": "GOOG",
-      "title": "CES 2027: AI Robots, Waymo and the Next Wave of Innovation",
-      "site": "youtube.com",
-      "published": "2026-12-31 16:30:31",
-      "url": "https://www.youtube.com/watch?v=4vVdURahQH4"
-    },
-    {
-      "sym": "AMZN",
-      "title": "Billionaire Chase Coleman's Fund Cut Its Stake in One Amazon Rival by 43% and Increased Another by Nearly 60%",
-      "site": "247wallst.com",
-      "published": "2026-12-31 16:24:29",
-      "url": "https://247wallst.com/investing/2026/12/31/billionaire-chase-colemans-fund-cut-its-stake-in-one-amazon-rival-by-43-and-increased-another-by-nearly-60/"
-    },
-    {
-      "sym": "COPX",
-      "title": "Trump Announces 15% Tariff on Refined Copper",
-      "site": "youtube.com",
-      "published": "2026-12-31 16:23:41",
-      "url": "https://www.youtube.com/watch?v=sHh9t2X_7rU"
-    },
-    {
-      "sym": "NVDA",
-      "title": "NVIDIA & D-Wave: 2 Explosive Tech Stocks to Buy in 2027",
-      "site": "zacks.com",
-      "published": "2026-12-31 16:06:07",
-      "url": "https://www.zacks.com/stock/news/3053680/nvidia-d-wave-2-explosive-tech-stocks-to-buy-in-2027?cid=CS-STOCKNEWSAPI-FT-analyst_blog|investment_ideas-3053680"
-    },
-    {
-      "sym": "UBER",
-      "title": "Coupang vs. Uber Technologies: Which Stock Is a Better Buy for 2027?",
+      "title": "Britain's Warren Buffett, Chris Hohn, Holds Just 12 Stocks in The Children's Investment Fund. Here Are the Most Interesting Ones.",
       "site": "fool.com",
-      "published": "2026-12-31 16:00:02",
-      "url": "https://www.fool.com/coverage/better-buy/2026/12/31/coupang-vs-uber-technologies-which-stock-is-a-better-buy-for-2027/"
+      "published": "2027-01-01 11:15:02",
+      "url": "https://www.fool.com/investing/2027/01/01/britains-warren-buffett-chris-hohn-holds-just-12-stocks-in-the-childrens-investment-fund-here-are-the-most-interesting-ones/"
+    },
+    {
+      "sym": "GOOG",
+      "title": "I'm Picking the Best Stock in Every Sector for 2027. Here's My Top Communications Services Stock.",
+      "site": "fool.com",
+      "published": "2027-01-01 11:15:02",
+      "url": "https://www.fool.com/investing/2027/01/01/i-m-picking-the-best-stock-in-every-sector-for-2027-here-s-my-top-communications-services-stock/"
     },
     {
       "sym": "NVDA",
-      "title": "Nvidia's stock is having its worst year since 2022 \u2014 why analysts are betting on a big 2027 comeback",
-      "site": "marketwatch.com",
-      "published": "2026-12-31 15:35:00",
-      "url": "https://www.marketwatch.com/story/nvidias-stock-is-having-its-worst-year-since-2022-why-analysts-are-betting-on-a-big-2027-comeback-74e95c28"
+      "title": "Elon Musk Just Delivered Fantastic News for Nvidia Stock Investors",
+      "site": "fool.com",
+      "published": "2027-01-01 11:00:03",
+      "url": "https://www.fool.com/investing/2027/01/01/elon-musk-just-delivered-fantastic-news-for-nvidia-stock-investors/"
+    },
+    {
+      "sym": "NOW",
+      "title": "ServiceNow (NOW) Faces Securities Class Action Amid Surprise cRPO Sequential Growth Slowdown, $42 Billion Market Value Erased - Hagens Berman",
+      "site": "gurufocus.com",
+      "published": "2027-01-01 11:00:00",
+      "url": "https://www.gurufocus.com/news/9278053/servicenow-now-faces-securities-class-action-amid-surprise-crpo-sequential-growth-slowdown-42-billion-market-value-erased-hagens-berman"
+    },
+    {
+      "sym": "NVDA",
+      "title": "This 1 Power Stock Has Beaten Nvidia Since 2021 and Just Had Its 8th Straight Up Year",
+      "site": "247wallst.com",
+      "published": "2027-01-01 10:57:51",
+      "url": "https://247wallst.com/investing/2027/01/01/this-1-power-stock-has-beaten-nvidia-since-2021-and-just-had-its-8th-straight-up-year/"
+    },
+    {
+      "sym": "MRVL",
+      "title": "EXCLUSIVE: AI Boom Faces a Political Reality Check in 2027: One Strategist Says \u2018Fake News,' Another Warns of Economic Fallout",
+      "site": "benzinga.com",
+      "published": "2027-01-01 10:30:06",
+      "url": "https://www.benzinga.com/markets/market-summary/26/01/64548033/exclusive-ai-boom-faces-a-political-reality-check-in-2027-one-strategist-says-fake-news-another-warns-of-economic-fallout"
+    },
+    {
+      "sym": "AAPL",
+      "title": "Apple Stock Is Beating the S&P 500 by 12 Points Since Tim Cook Stepped Down",
+      "site": "247wallst.com",
+      "published": "2027-01-01 10:12:44",
+      "url": "https://247wallst.com/investing/2027/01/01/apple-stock-is-beating-the-sp-500-by-12-points-since-tim-cook-stepped-down/"
     }
   ],
   "market": {
     "^GSPC": {
-      "price": 7267.37,
-      "chg": -64.07,
-      "chgPct": -0.87391,
+      "price": 7265.61,
+      "chg": -65.83,
+      "chgPct": -0.89791,
       "dayLow": 7217.92,
       "dayHigh": 7322.6
     },
     "^IXIC": {
-      "price": 24493.1679,
-      "chg": -236.6501,
+      "price": 24493.168,
+      "chg": -236.65,
       "chgPct": -0.95694,
       "dayLow": 24283.197,
       "dayHigh": 24704.324
     },
     "^GSPTSE": {
-      "price": 35168.73,
-      "chg": -150.14,
-      "chgPct": -0.4251,
+      "price": 35173.12,
+      "chg": -145.78,
+      "chgPct": -0.41275,
       "dayLow": 35051.43,
       "dayHigh": 35427
     },
     "BTCUSD": {
-      "price": 49178.26,
-      "chg": -762.9,
-      "chgPct": -1.5276,
-      "dayLow": 49022.457,
-      "dayHigh": 51566.57
+      "price": 49010.44,
+      "chg": -311.998,
+      "chgPct": -0.63257,
+      "dayLow": 48735.49,
+      "dayHigh": 49581.598
     },
     "USDCAD": {
       "price": 1.4464,
@@ -3194,888 +3194,142 @@
     }
   },
   "insider": {
-    "PYPL": [
+    "NVDA": [
       {
-        "sym": "PYPL",
-        "name": "Kereere Suzan",
-        "role": "Pres., Payment Serv. & Crypto",
+        "sym": "NVDA",
+        "name": "Teter Timothy S.",
+        "role": "EVP, General Counsel and Sec",
         "type": "sale",
-        "shares": 3378,
-        "price": 57.9871,
-        "total": 195880,
-        "pct": 9.8,
-        "date": "2026-12-03"
-      },
-      {
-        "sym": "PYPL",
-        "name": "Natali Chris",
-        "role": "SVP, Chief Accounting Officer",
-        "type": "sale",
-        "shares": 424,
-        "price": 57.58,
-        "total": 24414,
-        "pct": 9.6,
-        "date": "2026-12-03"
-      },
-      {
-        "sym": "PYPL",
-        "name": "Keller Frank",
-        "role": "Pres., Checkout Sol. & PayPal",
-        "type": "sale",
-        "shares": 4612,
-        "price": 57.636,
-        "total": 265817,
-        "pct": 10.0,
-        "date": "2026-12-03"
-      }
-    ],
-    "ZONE": [
-      {
-        "sym": "ZONE",
-        "name": "Hassen Tyler Lewis",
-        "role": "Chief Executive Officer",
-        "type": "purchase",
-        "shares": 500000,
-        "price": 0.1103,
-        "total": 55150,
-        "pct": 11.1,
-        "date": "2026-10-16"
-      },
-      {
-        "sym": "ZONE",
-        "name": "Hassen Tyler Lewis",
-        "role": "Chief Executive Officer",
-        "type": "purchase",
-        "shares": 750000,
-        "price": 0.1136,
-        "total": 85200,
-        "pct": 18.8,
-        "date": "2026-10-14"
-      },
-      {
-        "sym": "ZONE",
-        "name": "Hassen Tyler Lewis",
-        "role": "Chief Executive Officer",
-        "type": "purchase",
-        "shares": 1250000,
-        "price": 0.1164,
-        "total": 146075,
-        "pct": 30.8,
-        "date": "2026-10-13"
-      }
-    ],
-    "NOW": [
-      {
-        "sym": "NOW",
-        "name": "Canney Jacqueline P",
-        "role": "Chief People & AI Enblmt. Off.",
-        "type": "sale",
-        "shares": 474,
-        "price": 93.0,
-        "total": 44082,
-        "pct": 1.6,
-        "date": "2026-11-18"
-      }
-    ],
-    "HOOD": [
-      {
-        "sym": "HOOD",
-        "name": "Bazzano Dara",
-        "role": "Chief Accounting Officer",
-        "type": "sale",
-        "shares": 1214,
-        "price": 70.0,
-        "total": 84980,
-        "pct": 34.0,
-        "date": "2026-12-17"
-      },
-      {
-        "sym": "HOOD",
-        "name": "Bhatt Baiju",
-        "role": "director",
-        "type": "conversion+sell",
-        "shares": 72255,
-        "price": 67.1048,
-        "total": 4878806,
-        "pct": 43.8,
-        "date": "2026-12-11"
-      },
-      {
-        "sym": "HOOD",
-        "name": "Malka Meyer",
-        "role": "director",
-        "type": "purchase",
-        "shares": 222000,
-        "price": 67.3053,
-        "total": 14941777,
-        "pct": 5.1,
-        "date": "2026-12-11"
-      },
-      {
-        "sym": "HOOD",
-        "name": "Verma Shiv",
-        "role": "Chief Financial Officer",
-        "type": "sale",
-        "shares": 5000,
-        "price": 70.722,
-        "total": 363608,
-        "pct": 0.7,
-        "date": "2026-12-03"
-      }
-    ],
-    "ODFL": [
-      {
-        "sym": "ODFL",
-        "name": "Stith Thomas A. III",
-        "role": "director",
-        "type": "sale",
-        "shares": 550,
-        "price": 173.83,
-        "total": 95606,
-        "pct": 11.4,
-        "date": "2026-11-13"
-      }
-    ],
-    "SOUN": [
-      {
-        "sym": "SOUN",
-        "name": "SROKA DIANA",
-        "role": "director",
-        "type": "sale",
-        "shares": 1552,
-        "price": 2.75,
-        "total": 4268,
-        "pct": 0.9,
-        "date": "2026-12-22"
-      },
-      {
-        "sym": "SOUN",
-        "name": "ZAGORSEK MICHAEL",
-        "role": "Chief Operating Officer",
-        "type": "sale",
-        "shares": 82765,
-        "price": 2.4,
-        "total": 198636,
-        "pct": 3.0,
-        "date": "2026-12-15"
-      },
-      {
-        "sym": "SOUN",
-        "name": "MOHAJER KEYVAN",
-        "role": "CEO",
-        "type": "sale",
-        "shares": 163394,
-        "price": 2.4,
-        "total": 392146,
-        "pct": 4.4,
-        "date": "2026-12-15"
-      },
-      {
-        "sym": "SOUN",
-        "name": "EMAMI MAJID",
-        "role": "CSO & SVP, Engineering",
-        "type": "sale",
-        "shares": 44572,
-        "price": 2.4,
-        "total": 106973,
-        "pct": 5.3,
-        "date": "2026-12-15"
-      },
-      {
-        "sym": "SOUN",
-        "name": "HOM JAMES MING",
-        "role": "Chief Product Officer",
-        "type": "sale",
-        "shares": 44572,
-        "price": 2.4,
-        "total": 106973,
-        "pct": 4.0,
-        "date": "2026-12-15"
-      },
-      {
-        "sym": "SOUN",
-        "name": "Collins John DeNeen",
-        "role": "Chief Financial Officer",
-        "type": "sale",
-        "shares": 43853,
-        "price": 2.4,
-        "total": 105247,
-        "pct": 4.2,
-        "date": "2026-12-15"
-      },
-      {
-        "sym": "SOUN",
-        "name": "Moore Tyler Thomas",
-        "role": "Chief Accounting Officer",
-        "type": "sale",
-        "shares": 639,
-        "price": 2.4,
-        "total": 1534,
-        "pct": 0.3,
-        "date": "2026-12-15"
-      }
-    ],
-    "MSTR": [
-      {
-        "sym": "MSTR",
-        "name": "Patten Jarrod M",
-        "role": "director",
-        "type": "exercise+sell",
-        "shares": 1900,
-        "price": 53.025,
-        "total": 100282,
-        "pct": 3.1,
-        "date": "2026-12-16"
-      },
-      {
-        "sym": "MSTR",
-        "name": "Patten Jarrod M",
-        "role": "director",
-        "type": "exercise+sell",
-        "shares": 950,
-        "price": 57.045,
-        "total": 54193,
-        "pct": 3.2,
-        "date": "2026-12-15"
-      },
-      {
-        "sym": "MSTR",
-        "name": "Patten Jarrod M",
-        "role": "director",
-        "type": "exercise+sell",
-        "shares": 950,
-        "price": 61.355,
-        "total": 58287,
-        "pct": 3.2,
-        "date": "2026-12-11"
-      },
-      {
-        "sym": "MSTR",
-        "name": "Chow Thomas C.",
-        "role": "EVP & General Counsel",
-        "type": "sale",
-        "shares": 906,
-        "price": 64.99,
-        "total": 57717,
-        "pct": 3.0,
-        "date": "2026-12-08"
-      },
-      {
-        "sym": "MSTR",
-        "name": "Patten Jarrod M",
-        "role": "director",
-        "type": "exercise+sell",
-        "shares": 950,
-        "price": 143.0,
-        "total": 135850,
-        "pct": 2.9,
-        "date": "2026-11-04"
-      }
-    ],
-    "SBAC": [
-      {
-        "sym": "SBAC",
-        "name": "STOOPS JEFFREY",
-        "role": "director, other: CHAIRMAN",
-        "type": "sale",
-        "shares": 49098,
-        "price": 185.0,
-        "total": 9083130,
-        "pct": 38.8,
-        "date": "2026-12-16"
-      }
-    ],
-    "SPOT": [
-      {
-        "sym": "SPOT",
-        "name": "Jenkins Dustee",
-        "role": "Chief Public Affairs Officer",
-        "type": "exercise+sell",
-        "shares": 2557,
-        "price": 626.865,
-        "total": 1604367,
-        "pct": 2.9,
-        "date": "2026-12-10"
-      },
-      {
-        "sym": "SPOT",
-        "name": "Soderstrom Gustav",
-        "role": "Co-Chief Executive Officer",
-        "type": "exercise+sell",
-        "shares": 20910,
-        "price": 638.38,
-        "total": 13468473,
-        "pct": 1.1,
-        "date": "2026-12-08"
-      }
-    ],
-    "ADP": [
-      {
-        "sym": "ADP",
-        "name": "Michaud Brian L.",
-        "role": "Executive VP",
-        "type": "sale",
-        "shares": 1200,
-        "price": 321.71,
-        "total": 386052,
-        "pct": 6.4,
-        "date": "2026-12-09"
-      },
-      {
-        "sym": "ADP",
-        "name": "Orihuela Samantha D",
-        "role": "Chief Marketing Officer",
-        "type": "exercise+sell",
-        "shares": 2026,
-        "price": 306.905,
-        "total": 622327,
-        "pct": 9.7,
-        "date": "2026-11-20"
-      }
-    ],
-    "DIS": [
-      {
-        "sym": "DIS",
-        "name": "Coleman Sonia L",
-        "role": "Sr. EVP & Chief People Officer",
-        "type": "sale",
-        "shares": 3429,
-        "price": 125.4,
-        "total": 429997,
-        "pct": 28.2,
-        "date": "2026-12-17"
-      },
-      {
-        "sym": "DIS",
-        "name": "WOODFORD BRENT",
-        "role": "EVP, Control, Fin Plan & Tax",
-        "type": "exercise+sell",
-        "shares": 2000,
-        "price": 134.22,
-        "total": 268440,
-        "pct": 3.0,
-        "date": "2026-12-15"
-      }
-    ],
-    "VST": [
-      {
-        "sym": "VST",
-        "name": "Moore Stephanie Zapata",
-        "role": "EVP and General Counsel",
-        "type": "sale",
-        "shares": 200,
-        "price": 150.005,
-        "total": 30001,
+        "shares": 30463,
+        "price": 127.2796,
+        "total": 3915374,
         "pct": 0.2,
-        "date": "2026-12-21"
+        "date": "2026-12-14"
       },
       {
-        "sym": "VST",
-        "name": "Moldovan Kristopher E.",
-        "role": "EVP and CFO",
+        "sym": "NVDA",
+        "name": "Kress Colette",
+        "role": "EVP & Chief Financial Officer",
         "type": "sale",
-        "shares": 20000,
-        "price": 165.0,
-        "total": 3300000,
-        "pct": 10.0,
-        "date": "2026-10-07"
-      },
-      {
-        "sym": "VST",
-        "name": "HUDSON SCOTT A",
-        "role": "EVP & President Vistra Retail",
-        "type": "sale",
-        "shares": 22222,
-        "price": 160.14,
-        "total": 3558631,
-        "pct": 6.7,
-        "date": "2026-10-06"
-      }
-    ],
-    "SPCX": [
-      {
-        "sym": "SPCX",
-        "name": "Shotwell Gwynne",
-        "role": "President and COO",
-        "type": "exercise+sell",
-        "shares": 123970,
-        "price": 151.66,
-        "total": 18870732,
-        "pct": 1.6,
-        "date": "2026-12-21"
-      }
-    ],
-    "GOOG": [
-      {
-        "sym": "GOOG",
-        "name": "ARNOLD FRANCES",
-        "role": "director",
-        "type": "sale",
-        "shares": 82,
-        "price": 277.24,
-        "total": 22734,
-        "pct": 0.4,
-        "date": "2026-12-31"
-      }
-    ],
-    "UPS": [
-      {
-        "sym": "UPS",
-        "name": "Guffey Matthew W",
-        "role": "Chief US Domestic Officer",
-        "type": "sale",
-        "shares": 8317,
-        "price": 105.39,
-        "total": 876529,
-        "pct": 96.9,
-        "date": "2026-10-28"
-      }
-    ],
-    "BABA": [
-      {
-        "sym": "BABA",
-        "name": "Jiang Fan (FJ)",
-        "role": "CEO of Business Group",
-        "type": "sale",
-        "shares": 13579,
-        "price": 10.45,
-        "total": 141901,
-        "pct": 1.1,
-        "date": "2026-12-28"
-      },
-      {
-        "sym": "BABA",
-        "name": "Xu Hong",
-        "role": "Chief Financial Officer",
-        "type": "sale",
-        "shares": 13046,
-        "price": 10.45,
-        "total": 136331,
-        "pct": 1.2,
-        "date": "2026-12-28"
-      },
-      {
-        "sym": "BABA",
-        "name": "Jiang Fang",
-        "role": "Chief People Officer",
-        "type": "sale",
-        "shares": 4889,
-        "price": 10.45,
-        "total": 51090,
-        "pct": 0.1,
-        "date": "2026-12-28"
-      },
-      {
-        "sym": "BABA",
-        "name": "Yu Siying",
-        "role": "General Counsel",
-        "type": "sale",
-        "shares": 6772,
-        "price": 10.45,
-        "total": 70767,
-        "pct": 1.1,
-        "date": "2026-12-28"
-      }
-    ],
-    "ASST": [
-      {
-        "sym": "ASST",
-        "name": "Pham Benjamin",
-        "role": "Chief Financial Officer",
-        "type": "sale",
-        "shares": 4209,
-        "price": 31.3343,
-        "total": 131886,
-        "pct": 19.5,
-        "date": "2026-10-05"
-      },
-      {
-        "sym": "ASST",
-        "name": "Cole Matthew Ryan",
-        "role": "Chief Executive Officer",
-        "type": "sale",
-        "shares": 58789,
-        "price": 31.3343,
-        "total": 1842112,
-        "pct": 6.5,
-        "date": "2026-10-05"
-      },
-      {
-        "sym": "ASST",
-        "name": "MACEY JONATHAN R",
-        "role": "director",
-        "type": "sale",
-        "shares": 6700,
-        "price": 30.32,
-        "total": 203144,
-        "pct": 45.2,
-        "date": "2026-10-05"
-      },
-      {
-        "sym": "ASST",
-        "name": "Lavish James",
-        "role": "director",
-        "type": "sale",
-        "shares": 6000,
-        "price": 30.755,
-        "total": 184530,
-        "pct": 40.5,
-        "date": "2026-10-05"
-      },
-      {
-        "sym": "ASST",
-        "name": "Beirne Brian Logan",
-        "role": "Chief Legal Officer",
-        "type": "sale",
-        "shares": 20077,
-        "price": 31.3343,
-        "total": 629099,
-        "pct": 32.6,
-        "date": "2026-10-05"
-      },
-      {
-        "sym": "ASST",
-        "name": "Sarkhani Arshia",
-        "role": "Chief Marketing Officer",
-        "type": "sale",
-        "shares": 5634,
-        "price": 31.3343,
-        "total": 176537,
-        "pct": 32.3,
-        "date": "2026-10-05"
-      }
-    ],
-    "AMT": [
-      {
-        "sym": "AMT",
-        "name": "Font Juan",
-        "role": "SVP, Pres. & CEO, CoreSite",
-        "type": "sale",
-        "shares": 592,
-        "price": 189.63,
-        "total": 112261,
-        "pct": 2.1,
-        "date": "2026-10-30"
-      },
-      {
-        "sym": "AMT",
-        "name": "Dowling Ruth T",
-        "role": "EVP, Chief Admin Ofr, GC & Sec",
-        "type": "sale",
-        "shares": 952,
-        "price": 185.81,
-        "total": 176891,
-        "pct": 3.5,
-        "date": "2026-10-29"
-      },
-      {
-        "sym": "AMT",
-        "name": "Dowling Ruth T",
-        "role": "EVP, Chief Admin Ofr, GC & Sec",
-        "type": "sale",
-        "shares": 626,
-        "price": 182.0,
-        "total": 113932,
-        "pct": 2.3,
-        "date": "2026-10-28"
-      },
-      {
-        "sym": "AMT",
-        "name": "Clarke Teresa Hillary",
-        "role": "director",
-        "type": "purchase",
-        "shares": 42,
-        "price": 183.2,
-        "total": 7694,
-        "pct": 0.7,
-        "date": "2026-10-20"
-      }
-    ],
-    "RXRX": [
-      {
-        "sym": "RXRX",
-        "name": "Khan Najat",
-        "role": "CEO and President",
-        "type": "sale",
-        "shares": 17623,
-        "price": 3.103,
-        "total": 54684,
-        "pct": 0.9,
-        "date": "2026-12-07"
-      },
-      {
-        "sym": "RXRX",
-        "name": "Borgeson Blake",
-        "role": "director",
-        "type": "sale",
-        "shares": 40000,
-        "price": 3.88,
-        "total": 155200,
-        "pct": 0.7,
-        "date": "2026-11-03"
-      },
-      {
-        "sym": "RXRX",
-        "name": "Borgeson Blake",
-        "role": "director",
-        "type": "sale",
-        "shares": 50000,
-        "price": 4.84,
-        "total": 242000,
-        "pct": 0.8,
-        "date": "2026-10-06"
-      },
-      {
-        "sym": "RXRX",
-        "name": "HERSHBERG ROBERT",
-        "role": "director",
-        "type": "exercise+sell",
-        "shares": 25000,
-        "price": 5.0,
-        "total": 125000,
-        "pct": 13.4,
-        "date": "2026-10-06"
-      }
-    ],
-    "VKTX": [
-      {
-        "sym": "VKTX",
-        "name": "Rowland Charles A Jr",
-        "role": "director",
-        "type": "exercise+sell",
-        "shares": 32000,
-        "price": 40.2885,
-        "total": 1289232,
-        "pct": 58.0,
+        "shares": 7451,
+        "price": 130.8437,
+        "total": 980904,
+        "pct": 0.0,
         "date": "2026-12-10"
-      }
-    ],
-    "AAPL": [
-      {
-        "sym": "AAPL",
-        "name": "Newstead Jennifer",
-        "role": "SVP, GC and Government Affairs",
-        "type": "sale",
-        "shares": 2480,
-        "price": 344.24,
-        "total": 853715,
-        "pct": 9.2,
-        "date": "2026-12-29"
       },
       {
-        "sym": "AAPL",
-        "name": "Newstead Jennifer",
-        "role": "SVP, GC and Government Affairs",
+        "sym": "NVDA",
+        "name": "Dabiri John",
+        "role": "director",
         "type": "sale",
-        "shares": 2480,
-        "price": 345.04,
-        "total": 855699,
-        "pct": 8.4,
+        "shares": 439,
+        "price": 129.72,
+        "total": 56947,
+        "pct": 2.9,
+        "date": "2026-12-07"
+      }
+    ],
+    "BX": [
+      {
+        "sym": "BX",
+        "name": "Blackstone Holdings IV L.P.",
+        "role": "10 percent owner",
+        "type": "purchase",
+        "shares": 260525,
+        "price": 26.17,
+        "total": 6817939,
+        "pct": 1.0,
         "date": "2026-12-22"
       },
       {
-        "sym": "AAPL",
-        "name": "Borders Ben",
-        "role": "Principal Accounting Officer",
-        "type": "sale",
-        "shares": 114,
-        "price": 326.64,
-        "total": 37237,
-        "pct": 0.3,
-        "date": "2026-12-16"
+        "sym": "BX",
+        "name": "Blackstone Holdings IV L.P.",
+        "role": "10 percent owner",
+        "type": "purchase",
+        "shares": 388222,
+        "price": 26.16,
+        "total": 10155887,
+        "pct": 1.3,
+        "date": "2026-11-20"
       },
       {
-        "sym": "AAPL",
-        "name": "Newstead Jennifer",
-        "role": "SVP, GC and Government Affairs",
-        "type": "exercise+sell",
-        "shares": 2398,
-        "price": 332.42,
-        "total": 797143,
-        "pct": 13.3,
+        "sym": "BX",
+        "name": "Porat Ruth",
+        "role": "director",
+        "type": "purchase",
+        "shares": 452,
+        "price": 121.3769,
+        "total": 54557,
+        "pct": 0.6,
+        "date": "2026-11-09"
+      },
+      {
+        "sym": "BX",
+        "name": "Blackstone Holdings IV L.P.",
+        "role": "10 percent owner",
+        "type": "purchase",
+        "shares": 104053,
+        "price": 26.2,
+        "total": 2726189,
+        "pct": 0.9,
+        "date": "2026-10-21"
+      }
+    ],
+    "MRVL": [
+      {
+        "sym": "MRVL",
+        "name": "Durn Daniel",
+        "role": "Chief Financial Officer",
+        "type": "sale",
+        "shares": 1525,
+        "price": 173.655,
+        "total": 264824,
+        "pct": 11.7,
+        "date": "2026-12-18"
+      },
+      {
+        "sym": "MRVL",
+        "name": "MURPHY MATTHEW J",
+        "role": "Chairman of the Board and CEO",
+        "type": "sale",
+        "shares": 7500,
+        "price": 152.1,
+        "total": 1140750,
+        "pct": 1.0,
         "date": "2026-12-15"
       },
       {
-        "sym": "AAPL",
-        "name": "Newstead Jennifer",
-        "role": "SVP, GC and Government Affairs",
+        "sym": "MRVL",
+        "name": "Koopmans Chris",
+        "role": "President and COO",
         "type": "sale",
-        "shares": 2398,
-        "price": 350.37,
-        "total": 840187,
-        "pct": 11.8,
-        "date": "2026-12-08"
-      },
-      {
-        "sym": "AAPL",
-        "name": "Newstead Jennifer",
-        "role": "SVP, GC and Government Affairs",
-        "type": "sale",
-        "shares": 2398,
-        "price": 350.93,
-        "total": 841530,
-        "pct": 10.5,
+        "shares": 10000,
+        "price": 150.44,
+        "total": 1504400,
+        "pct": 4.9,
         "date": "2026-12-01"
       },
       {
-        "sym": "AAPL",
-        "name": "Khan Sabih",
-        "role": "COO",
+        "sym": "MRVL",
+        "name": "MURPHY MATTHEW J",
+        "role": "Chairman of the Board and CEO",
         "type": "sale",
-        "shares": 55000,
-        "price": 356.26,
-        "total": 19594300,
-        "pct": 5.2,
-        "date": "2026-11-27"
-      },
-      {
-        "sym": "AAPL",
-        "name": "Khan Sabih",
-        "role": "COO",
-        "type": "sale",
-        "shares": 55000,
-        "price": 349.38,
-        "total": 19215900,
-        "pct": 4.9,
-        "date": "2026-11-25"
-      },
-      {
-        "sym": "AAPL",
-        "name": "Newstead Jennifer",
-        "role": "SVP, GC and Government Affairs",
-        "type": "sale",
-        "shares": 2398,
-        "price": 347.56,
-        "total": 833449,
-        "pct": 9.5,
-        "date": "2026-11-24"
-      },
-      {
-        "sym": "AAPL",
-        "name": "Newstead Jennifer",
-        "role": "SVP, GC and Government Affairs",
-        "type": "sale",
-        "shares": 2398,
-        "price": 352.77,
-        "total": 845942,
-        "pct": 8.7,
-        "date": "2026-11-17"
-      },
-      {
-        "sym": "AAPL",
-        "name": "LEVINSON ARTHUR D",
-        "role": "director",
-        "type": "sale",
-        "shares": 90000,
-        "price": 352.26,
-        "total": 31765653,
+        "shares": 7500,
+        "price": 146.54,
+        "total": 1099050,
         "pct": 1.0,
         "date": "2026-11-16"
       },
       {
-        "sym": "AAPL",
-        "name": "Newstead Jennifer",
-        "role": "SVP, GC and Government Affairs",
+        "sym": "MRVL",
+        "name": "Koopmans Chris",
+        "role": "President and COO",
         "type": "sale",
-        "shares": 2399,
-        "price": 351.36,
-        "total": 842913,
-        "pct": 8.0,
-        "date": "2026-11-10"
-      },
-      {
-        "sym": "AAPL",
-        "name": "Newstead Jennifer",
-        "role": "SVP, GC and Government Affairs",
-        "type": "sale",
-        "shares": 2399,
-        "price": 325.75,
-        "total": 781474,
-        "pct": 7.4,
-        "date": "2026-11-03"
-      },
-      {
-        "sym": "AAPL",
-        "name": "Newstead Jennifer",
-        "role": "SVP, GC and Government Affairs",
-        "type": "sale",
-        "shares": 2399,
-        "price": 343.36,
-        "total": 823721,
-        "pct": 6.9,
-        "date": "2026-10-27"
-      },
-      {
-        "sym": "AAPL",
-        "name": "Newstead Jennifer",
-        "role": "SVP, GC and Government Affairs",
-        "type": "sale",
-        "shares": 2399,
-        "price": 339.62,
-        "total": 814748,
-        "pct": 6.4,
-        "date": "2026-10-20"
-      }
-    ],
-    "KULR": [
-      {
-        "sym": "KULR",
-        "name": "Yamamoto Jay Koichi",
-        "role": "General Counsel & Secretary",
-        "type": "purchase",
-        "shares": 15000,
-        "price": 1.3,
-        "total": 19500,
-        "pct": 8.2,
-        "date": "2026-12-10"
-      },
-      {
-        "sym": "KULR",
-        "name": "Kimel Michael Philip",
-        "role": "Chief Financial Officer",
-        "type": "purchase",
-        "shares": 13000,
-        "price": 1.3089,
-        "total": 17016,
-        "pct": 6.1,
-        "date": "2026-12-10"
-      }
-    ],
-    "GERN": [
-      {
-        "sym": "GERN",
-        "name": "Williams Timothy",
-        "role": "EVP and Chief Legal Officer",
-        "type": "purchase",
-        "shares": 12000,
-        "price": 0.94,
-        "total": 11280,
-        "pct": 100.0,
-        "date": "2026-11-16"
-      },
-      {
-        "sym": "GERN",
-        "name": "Semerjian Harout",
-        "role": "President & CEO",
-        "type": "purchase",
-        "shares": 53500,
-        "price": 0.95,
-        "total": 50825,
-        "pct": 100.0,
-        "date": "2026-11-13"
-      }
-    ],
-    "KMB": [
-      {
-        "sym": "KMB",
-        "name": "Perry Kirk",
-        "role": "director",
-        "type": "sale",
-        "shares": 48551,
-        "price": 107.935,
-        "total": 5240352,
-        "pct": 100.0,
-        "date": "2026-11-24"
+        "shares": 10000,
+        "price": 186.97,
+        "total": 1869700,
+        "pct": 4.7,
+        "date": "2026-11-02"
       }
     ],
     "PGR": [
@@ -4135,6 +3389,30 @@
         "date": "2026-10-22"
       }
     ],
+    "GERN": [
+      {
+        "sym": "GERN",
+        "name": "Williams Timothy",
+        "role": "EVP and Chief Legal Officer",
+        "type": "purchase",
+        "shares": 12000,
+        "price": 0.94,
+        "total": 11280,
+        "pct": 100.0,
+        "date": "2026-11-16"
+      },
+      {
+        "sym": "GERN",
+        "name": "Semerjian Harout",
+        "role": "President & CEO",
+        "type": "purchase",
+        "shares": 53500,
+        "price": 0.95,
+        "total": 50825,
+        "pct": 100.0,
+        "date": "2026-11-13"
+      }
+    ],
     "DDD": [
       {
         "sym": "DDD",
@@ -4159,179 +3437,214 @@
         "date": "2026-11-16"
       }
     ],
-    "AMZN": [
+    "ADP": [
       {
-        "sym": "AMZN",
-        "name": "Herrington Douglas J",
-        "role": "CEO Worldwide Amazon Stores",
+        "sym": "ADP",
+        "name": "Michaud Brian L.",
+        "role": "Executive VP",
         "type": "sale",
-        "shares": 1000,
-        "price": 254.52,
-        "total": 254520,
-        "pct": 0.2,
-        "date": "2026-12-01"
+        "shares": 1200,
+        "price": 321.71,
+        "total": 386052,
+        "pct": 6.4,
+        "date": "2026-12-09"
       },
       {
-        "sym": "AMZN",
-        "name": "Jassy Andrew R",
-        "role": "President and CEO",
-        "type": "sale",
-        "shares": 20000,
-        "price": 251.5436,
-        "total": 5126831,
-        "pct": 0.0,
-        "date": "2026-11-23"
-      },
-      {
-        "sym": "AMZN",
-        "name": "Garman Matthew S",
-        "role": "CEO Amazon Web Services",
-        "type": "sale",
-        "shares": 13934,
-        "price": 252.7204,
-        "total": 3571289,
-        "pct": 1.2,
-        "date": "2026-11-23"
-      }
-    ],
-    "MORN": [
-      {
-        "sym": "MORN",
-        "name": "Mansueto Joseph D",
-        "role": "Executive Chairman",
-        "type": "sale",
-        "shares": 69,
-        "price": 234.5183,
-        "total": 16474,
-        "pct": 0.0,
-        "date": "2026-12-02"
-      },
-      {
-        "sym": "MORN",
-        "name": "Mansueto Joseph D",
-        "role": "Executive Chairman",
-        "type": "sale",
-        "shares": 5916,
-        "price": 232.5594,
-        "total": 1376290,
-        "pct": 0.1,
-        "date": "2026-12-01"
-      },
-      {
-        "sym": "MORN",
-        "name": "Mansueto Joseph D",
-        "role": "Executive Chairman",
-        "type": "sale",
-        "shares": 96,
-        "price": 234.75,
-        "total": 22536,
-        "pct": 0.0,
-        "date": "2026-11-30"
-      },
-      {
-        "sym": "MORN",
-        "name": "Mansueto Joseph D",
-        "role": "Executive Chairman",
-        "type": "sale",
-        "shares": 6368,
-        "price": 237.3576,
-        "total": 1517801,
-        "pct": 0.0,
-        "date": "2026-11-25"
-      },
-      {
-        "sym": "MORN",
-        "name": "Mansueto Joseph D",
-        "role": "Executive Chairman",
-        "type": "sale",
-        "shares": 7250,
-        "price": 234.1598,
-        "total": 1736408,
-        "pct": 0.0,
-        "date": "2026-11-24"
-      },
-      {
-        "sym": "MORN",
-        "name": "Mansueto Joseph D",
-        "role": "Executive Chairman",
-        "type": "sale",
-        "shares": 7250,
-        "price": 232.8408,
-        "total": 1691036,
-        "pct": 0.1,
-        "date": "2026-11-23"
-      }
-    ],
-    "MRK": [
-      {
-        "sym": "MRK",
-        "name": "DeLuca Richard R.",
-        "role": "EVP&Pres, Merck Animal Heallth",
+        "sym": "ADP",
+        "name": "Orihuela Samantha D",
+        "role": "Chief Marketing Officer",
         "type": "exercise+sell",
-        "shares": 58185,
-        "price": 148.0085,
-        "total": 8611875,
-        "pct": 34.0,
-        "date": "2026-11-12"
+        "shares": 2026,
+        "price": 306.905,
+        "total": 622327,
+        "pct": 9.7,
+        "date": "2026-11-20"
       }
     ],
-    "BX": [
+    "IONS": [
       {
-        "sym": "BX",
-        "name": "Blackstone Holdings IV L.P.",
-        "role": "10 percent owner",
-        "type": "purchase",
-        "shares": 260525,
-        "price": 26.17,
-        "total": 6817939,
-        "pct": 1.0,
-        "date": "2026-12-22"
-      },
-      {
-        "sym": "BX",
-        "name": "Blackstone Holdings IV L.P.",
-        "role": "10 percent owner",
-        "type": "purchase",
-        "shares": 388222,
-        "price": 26.16,
-        "total": 10155887,
-        "pct": 1.3,
-        "date": "2026-11-20"
-      },
-      {
-        "sym": "BX",
-        "name": "Porat Ruth",
+        "sym": "IONS",
+        "name": "Hayden Michael R",
         "role": "director",
         "type": "purchase",
-        "shares": 452,
-        "price": 121.3769,
-        "total": 54557,
-        "pct": 0.6,
-        "date": "2026-11-09"
+        "shares": 5000,
+        "price": 29.64,
+        "total": 148200,
+        "pct": 18.5,
+        "date": "2026-11-10"
       },
       {
-        "sym": "BX",
-        "name": "Blackstone Holdings IV L.P.",
-        "role": "10 percent owner",
-        "type": "purchase",
-        "shares": 104053,
-        "price": 26.2,
-        "total": 2726189,
-        "pct": 0.9,
-        "date": "2026-10-21"
+        "sym": "IONS",
+        "name": "Devers Shannon L.",
+        "role": "EVP, Chief Human Resources Ofc",
+        "type": "sale",
+        "shares": 1357,
+        "price": 43.5386,
+        "total": 59082,
+        "pct": 7.1,
+        "date": "2026-10-16"
+      },
+      {
+        "sym": "IONS",
+        "name": "Swayze Eric",
+        "role": "EVP Research",
+        "type": "sale",
+        "shares": 53,
+        "price": 43.5389,
+        "total": 2308,
+        "pct": 12.0,
+        "date": "2026-10-16"
       }
     ],
-    "DKNG": [
+    "KULR": [
       {
-        "sym": "DKNG",
-        "name": "Moore Jocelyn",
+        "sym": "KULR",
+        "name": "Yamamoto Jay Koichi",
+        "role": "General Counsel & Secretary",
+        "type": "purchase",
+        "shares": 15000,
+        "price": 1.3,
+        "total": 19500,
+        "pct": 8.2,
+        "date": "2026-12-10"
+      },
+      {
+        "sym": "KULR",
+        "name": "Kimel Michael Philip",
+        "role": "Chief Financial Officer",
+        "type": "purchase",
+        "shares": 13000,
+        "price": 1.3089,
+        "total": 17016,
+        "pct": 6.1,
+        "date": "2026-12-10"
+      }
+    ],
+    "HOOD": [
+      {
+        "sym": "HOOD",
+        "name": "Bazzano Dara",
+        "role": "Chief Accounting Officer",
+        "type": "sale",
+        "shares": 1214,
+        "price": 70.0,
+        "total": 84980,
+        "pct": 34.0,
+        "date": "2026-12-17"
+      },
+      {
+        "sym": "HOOD",
+        "name": "Bhatt Baiju",
+        "role": "director",
+        "type": "conversion+sell",
+        "shares": 72255,
+        "price": 67.1048,
+        "total": 4878806,
+        "pct": 43.8,
+        "date": "2026-12-11"
+      },
+      {
+        "sym": "HOOD",
+        "name": "Malka Meyer",
+        "role": "director",
+        "type": "purchase",
+        "shares": 222000,
+        "price": 67.3053,
+        "total": 14941777,
+        "pct": 5.1,
+        "date": "2026-12-11"
+      },
+      {
+        "sym": "HOOD",
+        "name": "Verma Shiv",
+        "role": "Chief Financial Officer",
+        "type": "sale",
+        "shares": 5000,
+        "price": 70.722,
+        "total": 363608,
+        "pct": 0.7,
+        "date": "2026-12-03"
+      }
+    ],
+    "KMB": [
+      {
+        "sym": "KMB",
+        "name": "Perry Kirk",
         "role": "director",
         "type": "sale",
-        "shares": 5562,
-        "price": 16.05,
-        "total": 89270,
+        "shares": 48551,
+        "price": 107.935,
+        "total": 5240352,
         "pct": 100.0,
+        "date": "2026-11-24"
+      }
+    ],
+    "PCVX": [
+      {
+        "sym": "PCVX",
+        "name": "Cowan Elvia",
+        "role": "SVP, Finance & CAO",
+        "type": "exercise+sell",
+        "shares": 7000,
+        "price": 48.93,
+        "total": 344650,
+        "pct": 17.5,
+        "date": "2026-12-17"
+      },
+      {
+        "sym": "PCVX",
+        "name": "Cowan Elvia",
+        "role": "SVP, Finance & CAO",
+        "type": "exercise+sell",
+        "shares": 7670,
+        "price": 46.63,
+        "total": 357357,
+        "pct": 10.3,
+        "date": "2026-12-16"
+      },
+      {
+        "sym": "PCVX",
+        "name": "Cowan Elvia",
+        "role": "SVP, Finance & CAO",
+        "type": "sale",
+        "shares": 1668,
+        "price": 48.069,
+        "total": 80182,
+        "pct": 6.0,
         "date": "2026-12-15"
+      },
+      {
+        "sym": "PCVX",
+        "name": "GUGGENHIME ANDREW",
+        "role": "PRESIDENT AND CFO",
+        "type": "exercise+sell",
+        "shares": 31000,
+        "price": 53.0,
+        "total": 1643000,
+        "pct": 24.5,
+        "date": "2026-12-03"
+      },
+      {
+        "sym": "PCVX",
+        "name": "Wassil Jim",
+        "role": "EVP, Chief Scientific Ofc, COO",
+        "type": "exercise+sell",
+        "shares": 2250,
+        "price": 48.189,
+        "total": 112836,
+        "pct": 0.1,
+        "date": "2026-12-01"
+      },
+      {
+        "sym": "PCVX",
+        "name": "PICKERING GRANT",
+        "role": "CHIEF EXECUTIVE OFFICER",
+        "type": "exercise+sell",
+        "shares": 32000,
+        "price": 62.936,
+        "total": 2019597,
+        "pct": 5.0,
+        "date": "2026-11-27"
       }
     ],
     "XYZ": [
@@ -4556,131 +3869,28 @@
         "date": "2026-10-07"
       }
     ],
-    "IONS": [
+    "BMNR": [
       {
-        "sym": "IONS",
-        "name": "Hayden Michael R",
+        "sym": "BMNR",
+        "name": "Sechan II Robert J",
         "role": "director",
         "type": "purchase",
-        "shares": 5000,
-        "price": 29.64,
-        "total": 148200,
-        "pct": 18.5,
-        "date": "2026-11-10"
+        "shares": 7017,
+        "price": 14.235,
+        "total": 99887,
+        "pct": 100.0,
+        "date": "2026-12-02"
       },
       {
-        "sym": "IONS",
-        "name": "Devers Shannon L.",
-        "role": "EVP, Chief Human Resources Ofc",
-        "type": "sale",
-        "shares": 1357,
-        "price": 43.5386,
-        "total": 59082,
-        "pct": 7.1,
-        "date": "2026-10-16"
-      },
-      {
-        "sym": "IONS",
-        "name": "Swayze Eric",
-        "role": "EVP Research",
-        "type": "sale",
-        "shares": 53,
-        "price": 43.5389,
-        "total": 2308,
-        "pct": 12.0,
-        "date": "2026-10-16"
-      }
-    ],
-    "NFLX": [
-      {
-        "sym": "NFLX",
-        "name": "Peters Gregory K",
-        "role": "Co-CEO",
-        "type": "sale",
-        "shares": 27312,
-        "price": 63.6186,
-        "total": 1737551,
-        "pct": 18.6,
-        "date": "2026-11-09"
-      },
-      {
-        "sym": "NFLX",
-        "name": "SARANDOS THEODORE A",
-        "role": "Co-CEO",
-        "type": "sale",
-        "shares": 27312,
-        "price": 66.1998,
-        "total": 1808049,
-        "pct": 13.2,
-        "date": "2026-11-04"
-      }
-    ],
-    "PCVX": [
-      {
-        "sym": "PCVX",
-        "name": "Cowan Elvia",
-        "role": "SVP, Finance & CAO",
-        "type": "exercise+sell",
-        "shares": 7000,
-        "price": 48.93,
-        "total": 344650,
-        "pct": 17.5,
-        "date": "2026-12-17"
-      },
-      {
-        "sym": "PCVX",
-        "name": "Cowan Elvia",
-        "role": "SVP, Finance & CAO",
-        "type": "exercise+sell",
-        "shares": 7670,
-        "price": 46.63,
-        "total": 357357,
-        "pct": 10.3,
-        "date": "2026-12-16"
-      },
-      {
-        "sym": "PCVX",
-        "name": "Cowan Elvia",
-        "role": "SVP, Finance & CAO",
-        "type": "sale",
-        "shares": 1668,
-        "price": 48.069,
-        "total": 80182,
-        "pct": 6.0,
-        "date": "2026-12-15"
-      },
-      {
-        "sym": "PCVX",
-        "name": "GUGGENHIME ANDREW",
-        "role": "PRESIDENT AND CFO",
-        "type": "exercise+sell",
-        "shares": 31000,
-        "price": 53.0,
-        "total": 1643000,
-        "pct": 24.5,
-        "date": "2026-12-03"
-      },
-      {
-        "sym": "PCVX",
-        "name": "Wassil Jim",
-        "role": "EVP, Chief Scientific Ofc, COO",
-        "type": "exercise+sell",
-        "shares": 2250,
-        "price": 48.189,
-        "total": 112836,
-        "pct": 0.1,
+        "sym": "BMNR",
+        "name": "Lee Thomas Jong",
+        "role": "Executive Chairman",
+        "type": "purchase",
+        "shares": 6944,
+        "price": 14.2396,
+        "total": 98880,
+        "pct": 1.4,
         "date": "2026-12-01"
-      },
-      {
-        "sym": "PCVX",
-        "name": "PICKERING GRANT",
-        "role": "CHIEF EXECUTIVE OFFICER",
-        "type": "exercise+sell",
-        "shares": 32000,
-        "price": 62.936,
-        "total": 2019597,
-        "pct": 5.0,
-        "date": "2026-11-27"
       }
     ],
     "SPXC": [
@@ -4707,120 +3917,897 @@
         "date": "2026-11-03"
       }
     ],
-    "MRVL": [
+    "ODFL": [
       {
-        "sym": "MRVL",
-        "name": "Durn Daniel",
-        "role": "Chief Financial Officer",
+        "sym": "ODFL",
+        "name": "Stith Thomas A. III",
+        "role": "director",
         "type": "sale",
-        "shares": 1525,
-        "price": 173.655,
-        "total": 264824,
-        "pct": 11.7,
-        "date": "2026-12-18"
-      },
+        "shares": 550,
+        "price": 173.83,
+        "total": 95606,
+        "pct": 11.4,
+        "date": "2026-11-13"
+      }
+    ],
+    "AMZN": [
       {
-        "sym": "MRVL",
-        "name": "MURPHY MATTHEW J",
-        "role": "Chairman of the Board and CEO",
+        "sym": "AMZN",
+        "name": "Herrington Douglas J",
+        "role": "CEO Worldwide Amazon Stores",
         "type": "sale",
-        "shares": 7500,
-        "price": 152.1,
-        "total": 1140750,
-        "pct": 1.0,
-        "date": "2026-12-15"
-      },
-      {
-        "sym": "MRVL",
-        "name": "Koopmans Chris",
-        "role": "President and COO",
-        "type": "sale",
-        "shares": 10000,
-        "price": 150.44,
-        "total": 1504400,
-        "pct": 4.9,
+        "shares": 1000,
+        "price": 254.52,
+        "total": 254520,
+        "pct": 0.2,
         "date": "2026-12-01"
       },
       {
-        "sym": "MRVL",
-        "name": "MURPHY MATTHEW J",
-        "role": "Chairman of the Board and CEO",
+        "sym": "AMZN",
+        "name": "Jassy Andrew R",
+        "role": "President and CEO",
         "type": "sale",
-        "shares": 7500,
-        "price": 146.54,
-        "total": 1099050,
+        "shares": 20000,
+        "price": 251.5436,
+        "total": 5126831,
+        "pct": 0.0,
+        "date": "2026-11-23"
+      },
+      {
+        "sym": "AMZN",
+        "name": "Garman Matthew S",
+        "role": "CEO Amazon Web Services",
+        "type": "sale",
+        "shares": 13934,
+        "price": 252.7204,
+        "total": 3571289,
+        "pct": 1.2,
+        "date": "2026-11-23"
+      }
+    ],
+    "PYPL": [
+      {
+        "sym": "PYPL",
+        "name": "Kereere Suzan",
+        "role": "Pres., Payment Serv. & Crypto",
+        "type": "sale",
+        "shares": 3378,
+        "price": 57.9871,
+        "total": 195880,
+        "pct": 9.8,
+        "date": "2026-12-03"
+      },
+      {
+        "sym": "PYPL",
+        "name": "Natali Chris",
+        "role": "SVP, Chief Accounting Officer",
+        "type": "sale",
+        "shares": 424,
+        "price": 57.58,
+        "total": 24414,
+        "pct": 9.6,
+        "date": "2026-12-03"
+      },
+      {
+        "sym": "PYPL",
+        "name": "Keller Frank",
+        "role": "Pres., Checkout Sol. & PayPal",
+        "type": "sale",
+        "shares": 4612,
+        "price": 57.636,
+        "total": 265817,
+        "pct": 10.0,
+        "date": "2026-12-03"
+      }
+    ],
+    "NFLX": [
+      {
+        "sym": "NFLX",
+        "name": "Peters Gregory K",
+        "role": "Co-CEO",
+        "type": "sale",
+        "shares": 27312,
+        "price": 63.6186,
+        "total": 1737551,
+        "pct": 18.6,
+        "date": "2026-11-09"
+      },
+      {
+        "sym": "NFLX",
+        "name": "SARANDOS THEODORE A",
+        "role": "Co-CEO",
+        "type": "sale",
+        "shares": 27312,
+        "price": 66.1998,
+        "total": 1808049,
+        "pct": 13.2,
+        "date": "2026-11-04"
+      }
+    ],
+    "VST": [
+      {
+        "sym": "VST",
+        "name": "Moore Stephanie Zapata",
+        "role": "EVP and General Counsel",
+        "type": "sale",
+        "shares": 200,
+        "price": 150.005,
+        "total": 30001,
+        "pct": 0.2,
+        "date": "2026-12-21"
+      },
+      {
+        "sym": "VST",
+        "name": "Moldovan Kristopher E.",
+        "role": "EVP and CFO",
+        "type": "sale",
+        "shares": 20000,
+        "price": 165.0,
+        "total": 3300000,
+        "pct": 10.0,
+        "date": "2026-10-07"
+      },
+      {
+        "sym": "VST",
+        "name": "HUDSON SCOTT A",
+        "role": "EVP & President Vistra Retail",
+        "type": "sale",
+        "shares": 22222,
+        "price": 160.14,
+        "total": 3558631,
+        "pct": 6.7,
+        "date": "2026-10-06"
+      }
+    ],
+    "VKTX": [
+      {
+        "sym": "VKTX",
+        "name": "Rowland Charles A Jr",
+        "role": "director",
+        "type": "exercise+sell",
+        "shares": 32000,
+        "price": 40.2885,
+        "total": 1289232,
+        "pct": 58.0,
+        "date": "2026-12-10"
+      }
+    ],
+    "ZONE": [
+      {
+        "sym": "ZONE",
+        "name": "Hassen Tyler Lewis",
+        "role": "Chief Executive Officer",
+        "type": "purchase",
+        "shares": 500000,
+        "price": 0.1103,
+        "total": 55150,
+        "pct": 11.1,
+        "date": "2026-10-16"
+      },
+      {
+        "sym": "ZONE",
+        "name": "Hassen Tyler Lewis",
+        "role": "Chief Executive Officer",
+        "type": "purchase",
+        "shares": 750000,
+        "price": 0.1136,
+        "total": 85200,
+        "pct": 18.8,
+        "date": "2026-10-14"
+      },
+      {
+        "sym": "ZONE",
+        "name": "Hassen Tyler Lewis",
+        "role": "Chief Executive Officer",
+        "type": "purchase",
+        "shares": 1250000,
+        "price": 0.1164,
+        "total": 146075,
+        "pct": 30.8,
+        "date": "2026-10-13"
+      }
+    ],
+    "BABA": [
+      {
+        "sym": "BABA",
+        "name": "Jiang Fan (FJ)",
+        "role": "CEO of Business Group",
+        "type": "sale",
+        "shares": 13579,
+        "price": 10.45,
+        "total": 141901,
+        "pct": 1.1,
+        "date": "2026-12-28"
+      },
+      {
+        "sym": "BABA",
+        "name": "Xu Hong",
+        "role": "Chief Financial Officer",
+        "type": "sale",
+        "shares": 13046,
+        "price": 10.45,
+        "total": 136331,
+        "pct": 1.2,
+        "date": "2026-12-28"
+      },
+      {
+        "sym": "BABA",
+        "name": "Jiang Fang",
+        "role": "Chief People Officer",
+        "type": "sale",
+        "shares": 4889,
+        "price": 10.45,
+        "total": 51090,
+        "pct": 0.1,
+        "date": "2026-12-28"
+      },
+      {
+        "sym": "BABA",
+        "name": "Yu Siying",
+        "role": "General Counsel",
+        "type": "sale",
+        "shares": 6772,
+        "price": 10.45,
+        "total": 70767,
+        "pct": 1.1,
+        "date": "2026-12-28"
+      }
+    ],
+    "MSTR": [
+      {
+        "sym": "MSTR",
+        "name": "Patten Jarrod M",
+        "role": "director",
+        "type": "exercise+sell",
+        "shares": 1900,
+        "price": 53.025,
+        "total": 100282,
+        "pct": 3.1,
+        "date": "2026-12-16"
+      },
+      {
+        "sym": "MSTR",
+        "name": "Patten Jarrod M",
+        "role": "director",
+        "type": "exercise+sell",
+        "shares": 950,
+        "price": 57.045,
+        "total": 54193,
+        "pct": 3.2,
+        "date": "2026-12-15"
+      },
+      {
+        "sym": "MSTR",
+        "name": "Patten Jarrod M",
+        "role": "director",
+        "type": "exercise+sell",
+        "shares": 950,
+        "price": 61.355,
+        "total": 58287,
+        "pct": 3.2,
+        "date": "2026-12-11"
+      },
+      {
+        "sym": "MSTR",
+        "name": "Chow Thomas C.",
+        "role": "EVP & General Counsel",
+        "type": "sale",
+        "shares": 906,
+        "price": 64.99,
+        "total": 57717,
+        "pct": 3.0,
+        "date": "2026-12-08"
+      },
+      {
+        "sym": "MSTR",
+        "name": "Patten Jarrod M",
+        "role": "director",
+        "type": "exercise+sell",
+        "shares": 950,
+        "price": 143.0,
+        "total": 135850,
+        "pct": 2.9,
+        "date": "2026-11-04"
+      }
+    ],
+    "MRK": [
+      {
+        "sym": "MRK",
+        "name": "DeLuca Richard R.",
+        "role": "EVP&Pres, Merck Animal Heallth",
+        "type": "exercise+sell",
+        "shares": 58185,
+        "price": 148.0085,
+        "total": 8611875,
+        "pct": 34.0,
+        "date": "2026-11-12"
+      }
+    ],
+    "MORN": [
+      {
+        "sym": "MORN",
+        "name": "Mansueto Joseph D",
+        "role": "Executive Chairman",
+        "type": "sale",
+        "shares": 69,
+        "price": 234.5183,
+        "total": 16474,
+        "pct": 0.0,
+        "date": "2026-12-02"
+      },
+      {
+        "sym": "MORN",
+        "name": "Mansueto Joseph D",
+        "role": "Executive Chairman",
+        "type": "sale",
+        "shares": 5916,
+        "price": 232.5594,
+        "total": 1376290,
+        "pct": 0.1,
+        "date": "2026-12-01"
+      },
+      {
+        "sym": "MORN",
+        "name": "Mansueto Joseph D",
+        "role": "Executive Chairman",
+        "type": "sale",
+        "shares": 96,
+        "price": 234.75,
+        "total": 22536,
+        "pct": 0.0,
+        "date": "2026-11-30"
+      },
+      {
+        "sym": "MORN",
+        "name": "Mansueto Joseph D",
+        "role": "Executive Chairman",
+        "type": "sale",
+        "shares": 6368,
+        "price": 237.3576,
+        "total": 1517801,
+        "pct": 0.0,
+        "date": "2026-11-25"
+      },
+      {
+        "sym": "MORN",
+        "name": "Mansueto Joseph D",
+        "role": "Executive Chairman",
+        "type": "sale",
+        "shares": 7250,
+        "price": 234.1598,
+        "total": 1736408,
+        "pct": 0.0,
+        "date": "2026-11-24"
+      },
+      {
+        "sym": "MORN",
+        "name": "Mansueto Joseph D",
+        "role": "Executive Chairman",
+        "type": "sale",
+        "shares": 7250,
+        "price": 232.8408,
+        "total": 1691036,
+        "pct": 0.1,
+        "date": "2026-11-23"
+      }
+    ],
+    "SOUN": [
+      {
+        "sym": "SOUN",
+        "name": "SROKA DIANA",
+        "role": "director",
+        "type": "sale",
+        "shares": 1552,
+        "price": 2.75,
+        "total": 4268,
+        "pct": 0.9,
+        "date": "2026-12-22"
+      },
+      {
+        "sym": "SOUN",
+        "name": "ZAGORSEK MICHAEL",
+        "role": "Chief Operating Officer",
+        "type": "sale",
+        "shares": 82765,
+        "price": 2.4,
+        "total": 198636,
+        "pct": 3.0,
+        "date": "2026-12-15"
+      },
+      {
+        "sym": "SOUN",
+        "name": "MOHAJER KEYVAN",
+        "role": "CEO",
+        "type": "sale",
+        "shares": 163394,
+        "price": 2.4,
+        "total": 392146,
+        "pct": 4.4,
+        "date": "2026-12-15"
+      },
+      {
+        "sym": "SOUN",
+        "name": "EMAMI MAJID",
+        "role": "CSO & SVP, Engineering",
+        "type": "sale",
+        "shares": 44572,
+        "price": 2.4,
+        "total": 106973,
+        "pct": 5.3,
+        "date": "2026-12-15"
+      },
+      {
+        "sym": "SOUN",
+        "name": "HOM JAMES MING",
+        "role": "Chief Product Officer",
+        "type": "sale",
+        "shares": 44572,
+        "price": 2.4,
+        "total": 106973,
+        "pct": 4.0,
+        "date": "2026-12-15"
+      },
+      {
+        "sym": "SOUN",
+        "name": "Collins John DeNeen",
+        "role": "Chief Financial Officer",
+        "type": "sale",
+        "shares": 43853,
+        "price": 2.4,
+        "total": 105247,
+        "pct": 4.2,
+        "date": "2026-12-15"
+      },
+      {
+        "sym": "SOUN",
+        "name": "Moore Tyler Thomas",
+        "role": "Chief Accounting Officer",
+        "type": "sale",
+        "shares": 639,
+        "price": 2.4,
+        "total": 1534,
+        "pct": 0.3,
+        "date": "2026-12-15"
+      }
+    ],
+    "SPOT": [
+      {
+        "sym": "SPOT",
+        "name": "Jenkins Dustee",
+        "role": "Chief Public Affairs Officer",
+        "type": "exercise+sell",
+        "shares": 2557,
+        "price": 626.865,
+        "total": 1604367,
+        "pct": 2.9,
+        "date": "2026-12-10"
+      },
+      {
+        "sym": "SPOT",
+        "name": "Soderstrom Gustav",
+        "role": "Co-Chief Executive Officer",
+        "type": "exercise+sell",
+        "shares": 20910,
+        "price": 638.38,
+        "total": 13468473,
+        "pct": 1.1,
+        "date": "2026-12-08"
+      }
+    ],
+    "DIS": [
+      {
+        "sym": "DIS",
+        "name": "Coleman Sonia L",
+        "role": "Sr. EVP & Chief People Officer",
+        "type": "sale",
+        "shares": 3429,
+        "price": 125.4,
+        "total": 429997,
+        "pct": 28.2,
+        "date": "2026-12-17"
+      },
+      {
+        "sym": "DIS",
+        "name": "WOODFORD BRENT",
+        "role": "EVP, Control, Fin Plan & Tax",
+        "type": "exercise+sell",
+        "shares": 2000,
+        "price": 134.22,
+        "total": 268440,
+        "pct": 3.0,
+        "date": "2026-12-15"
+      }
+    ],
+    "ASST": [
+      {
+        "sym": "ASST",
+        "name": "Pham Benjamin",
+        "role": "Chief Financial Officer",
+        "type": "sale",
+        "shares": 4209,
+        "price": 31.3343,
+        "total": 131886,
+        "pct": 19.5,
+        "date": "2026-10-05"
+      },
+      {
+        "sym": "ASST",
+        "name": "Cole Matthew Ryan",
+        "role": "Chief Executive Officer",
+        "type": "sale",
+        "shares": 58789,
+        "price": 31.3343,
+        "total": 1842112,
+        "pct": 6.5,
+        "date": "2026-10-05"
+      },
+      {
+        "sym": "ASST",
+        "name": "MACEY JONATHAN R",
+        "role": "director",
+        "type": "sale",
+        "shares": 6700,
+        "price": 30.32,
+        "total": 203144,
+        "pct": 45.2,
+        "date": "2026-10-05"
+      },
+      {
+        "sym": "ASST",
+        "name": "Lavish James",
+        "role": "director",
+        "type": "sale",
+        "shares": 6000,
+        "price": 30.755,
+        "total": 184530,
+        "pct": 40.5,
+        "date": "2026-10-05"
+      },
+      {
+        "sym": "ASST",
+        "name": "Beirne Brian Logan",
+        "role": "Chief Legal Officer",
+        "type": "sale",
+        "shares": 20077,
+        "price": 31.3343,
+        "total": 629099,
+        "pct": 32.6,
+        "date": "2026-10-05"
+      },
+      {
+        "sym": "ASST",
+        "name": "Sarkhani Arshia",
+        "role": "Chief Marketing Officer",
+        "type": "sale",
+        "shares": 5634,
+        "price": 31.3343,
+        "total": 176537,
+        "pct": 32.3,
+        "date": "2026-10-05"
+      }
+    ],
+    "SPCX": [
+      {
+        "sym": "SPCX",
+        "name": "Shotwell Gwynne",
+        "role": "President and COO",
+        "type": "exercise+sell",
+        "shares": 123970,
+        "price": 151.66,
+        "total": 18870732,
+        "pct": 1.6,
+        "date": "2026-12-21"
+      }
+    ],
+    "SBAC": [
+      {
+        "sym": "SBAC",
+        "name": "STOOPS JEFFREY",
+        "role": "director, other: CHAIRMAN",
+        "type": "sale",
+        "shares": 49098,
+        "price": 185.0,
+        "total": 9083130,
+        "pct": 38.8,
+        "date": "2026-12-16"
+      }
+    ],
+    "UPS": [
+      {
+        "sym": "UPS",
+        "name": "Guffey Matthew W",
+        "role": "Chief US Domestic Officer",
+        "type": "sale",
+        "shares": 8317,
+        "price": 105.39,
+        "total": 876529,
+        "pct": 96.9,
+        "date": "2026-10-28"
+      }
+    ],
+    "AMT": [
+      {
+        "sym": "AMT",
+        "name": "Font Juan",
+        "role": "SVP, Pres. & CEO, CoreSite",
+        "type": "sale",
+        "shares": 592,
+        "price": 189.63,
+        "total": 112261,
+        "pct": 2.1,
+        "date": "2026-10-30"
+      },
+      {
+        "sym": "AMT",
+        "name": "Dowling Ruth T",
+        "role": "EVP, Chief Admin Ofr, GC & Sec",
+        "type": "sale",
+        "shares": 952,
+        "price": 185.81,
+        "total": 176891,
+        "pct": 3.5,
+        "date": "2026-10-29"
+      },
+      {
+        "sym": "AMT",
+        "name": "Dowling Ruth T",
+        "role": "EVP, Chief Admin Ofr, GC & Sec",
+        "type": "sale",
+        "shares": 626,
+        "price": 182.0,
+        "total": 113932,
+        "pct": 2.3,
+        "date": "2026-10-28"
+      },
+      {
+        "sym": "AMT",
+        "name": "Clarke Teresa Hillary",
+        "role": "director",
+        "type": "purchase",
+        "shares": 42,
+        "price": 183.2,
+        "total": 7694,
+        "pct": 0.7,
+        "date": "2026-10-20"
+      }
+    ],
+    "DKNG": [
+      {
+        "sym": "DKNG",
+        "name": "Moore Jocelyn",
+        "role": "director",
+        "type": "sale",
+        "shares": 5562,
+        "price": 16.05,
+        "total": 89270,
+        "pct": 100.0,
+        "date": "2026-12-15"
+      }
+    ],
+    "NOW": [
+      {
+        "sym": "NOW",
+        "name": "Canney Jacqueline P",
+        "role": "Chief People & AI Enblmt. Off.",
+        "type": "sale",
+        "shares": 474,
+        "price": 93.0,
+        "total": 44082,
+        "pct": 1.6,
+        "date": "2026-11-18"
+      }
+    ],
+    "AAPL": [
+      {
+        "sym": "AAPL",
+        "name": "Newstead Jennifer",
+        "role": "SVP, GC and Government Affairs",
+        "type": "sale",
+        "shares": 2480,
+        "price": 344.24,
+        "total": 853715,
+        "pct": 9.2,
+        "date": "2026-12-29"
+      },
+      {
+        "sym": "AAPL",
+        "name": "Newstead Jennifer",
+        "role": "SVP, GC and Government Affairs",
+        "type": "sale",
+        "shares": 2480,
+        "price": 345.04,
+        "total": 855699,
+        "pct": 8.4,
+        "date": "2026-12-22"
+      },
+      {
+        "sym": "AAPL",
+        "name": "Borders Ben",
+        "role": "Principal Accounting Officer",
+        "type": "sale",
+        "shares": 114,
+        "price": 326.64,
+        "total": 37237,
+        "pct": 0.3,
+        "date": "2026-12-16"
+      },
+      {
+        "sym": "AAPL",
+        "name": "Newstead Jennifer",
+        "role": "SVP, GC and Government Affairs",
+        "type": "exercise+sell",
+        "shares": 2398,
+        "price": 332.42,
+        "total": 797143,
+        "pct": 13.3,
+        "date": "2026-12-15"
+      },
+      {
+        "sym": "AAPL",
+        "name": "Newstead Jennifer",
+        "role": "SVP, GC and Government Affairs",
+        "type": "sale",
+        "shares": 2398,
+        "price": 350.37,
+        "total": 840187,
+        "pct": 11.8,
+        "date": "2026-12-08"
+      },
+      {
+        "sym": "AAPL",
+        "name": "Newstead Jennifer",
+        "role": "SVP, GC and Government Affairs",
+        "type": "sale",
+        "shares": 2398,
+        "price": 350.93,
+        "total": 841530,
+        "pct": 10.5,
+        "date": "2026-12-01"
+      },
+      {
+        "sym": "AAPL",
+        "name": "Khan Sabih",
+        "role": "COO",
+        "type": "sale",
+        "shares": 55000,
+        "price": 356.26,
+        "total": 19594300,
+        "pct": 5.2,
+        "date": "2026-11-27"
+      },
+      {
+        "sym": "AAPL",
+        "name": "Khan Sabih",
+        "role": "COO",
+        "type": "sale",
+        "shares": 55000,
+        "price": 349.38,
+        "total": 19215900,
+        "pct": 4.9,
+        "date": "2026-11-25"
+      },
+      {
+        "sym": "AAPL",
+        "name": "Newstead Jennifer",
+        "role": "SVP, GC and Government Affairs",
+        "type": "sale",
+        "shares": 2398,
+        "price": 347.56,
+        "total": 833449,
+        "pct": 9.5,
+        "date": "2026-11-24"
+      },
+      {
+        "sym": "AAPL",
+        "name": "Newstead Jennifer",
+        "role": "SVP, GC and Government Affairs",
+        "type": "sale",
+        "shares": 2398,
+        "price": 352.77,
+        "total": 845942,
+        "pct": 8.7,
+        "date": "2026-11-17"
+      },
+      {
+        "sym": "AAPL",
+        "name": "LEVINSON ARTHUR D",
+        "role": "director",
+        "type": "sale",
+        "shares": 90000,
+        "price": 352.26,
+        "total": 31765653,
         "pct": 1.0,
         "date": "2026-11-16"
       },
       {
-        "sym": "MRVL",
-        "name": "Koopmans Chris",
-        "role": "President and COO",
+        "sym": "AAPL",
+        "name": "Newstead Jennifer",
+        "role": "SVP, GC and Government Affairs",
         "type": "sale",
-        "shares": 10000,
-        "price": 186.97,
-        "total": 1869700,
-        "pct": 4.7,
-        "date": "2026-11-02"
+        "shares": 2399,
+        "price": 351.36,
+        "total": 842913,
+        "pct": 8.0,
+        "date": "2026-11-10"
+      },
+      {
+        "sym": "AAPL",
+        "name": "Newstead Jennifer",
+        "role": "SVP, GC and Government Affairs",
+        "type": "sale",
+        "shares": 2399,
+        "price": 325.75,
+        "total": 781474,
+        "pct": 7.4,
+        "date": "2026-11-03"
+      },
+      {
+        "sym": "AAPL",
+        "name": "Newstead Jennifer",
+        "role": "SVP, GC and Government Affairs",
+        "type": "sale",
+        "shares": 2399,
+        "price": 343.36,
+        "total": 823721,
+        "pct": 6.9,
+        "date": "2026-10-27"
+      },
+      {
+        "sym": "AAPL",
+        "name": "Newstead Jennifer",
+        "role": "SVP, GC and Government Affairs",
+        "type": "sale",
+        "shares": 2399,
+        "price": 339.62,
+        "total": 814748,
+        "pct": 6.4,
+        "date": "2026-10-20"
       }
     ],
-    "BMNR": [
+    "RXRX": [
       {
-        "sym": "BMNR",
-        "name": "Sechan II Robert J",
-        "role": "director",
-        "type": "purchase",
-        "shares": 7017,
-        "price": 14.235,
-        "total": 99887,
-        "pct": 100.0,
-        "date": "2026-12-02"
-      },
-      {
-        "sym": "BMNR",
-        "name": "Lee Thomas Jong",
-        "role": "Executive Chairman",
-        "type": "purchase",
-        "shares": 6944,
-        "price": 14.2396,
-        "total": 98880,
-        "pct": 1.4,
-        "date": "2026-12-01"
-      }
-    ],
-    "NVDA": [
-      {
-        "sym": "NVDA",
-        "name": "Teter Timothy S.",
-        "role": "EVP, General Counsel and Sec",
+        "sym": "RXRX",
+        "name": "Khan Najat",
+        "role": "CEO and President",
         "type": "sale",
-        "shares": 30463,
-        "price": 127.2796,
-        "total": 3915374,
-        "pct": 0.2,
-        "date": "2026-12-14"
-      },
-      {
-        "sym": "NVDA",
-        "name": "Kress Colette",
-        "role": "EVP & Chief Financial Officer",
-        "type": "sale",
-        "shares": 7451,
-        "price": 130.8437,
-        "total": 980904,
-        "pct": 0.0,
-        "date": "2026-12-10"
-      },
-      {
-        "sym": "NVDA",
-        "name": "Dabiri John",
-        "role": "director",
-        "type": "sale",
-        "shares": 439,
-        "price": 129.72,
-        "total": 56947,
-        "pct": 2.9,
+        "shares": 17623,
+        "price": 3.103,
+        "total": 54684,
+        "pct": 0.9,
         "date": "2026-12-07"
+      },
+      {
+        "sym": "RXRX",
+        "name": "Borgeson Blake",
+        "role": "director",
+        "type": "sale",
+        "shares": 40000,
+        "price": 3.88,
+        "total": 155200,
+        "pct": 0.7,
+        "date": "2026-11-03"
+      },
+      {
+        "sym": "RXRX",
+        "name": "Borgeson Blake",
+        "role": "director",
+        "type": "sale",
+        "shares": 50000,
+        "price": 4.84,
+        "total": 242000,
+        "pct": 0.8,
+        "date": "2026-10-06"
+      },
+      {
+        "sym": "RXRX",
+        "name": "HERSHBERG ROBERT",
+        "role": "director",
+        "type": "exercise+sell",
+        "shares": 25000,
+        "price": 5.0,
+        "total": 125000,
+        "pct": 13.4,
+        "date": "2026-10-06"
       }
     ]
   },
@@ -4941,7 +4928,7 @@
       "event": "CPI MoM",
       "date": "2027-01-13",
       "estimate": null,
-      "previous": 0.3,
+      "previous": -0.1,
       "impact": "High"
     },
     {
@@ -4959,10 +4946,10 @@
       "impact": "High"
     },
     {
-      "event": "Core CPI YoY",
-      "date": "2027-01-13",
+      "event": "PPI MoM",
+      "date": "2027-01-14",
       "estimate": null,
-      "previous": 2.9,
+      "previous": -0.1,
       "impact": "High"
     },
     {
@@ -4973,10 +4960,28 @@
       "impact": "High"
     }
   ],
-  "macro_banner": "\u26a0 NFP Jan 8 (60K) \u00b7 Unemp Jan 8 (4.1%) \u00b7 CPI MoM Jan 13 \u00b7 Core CPI Jan 13 \u00b7 Retail Sales Jan 15",
+  "macro_banner": "\u26a0 NFP Jan 8 (60K) \u00b7 Unemp Jan 8 (4.1%) \u00b7 CPI MoM Jan 13 \u00b7 Core CPI Jan 13 \u00b7 PPI MoM Jan 14",
   "transcripts": {},
   "grades": {
     "changes": [
+      {
+        "sym": "KMX",
+        "date": "2026-12-18",
+        "firm": "JP Morgan",
+        "action": "upgrade",
+        "from": "Neutral",
+        "to": "Overweight",
+        "daysAgo": 14
+      },
+      {
+        "sym": "KMX",
+        "date": "2026-12-18",
+        "firm": "UBS",
+        "action": "upgrade",
+        "from": "Neutral",
+        "to": "Buy",
+        "daysAgo": 14
+      },
       {
         "sym": "ACN",
         "date": "2026-12-18",
@@ -4993,24 +4998,6 @@
         "action": "upgrade",
         "from": "Market Perform",
         "to": "Outperform",
-        "daysAgo": 14
-      },
-      {
-        "sym": "KMX",
-        "date": "2026-12-18",
-        "firm": "UBS",
-        "action": "upgrade",
-        "from": "Neutral",
-        "to": "Buy",
-        "daysAgo": 14
-      },
-      {
-        "sym": "KMX",
-        "date": "2026-12-18",
-        "firm": "JP Morgan",
-        "action": "upgrade",
-        "from": "Neutral",
-        "to": "Overweight",
         "daysAgo": 14
       },
       {
@@ -5041,21 +5028,21 @@
         "daysAgo": 17
       },
       {
-        "sym": "UBER",
-        "date": "2026-12-11",
-        "firm": "Wells Fargo",
-        "action": "downgrade",
-        "from": "Overweight",
-        "to": "Equal Weight",
-        "daysAgo": 21
-      },
-      {
         "sym": "NFLX",
         "date": "2026-12-11",
         "firm": "Piper Sandler",
         "action": "downgrade",
         "from": "Overweight",
         "to": "Neutral",
+        "daysAgo": 21
+      },
+      {
+        "sym": "UBER",
+        "date": "2026-12-11",
+        "firm": "Wells Fargo",
+        "action": "downgrade",
+        "from": "Overweight",
+        "to": "Equal Weight",
         "daysAgo": 21
       },
       {
@@ -5068,21 +5055,21 @@
         "daysAgo": 22
       },
       {
-        "sym": "ODFL",
-        "date": "2026-12-09",
-        "firm": "Morgan Stanley",
-        "action": "upgrade",
-        "from": "Equal Weight",
-        "to": "Overweight",
-        "daysAgo": 23
-      },
-      {
         "sym": "ADP",
         "date": "2026-12-09",
         "firm": "JP Morgan",
         "action": "upgrade",
         "from": "Underweight",
         "to": "Neutral",
+        "daysAgo": 23
+      },
+      {
+        "sym": "ODFL",
+        "date": "2026-12-09",
+        "firm": "Morgan Stanley",
+        "action": "upgrade",
+        "from": "Equal Weight",
+        "to": "Overweight",
         "daysAgo": 23
       },
       {
@@ -5140,21 +5127,21 @@
         "daysAgo": 38
       },
       {
-        "sym": "DKNG",
-        "date": "2026-11-23",
-        "firm": "Morgan Stanley",
-        "action": "downgrade",
-        "from": "Overweight",
-        "to": "Equal Weight",
-        "daysAgo": 39
-      },
-      {
         "sym": "NVDA",
         "date": "2026-11-23",
         "firm": "Bernstein",
         "action": "upgrade",
         "from": "Market Perform",
         "to": "Outperform",
+        "daysAgo": 39
+      },
+      {
+        "sym": "DKNG",
+        "date": "2026-11-23",
+        "firm": "Morgan Stanley",
+        "action": "downgrade",
+        "from": "Overweight",
+        "to": "Equal Weight",
         "daysAgo": 39
       },
       {
@@ -5187,7 +5174,52 @@
       {
         "sym": "NVDA",
         "date": "2026-11-12",
+        "firm": "Melius Research",
+        "action": "downgrade",
+        "from": "Buy",
+        "to": "Hold",
+        "daysAgo": 50
+      },
+      {
+        "sym": "NVDA",
+        "date": "2026-11-12",
+        "firm": "Evercore ISI Group",
+        "action": "downgrade",
+        "from": "Outperform",
+        "to": "In Line",
+        "daysAgo": 50
+      },
+      {
+        "sym": "NVDA",
+        "date": "2026-11-12",
+        "firm": "Oppenheimer",
+        "action": "downgrade",
+        "from": "Outperform",
+        "to": "Perform",
+        "daysAgo": 50
+      },
+      {
+        "sym": "NVDA",
+        "date": "2026-11-12",
         "firm": "Bernstein",
+        "action": "downgrade",
+        "from": "Outperform",
+        "to": "Market Perform",
+        "daysAgo": 50
+      },
+      {
+        "sym": "NVDA",
+        "date": "2026-11-12",
+        "firm": "Craig-Hallum",
+        "action": "downgrade",
+        "from": "Buy",
+        "to": "Hold",
+        "daysAgo": 50
+      },
+      {
+        "sym": "NVDA",
+        "date": "2026-11-12",
+        "firm": "William Blair",
         "action": "downgrade",
         "from": "Outperform",
         "to": "Market Perform",
@@ -5205,65 +5237,11 @@
       {
         "sym": "NVDA",
         "date": "2026-11-12",
-        "firm": "Craig-Hallum",
-        "action": "downgrade",
-        "from": "Buy",
-        "to": "Hold",
-        "daysAgo": 50
-      },
-      {
-        "sym": "NVDA",
-        "date": "2026-11-12",
-        "firm": "Melius Research",
-        "action": "downgrade",
-        "from": "Buy",
-        "to": "Hold",
-        "daysAgo": 50
-      },
-      {
-        "sym": "NVDA",
-        "date": "2026-11-12",
-        "firm": "Oppenheimer",
-        "action": "downgrade",
-        "from": "Outperform",
-        "to": "Perform",
-        "daysAgo": 50
-      },
-      {
-        "sym": "NVDA",
-        "date": "2026-11-12",
-        "firm": "Evercore ISI Group",
-        "action": "downgrade",
-        "from": "Outperform",
-        "to": "In Line",
-        "daysAgo": 50
-      },
-      {
-        "sym": "NVDA",
-        "date": "2026-11-12",
         "firm": "Keybanc",
         "action": "downgrade",
         "from": "Overweight",
         "to": "Sector Weight",
         "daysAgo": 50
-      },
-      {
-        "sym": "NVDA",
-        "date": "2026-11-12",
-        "firm": "William Blair",
-        "action": "downgrade",
-        "from": "Outperform",
-        "to": "Market Perform",
-        "daysAgo": 50
-      },
-      {
-        "sym": "AAPL",
-        "date": "2026-11-11",
-        "firm": "China Renaissance",
-        "action": "upgrade",
-        "from": "Hold",
-        "to": "Buy",
-        "daysAgo": 51
       },
       {
         "sym": "NVDA",
@@ -5275,6 +5253,15 @@
         "daysAgo": 51
       },
       {
+        "sym": "AAPL",
+        "date": "2026-11-11",
+        "firm": "China Renaissance",
+        "action": "upgrade",
+        "from": "Hold",
+        "to": "Buy",
+        "daysAgo": 51
+      },
+      {
         "sym": "DKNG",
         "date": "2026-11-10",
         "firm": "Wells Fargo",
@@ -5282,6 +5269,15 @@
         "from": "Overweight",
         "to": "Equal Weight",
         "daysAgo": 52
+      },
+      {
+        "sym": "DKNG",
+        "date": "2026-11-09",
+        "firm": "UBS",
+        "action": "downgrade",
+        "from": "Buy",
+        "to": "Neutral",
+        "daysAgo": 53
       },
       {
         "sym": "DKNG",
@@ -5302,15 +5298,6 @@
         "daysAgo": 53
       },
       {
-        "sym": "DKNG",
-        "date": "2026-11-09",
-        "firm": "UBS",
-        "action": "downgrade",
-        "from": "Buy",
-        "to": "Neutral",
-        "daysAgo": 53
-      },
-      {
         "sym": "SWKS",
         "date": "2026-11-05",
         "firm": "Barclays",
@@ -5318,15 +5305,6 @@
         "from": "Overweight",
         "to": "Equal Weight",
         "daysAgo": 57
-      },
-      {
-        "sym": "VST",
-        "date": "2026-11-04",
-        "firm": "Keybanc",
-        "action": "downgrade",
-        "from": "Overweight",
-        "to": "Sector Weight",
-        "daysAgo": 58
       },
       {
         "sym": "FISV",
@@ -5338,13 +5316,13 @@
         "daysAgo": 58
       },
       {
-        "sym": "MRVL",
-        "date": "2026-11-03",
-        "firm": "B of A Securities",
+        "sym": "VST",
+        "date": "2026-11-04",
+        "firm": "Keybanc",
         "action": "downgrade",
-        "from": "Buy",
-        "to": "Neutral",
-        "daysAgo": 59
+        "from": "Overweight",
+        "to": "Sector Weight",
+        "daysAgo": 58
       },
       {
         "sym": "MRVL",
@@ -5353,6 +5331,15 @@
         "action": "downgrade",
         "from": "Buy",
         "to": "Hold",
+        "daysAgo": 59
+      },
+      {
+        "sym": "MRVL",
+        "date": "2026-11-03",
+        "firm": "B of A Securities",
+        "action": "downgrade",
+        "from": "Buy",
+        "to": "Neutral",
         "daysAgo": 59
       },
       {
@@ -5383,21 +5370,21 @@
         "daysAgo": 67
       },
       {
-        "sym": "NFLX",
-        "date": "2026-10-22",
-        "firm": "Wolfe Research",
-        "action": "downgrade",
-        "from": "Outperform",
-        "to": "Peer Perform",
-        "daysAgo": 71
-      },
-      {
         "sym": "IONS",
         "date": "2026-10-22",
         "firm": "BMO Capital",
         "action": "upgrade",
         "from": "Market Perform",
         "to": "Outperform",
+        "daysAgo": 71
+      },
+      {
+        "sym": "NFLX",
+        "date": "2026-10-22",
+        "firm": "Wolfe Research",
+        "action": "downgrade",
+        "from": "Outperform",
+        "to": "Peer Perform",
         "daysAgo": 71
       },
       {
@@ -5437,15 +5424,6 @@
         "daysAgo": 73
       },
       {
-        "sym": "SPOT",
-        "date": "2026-10-15",
-        "firm": "StoneX",
-        "action": "downgrade",
-        "from": "Buy",
-        "to": "Hold",
-        "daysAgo": 78
-      },
-      {
         "sym": "KMX",
         "date": "2026-10-15",
         "firm": "B of A Securities",
@@ -5464,6 +5442,15 @@
         "daysAgo": 78
       },
       {
+        "sym": "SPOT",
+        "date": "2026-10-15",
+        "firm": "StoneX",
+        "action": "downgrade",
+        "from": "Buy",
+        "to": "Hold",
+        "daysAgo": 78
+      },
+      {
         "sym": "FISV",
         "date": "2026-10-08",
         "firm": "Oppenheimer",
@@ -5473,21 +5460,21 @@
         "daysAgo": 85
       },
       {
-        "sym": "ODFL",
-        "date": "2026-10-07",
-        "firm": "Wolfe Research",
-        "action": "upgrade",
-        "from": "Underperform",
-        "to": "Peer Perform",
-        "daysAgo": 86
-      },
-      {
         "sym": "MRVL",
         "date": "2026-10-07",
         "firm": "TD Cowen",
         "action": "upgrade",
         "from": "Hold",
         "to": "Buy",
+        "daysAgo": 86
+      },
+      {
+        "sym": "ODFL",
+        "date": "2026-10-07",
+        "firm": "Wolfe Research",
+        "action": "upgrade",
+        "from": "Underperform",
+        "to": "Peer Perform",
         "daysAgo": 86
       },
       {
