@@ -1,7 +1,7 @@
 {
   "meta": {
-    "run_date": "2027-01-01",
-    "run_utc": "2027-01-01T20:12:48Z"
+    "run_date": "2027-01-02",
+    "run_utc": "2027-01-02T00:54:37Z"
   },
   "signals": [
     {
@@ -2263,8 +2263,8 @@
       "buy": 3,
       "hold": 20,
       "sell": 7,
-      "pt_avg": 271.9,
-      "pt_median": 264.5,
+      "pt_avg": 278.13,
+      "pt_median": 282.5,
       "pt_low": 216,
       "pt_high": 353
     },
@@ -3037,6 +3037,20 @@
   ],
   "news": [
     {
+      "sym": "NVDA",
+      "title": "Prediction: Nvidia Will Cut Forward Guidance Within the First Few Months of 2027",
+      "site": "fool.com",
+      "published": "2027-01-01 17:33:02",
+      "url": "https://www.fool.com/investing/2027/01/01/prediction-nvidia-will-cut-forward-guidance-within-the-first-few-months-of-2027/"
+    },
+    {
+      "sym": "AMZN",
+      "title": "1 Reason to Buy Amazon Stock for the New Year",
+      "site": "fool.com",
+      "published": "2027-01-01 15:30:01",
+      "url": "https://www.fool.com/investing/2027/01/01/1-reason-to-buy-amazon-stock-for-the-new-year/"
+    },
+    {
       "sym": "GOOG",
       "title": "Oracle vs. Alphabet: Which Is the Better AI Cloud Stock to Own for the Next 3 Years?",
       "site": "fool.com",
@@ -3126,20 +3140,6 @@
       "site": "247wallst.com",
       "published": "2027-01-01 10:57:51",
       "url": "https://247wallst.com/investing/2027/01/01/this-1-power-stock-has-beaten-nvidia-since-2021-and-just-had-its-8th-straight-up-year/"
-    },
-    {
-      "sym": "MRVL",
-      "title": "EXCLUSIVE: AI Boom Faces a Political Reality Check in 2027: One Strategist Says \u2018Fake News,' Another Warns of Economic Fallout",
-      "site": "benzinga.com",
-      "published": "2027-01-01 10:30:06",
-      "url": "https://www.benzinga.com/markets/market-summary/26/01/64548033/exclusive-ai-boom-faces-a-political-reality-check-in-2027-one-strategist-says-fake-news-another-warns-of-economic-fallout"
-    },
-    {
-      "sym": "AAPL",
-      "title": "Apple Stock Is Beating the S&P 500 by 12 Points Since Tim Cook Stepped Down",
-      "site": "247wallst.com",
-      "published": "2027-01-01 10:12:44",
-      "url": "https://247wallst.com/investing/2027/01/01/apple-stock-is-beating-the-sp-500-by-12-points-since-tim-cook-stepped-down/"
     }
   ],
   "market": {
@@ -3165,10 +3165,10 @@
       "dayHigh": 35427
     },
     "BTCUSD": {
-      "price": 49010.44,
-      "chg": -311.998,
-      "chgPct": -0.63257,
-      "dayLow": 48735.49,
+      "price": 46737.43,
+      "chg": -2585.008,
+      "chgPct": -5.24104,
+      "dayLow": 46385.47,
       "dayHigh": 49581.598
     },
     "USDCAD": {
@@ -3194,457 +3194,17 @@
     }
   },
   "insider": {
-    "NVDA": [
+    "GOOG": [
       {
-        "sym": "NVDA",
-        "name": "Teter Timothy S.",
-        "role": "EVP, General Counsel and Sec",
-        "type": "sale",
-        "shares": 30463,
-        "price": 127.2796,
-        "total": 3915374,
-        "pct": 0.2,
-        "date": "2026-12-14"
-      },
-      {
-        "sym": "NVDA",
-        "name": "Kress Colette",
-        "role": "EVP & Chief Financial Officer",
-        "type": "sale",
-        "shares": 7451,
-        "price": 130.8437,
-        "total": 980904,
-        "pct": 0.0,
-        "date": "2026-12-10"
-      },
-      {
-        "sym": "NVDA",
-        "name": "Dabiri John",
+        "sym": "GOOG",
+        "name": "ARNOLD FRANCES",
         "role": "director",
         "type": "sale",
-        "shares": 439,
-        "price": 129.72,
-        "total": 56947,
-        "pct": 2.9,
-        "date": "2026-12-07"
-      }
-    ],
-    "BX": [
-      {
-        "sym": "BX",
-        "name": "Blackstone Holdings IV L.P.",
-        "role": "10 percent owner",
-        "type": "purchase",
-        "shares": 260525,
-        "price": 26.17,
-        "total": 6817939,
-        "pct": 1.0,
-        "date": "2026-12-22"
-      },
-      {
-        "sym": "BX",
-        "name": "Blackstone Holdings IV L.P.",
-        "role": "10 percent owner",
-        "type": "purchase",
-        "shares": 388222,
-        "price": 26.16,
-        "total": 10155887,
-        "pct": 1.3,
-        "date": "2026-11-20"
-      },
-      {
-        "sym": "BX",
-        "name": "Porat Ruth",
-        "role": "director",
-        "type": "purchase",
-        "shares": 452,
-        "price": 121.3769,
-        "total": 54557,
-        "pct": 0.6,
-        "date": "2026-11-09"
-      },
-      {
-        "sym": "BX",
-        "name": "Blackstone Holdings IV L.P.",
-        "role": "10 percent owner",
-        "type": "purchase",
-        "shares": 104053,
-        "price": 26.2,
-        "total": 2726189,
-        "pct": 0.9,
-        "date": "2026-10-21"
-      }
-    ],
-    "MRVL": [
-      {
-        "sym": "MRVL",
-        "name": "Durn Daniel",
-        "role": "Chief Financial Officer",
-        "type": "sale",
-        "shares": 1525,
-        "price": 173.655,
-        "total": 264824,
-        "pct": 11.7,
-        "date": "2026-12-18"
-      },
-      {
-        "sym": "MRVL",
-        "name": "MURPHY MATTHEW J",
-        "role": "Chairman of the Board and CEO",
-        "type": "sale",
-        "shares": 7500,
-        "price": 152.1,
-        "total": 1140750,
-        "pct": 1.0,
-        "date": "2026-12-15"
-      },
-      {
-        "sym": "MRVL",
-        "name": "Koopmans Chris",
-        "role": "President and COO",
-        "type": "sale",
-        "shares": 10000,
-        "price": 150.44,
-        "total": 1504400,
-        "pct": 4.9,
-        "date": "2026-12-01"
-      },
-      {
-        "sym": "MRVL",
-        "name": "MURPHY MATTHEW J",
-        "role": "Chairman of the Board and CEO",
-        "type": "sale",
-        "shares": 7500,
-        "price": 146.54,
-        "total": 1099050,
-        "pct": 1.0,
-        "date": "2026-11-16"
-      },
-      {
-        "sym": "MRVL",
-        "name": "Koopmans Chris",
-        "role": "President and COO",
-        "type": "sale",
-        "shares": 10000,
-        "price": 186.97,
-        "total": 1869700,
-        "pct": 4.7,
-        "date": "2026-11-02"
-      }
-    ],
-    "PGR": [
-      {
-        "sym": "PGR",
-        "name": "Broz Steven",
-        "role": "Chief Information Officer",
-        "type": "sale",
-        "shares": 1227,
-        "price": 226.39,
-        "total": 277781,
-        "pct": 4.4,
-        "date": "2026-12-21"
-      },
-      {
-        "sym": "PGR",
-        "name": "Clawson William L. II",
-        "role": "Chief Human Resources Officer",
-        "type": "sale",
-        "shares": 2734,
-        "price": 227.38,
-        "total": 621657,
-        "pct": 14.7,
-        "date": "2026-12-18"
-      },
-      {
-        "sym": "PGR",
-        "name": "Clawson William L. II",
-        "role": "Chief Human Resources Officer",
-        "type": "sale",
-        "shares": 2733,
-        "price": 236.22,
-        "total": 645589,
-        "pct": 12.8,
-        "date": "2026-11-30"
-      },
-      {
-        "sym": "PGR",
-        "name": "Broz Steven",
-        "role": "Chief Information Officer",
-        "type": "sale",
-        "shares": 1225,
-        "price": 233.39,
-        "total": 285903,
-        "pct": 4.3,
-        "date": "2026-11-20"
-      },
-      {
-        "sym": "PGR",
-        "name": "Broz Steven",
-        "role": "Chief Information Officer",
-        "type": "sale",
-        "shares": 1225,
-        "price": 223.32,
-        "total": 273567,
-        "pct": 4.1,
-        "date": "2026-10-22"
-      }
-    ],
-    "GERN": [
-      {
-        "sym": "GERN",
-        "name": "Williams Timothy",
-        "role": "EVP and Chief Legal Officer",
-        "type": "purchase",
-        "shares": 12000,
-        "price": 0.94,
-        "total": 11280,
-        "pct": 100.0,
-        "date": "2026-11-16"
-      },
-      {
-        "sym": "GERN",
-        "name": "Semerjian Harout",
-        "role": "President & CEO",
-        "type": "purchase",
-        "shares": 53500,
-        "price": 0.95,
-        "total": 50825,
-        "pct": 100.0,
-        "date": "2026-11-13"
-      }
-    ],
-    "DDD": [
-      {
-        "sym": "DDD",
-        "name": "ERICKSON THOMAS W",
-        "role": "director",
-        "type": "purchase",
-        "shares": 120000,
-        "price": 1.36,
-        "total": 163200,
-        "pct": 23.3,
-        "date": "2026-11-18"
-      },
-      {
-        "sym": "DDD",
-        "name": "KEVER JIM D",
-        "role": "director",
-        "type": "purchase",
-        "shares": 400000,
-        "price": 1.43,
-        "total": 572000,
-        "pct": 41.6,
-        "date": "2026-11-16"
-      }
-    ],
-    "ADP": [
-      {
-        "sym": "ADP",
-        "name": "Michaud Brian L.",
-        "role": "Executive VP",
-        "type": "sale",
-        "shares": 1200,
-        "price": 321.71,
-        "total": 386052,
-        "pct": 6.4,
-        "date": "2026-12-09"
-      },
-      {
-        "sym": "ADP",
-        "name": "Orihuela Samantha D",
-        "role": "Chief Marketing Officer",
-        "type": "exercise+sell",
-        "shares": 2026,
-        "price": 306.905,
-        "total": 622327,
-        "pct": 9.7,
-        "date": "2026-11-20"
-      }
-    ],
-    "IONS": [
-      {
-        "sym": "IONS",
-        "name": "Hayden Michael R",
-        "role": "director",
-        "type": "purchase",
-        "shares": 5000,
-        "price": 29.64,
-        "total": 148200,
-        "pct": 18.5,
-        "date": "2026-11-10"
-      },
-      {
-        "sym": "IONS",
-        "name": "Devers Shannon L.",
-        "role": "EVP, Chief Human Resources Ofc",
-        "type": "sale",
-        "shares": 1357,
-        "price": 43.5386,
-        "total": 59082,
-        "pct": 7.1,
-        "date": "2026-10-16"
-      },
-      {
-        "sym": "IONS",
-        "name": "Swayze Eric",
-        "role": "EVP Research",
-        "type": "sale",
-        "shares": 53,
-        "price": 43.5389,
-        "total": 2308,
-        "pct": 12.0,
-        "date": "2026-10-16"
-      }
-    ],
-    "KULR": [
-      {
-        "sym": "KULR",
-        "name": "Yamamoto Jay Koichi",
-        "role": "General Counsel & Secretary",
-        "type": "purchase",
-        "shares": 15000,
-        "price": 1.3,
-        "total": 19500,
-        "pct": 8.2,
-        "date": "2026-12-10"
-      },
-      {
-        "sym": "KULR",
-        "name": "Kimel Michael Philip",
-        "role": "Chief Financial Officer",
-        "type": "purchase",
-        "shares": 13000,
-        "price": 1.3089,
-        "total": 17016,
-        "pct": 6.1,
-        "date": "2026-12-10"
-      }
-    ],
-    "HOOD": [
-      {
-        "sym": "HOOD",
-        "name": "Bazzano Dara",
-        "role": "Chief Accounting Officer",
-        "type": "sale",
-        "shares": 1214,
-        "price": 70.0,
-        "total": 84980,
-        "pct": 34.0,
-        "date": "2026-12-17"
-      },
-      {
-        "sym": "HOOD",
-        "name": "Bhatt Baiju",
-        "role": "director",
-        "type": "conversion+sell",
-        "shares": 72255,
-        "price": 67.1048,
-        "total": 4878806,
-        "pct": 43.8,
-        "date": "2026-12-11"
-      },
-      {
-        "sym": "HOOD",
-        "name": "Malka Meyer",
-        "role": "director",
-        "type": "purchase",
-        "shares": 222000,
-        "price": 67.3053,
-        "total": 14941777,
-        "pct": 5.1,
-        "date": "2026-12-11"
-      },
-      {
-        "sym": "HOOD",
-        "name": "Verma Shiv",
-        "role": "Chief Financial Officer",
-        "type": "sale",
-        "shares": 5000,
-        "price": 70.722,
-        "total": 363608,
-        "pct": 0.7,
-        "date": "2026-12-03"
-      }
-    ],
-    "KMB": [
-      {
-        "sym": "KMB",
-        "name": "Perry Kirk",
-        "role": "director",
-        "type": "sale",
-        "shares": 48551,
-        "price": 107.935,
-        "total": 5240352,
-        "pct": 100.0,
-        "date": "2026-11-24"
-      }
-    ],
-    "PCVX": [
-      {
-        "sym": "PCVX",
-        "name": "Cowan Elvia",
-        "role": "SVP, Finance & CAO",
-        "type": "exercise+sell",
-        "shares": 7000,
-        "price": 48.93,
-        "total": 344650,
-        "pct": 17.5,
-        "date": "2026-12-17"
-      },
-      {
-        "sym": "PCVX",
-        "name": "Cowan Elvia",
-        "role": "SVP, Finance & CAO",
-        "type": "exercise+sell",
-        "shares": 7670,
-        "price": 46.63,
-        "total": 357357,
-        "pct": 10.3,
-        "date": "2026-12-16"
-      },
-      {
-        "sym": "PCVX",
-        "name": "Cowan Elvia",
-        "role": "SVP, Finance & CAO",
-        "type": "sale",
-        "shares": 1668,
-        "price": 48.069,
-        "total": 80182,
-        "pct": 6.0,
-        "date": "2026-12-15"
-      },
-      {
-        "sym": "PCVX",
-        "name": "GUGGENHIME ANDREW",
-        "role": "PRESIDENT AND CFO",
-        "type": "exercise+sell",
-        "shares": 31000,
-        "price": 53.0,
-        "total": 1643000,
-        "pct": 24.5,
-        "date": "2026-12-03"
-      },
-      {
-        "sym": "PCVX",
-        "name": "Wassil Jim",
-        "role": "EVP, Chief Scientific Ofc, COO",
-        "type": "exercise+sell",
-        "shares": 2250,
-        "price": 48.189,
-        "total": 112836,
-        "pct": 0.1,
-        "date": "2026-12-01"
-      },
-      {
-        "sym": "PCVX",
-        "name": "PICKERING GRANT",
-        "role": "CHIEF EXECUTIVE OFFICER",
-        "type": "exercise+sell",
-        "shares": 32000,
-        "price": 62.936,
-        "total": 2019597,
-        "pct": 5.0,
-        "date": "2026-11-27"
+        "shares": 82,
+        "price": 277.24,
+        "total": 22734,
+        "pct": 0.4,
+        "date": "2026-12-31"
       }
     ],
     "XYZ": [
@@ -3869,28 +3429,39 @@
         "date": "2026-10-07"
       }
     ],
-    "BMNR": [
+    "IONS": [
       {
-        "sym": "BMNR",
-        "name": "Sechan II Robert J",
+        "sym": "IONS",
+        "name": "Hayden Michael R",
         "role": "director",
         "type": "purchase",
-        "shares": 7017,
-        "price": 14.235,
-        "total": 99887,
-        "pct": 100.0,
-        "date": "2026-12-02"
+        "shares": 5000,
+        "price": 29.64,
+        "total": 148200,
+        "pct": 18.5,
+        "date": "2026-11-10"
       },
       {
-        "sym": "BMNR",
-        "name": "Lee Thomas Jong",
-        "role": "Executive Chairman",
-        "type": "purchase",
-        "shares": 6944,
-        "price": 14.2396,
-        "total": 98880,
-        "pct": 1.4,
-        "date": "2026-12-01"
+        "sym": "IONS",
+        "name": "Devers Shannon L.",
+        "role": "EVP, Chief Human Resources Ofc",
+        "type": "sale",
+        "shares": 1357,
+        "price": 43.5386,
+        "total": 59082,
+        "pct": 7.1,
+        "date": "2026-10-16"
+      },
+      {
+        "sym": "IONS",
+        "name": "Swayze Eric",
+        "role": "EVP Research",
+        "type": "sale",
+        "shares": 53,
+        "price": 43.5389,
+        "total": 2308,
+        "pct": 12.0,
+        "date": "2026-10-16"
       }
     ],
     "SPXC": [
@@ -3917,159 +3488,50 @@
         "date": "2026-11-03"
       }
     ],
-    "ODFL": [
+    "HOOD": [
       {
-        "sym": "ODFL",
-        "name": "Stith Thomas A. III",
+        "sym": "HOOD",
+        "name": "Bazzano Dara",
+        "role": "Chief Accounting Officer",
+        "type": "sale",
+        "shares": 1214,
+        "price": 70.0,
+        "total": 84980,
+        "pct": 34.0,
+        "date": "2026-12-17"
+      },
+      {
+        "sym": "HOOD",
+        "name": "Bhatt Baiju",
         "role": "director",
-        "type": "sale",
-        "shares": 550,
-        "price": 173.83,
-        "total": 95606,
-        "pct": 11.4,
-        "date": "2026-11-13"
-      }
-    ],
-    "AMZN": [
-      {
-        "sym": "AMZN",
-        "name": "Herrington Douglas J",
-        "role": "CEO Worldwide Amazon Stores",
-        "type": "sale",
-        "shares": 1000,
-        "price": 254.52,
-        "total": 254520,
-        "pct": 0.2,
-        "date": "2026-12-01"
+        "type": "conversion+sell",
+        "shares": 72255,
+        "price": 67.1048,
+        "total": 4878806,
+        "pct": 43.8,
+        "date": "2026-12-11"
       },
       {
-        "sym": "AMZN",
-        "name": "Jassy Andrew R",
-        "role": "President and CEO",
-        "type": "sale",
-        "shares": 20000,
-        "price": 251.5436,
-        "total": 5126831,
-        "pct": 0.0,
-        "date": "2026-11-23"
-      },
-      {
-        "sym": "AMZN",
-        "name": "Garman Matthew S",
-        "role": "CEO Amazon Web Services",
-        "type": "sale",
-        "shares": 13934,
-        "price": 252.7204,
-        "total": 3571289,
-        "pct": 1.2,
-        "date": "2026-11-23"
-      }
-    ],
-    "PYPL": [
-      {
-        "sym": "PYPL",
-        "name": "Kereere Suzan",
-        "role": "Pres., Payment Serv. & Crypto",
-        "type": "sale",
-        "shares": 3378,
-        "price": 57.9871,
-        "total": 195880,
-        "pct": 9.8,
-        "date": "2026-12-03"
-      },
-      {
-        "sym": "PYPL",
-        "name": "Natali Chris",
-        "role": "SVP, Chief Accounting Officer",
-        "type": "sale",
-        "shares": 424,
-        "price": 57.58,
-        "total": 24414,
-        "pct": 9.6,
-        "date": "2026-12-03"
-      },
-      {
-        "sym": "PYPL",
-        "name": "Keller Frank",
-        "role": "Pres., Checkout Sol. & PayPal",
-        "type": "sale",
-        "shares": 4612,
-        "price": 57.636,
-        "total": 265817,
-        "pct": 10.0,
-        "date": "2026-12-03"
-      }
-    ],
-    "NFLX": [
-      {
-        "sym": "NFLX",
-        "name": "Peters Gregory K",
-        "role": "Co-CEO",
-        "type": "sale",
-        "shares": 27312,
-        "price": 63.6186,
-        "total": 1737551,
-        "pct": 18.6,
-        "date": "2026-11-09"
-      },
-      {
-        "sym": "NFLX",
-        "name": "SARANDOS THEODORE A",
-        "role": "Co-CEO",
-        "type": "sale",
-        "shares": 27312,
-        "price": 66.1998,
-        "total": 1808049,
-        "pct": 13.2,
-        "date": "2026-11-04"
-      }
-    ],
-    "VST": [
-      {
-        "sym": "VST",
-        "name": "Moore Stephanie Zapata",
-        "role": "EVP and General Counsel",
-        "type": "sale",
-        "shares": 200,
-        "price": 150.005,
-        "total": 30001,
-        "pct": 0.2,
-        "date": "2026-12-21"
-      },
-      {
-        "sym": "VST",
-        "name": "Moldovan Kristopher E.",
-        "role": "EVP and CFO",
-        "type": "sale",
-        "shares": 20000,
-        "price": 165.0,
-        "total": 3300000,
-        "pct": 10.0,
-        "date": "2026-10-07"
-      },
-      {
-        "sym": "VST",
-        "name": "HUDSON SCOTT A",
-        "role": "EVP & President Vistra Retail",
-        "type": "sale",
-        "shares": 22222,
-        "price": 160.14,
-        "total": 3558631,
-        "pct": 6.7,
-        "date": "2026-10-06"
-      }
-    ],
-    "VKTX": [
-      {
-        "sym": "VKTX",
-        "name": "Rowland Charles A Jr",
+        "sym": "HOOD",
+        "name": "Malka Meyer",
         "role": "director",
-        "type": "exercise+sell",
-        "shares": 32000,
-        "price": 40.2885,
-        "total": 1289232,
-        "pct": 58.0,
-        "date": "2026-12-10"
+        "type": "purchase",
+        "shares": 222000,
+        "price": 67.3053,
+        "total": 14941777,
+        "pct": 5.1,
+        "date": "2026-12-11"
+      },
+      {
+        "sym": "HOOD",
+        "name": "Verma Shiv",
+        "role": "Chief Financial Officer",
+        "type": "sale",
+        "shares": 5000,
+        "price": 70.722,
+        "total": 363608,
+        "pct": 0.7,
+        "date": "2026-12-03"
       }
     ],
     "ZONE": [
@@ -4107,107 +3569,304 @@
         "date": "2026-10-13"
       }
     ],
-    "BABA": [
+    "VKTX": [
       {
-        "sym": "BABA",
-        "name": "Jiang Fan (FJ)",
-        "role": "CEO of Business Group",
-        "type": "sale",
-        "shares": 13579,
-        "price": 10.45,
-        "total": 141901,
-        "pct": 1.1,
-        "date": "2026-12-28"
-      },
-      {
-        "sym": "BABA",
-        "name": "Xu Hong",
-        "role": "Chief Financial Officer",
-        "type": "sale",
-        "shares": 13046,
-        "price": 10.45,
-        "total": 136331,
-        "pct": 1.2,
-        "date": "2026-12-28"
-      },
-      {
-        "sym": "BABA",
-        "name": "Jiang Fang",
-        "role": "Chief People Officer",
-        "type": "sale",
-        "shares": 4889,
-        "price": 10.45,
-        "total": 51090,
-        "pct": 0.1,
-        "date": "2026-12-28"
-      },
-      {
-        "sym": "BABA",
-        "name": "Yu Siying",
-        "role": "General Counsel",
-        "type": "sale",
-        "shares": 6772,
-        "price": 10.45,
-        "total": 70767,
-        "pct": 1.1,
-        "date": "2026-12-28"
-      }
-    ],
-    "MSTR": [
-      {
-        "sym": "MSTR",
-        "name": "Patten Jarrod M",
+        "sym": "VKTX",
+        "name": "Rowland Charles A Jr",
         "role": "director",
         "type": "exercise+sell",
-        "shares": 1900,
-        "price": 53.025,
-        "total": 100282,
-        "pct": 3.1,
+        "shares": 32000,
+        "price": 40.2885,
+        "total": 1289232,
+        "pct": 58.0,
+        "date": "2026-12-10"
+      }
+    ],
+    "ASST": [
+      {
+        "sym": "ASST",
+        "name": "Pham Benjamin",
+        "role": "Chief Financial Officer",
+        "type": "sale",
+        "shares": 4209,
+        "price": 31.3343,
+        "total": 131886,
+        "pct": 19.5,
+        "date": "2026-10-05"
+      },
+      {
+        "sym": "ASST",
+        "name": "Cole Matthew Ryan",
+        "role": "Chief Executive Officer",
+        "type": "sale",
+        "shares": 58789,
+        "price": 31.3343,
+        "total": 1842112,
+        "pct": 6.5,
+        "date": "2026-10-05"
+      },
+      {
+        "sym": "ASST",
+        "name": "MACEY JONATHAN R",
+        "role": "director",
+        "type": "sale",
+        "shares": 6700,
+        "price": 30.32,
+        "total": 203144,
+        "pct": 45.2,
+        "date": "2026-10-05"
+      },
+      {
+        "sym": "ASST",
+        "name": "Lavish James",
+        "role": "director",
+        "type": "sale",
+        "shares": 6000,
+        "price": 30.755,
+        "total": 184530,
+        "pct": 40.5,
+        "date": "2026-10-05"
+      },
+      {
+        "sym": "ASST",
+        "name": "Beirne Brian Logan",
+        "role": "Chief Legal Officer",
+        "type": "sale",
+        "shares": 20077,
+        "price": 31.3343,
+        "total": 629099,
+        "pct": 32.6,
+        "date": "2026-10-05"
+      },
+      {
+        "sym": "ASST",
+        "name": "Sarkhani Arshia",
+        "role": "Chief Marketing Officer",
+        "type": "sale",
+        "shares": 5634,
+        "price": 31.3343,
+        "total": 176537,
+        "pct": 32.3,
+        "date": "2026-10-05"
+      }
+    ],
+    "PCVX": [
+      {
+        "sym": "PCVX",
+        "name": "Cowan Elvia",
+        "role": "SVP, Finance & CAO",
+        "type": "exercise+sell",
+        "shares": 7000,
+        "price": 48.93,
+        "total": 344650,
+        "pct": 17.5,
+        "date": "2026-12-17"
+      },
+      {
+        "sym": "PCVX",
+        "name": "Cowan Elvia",
+        "role": "SVP, Finance & CAO",
+        "type": "exercise+sell",
+        "shares": 7670,
+        "price": 46.63,
+        "total": 357357,
+        "pct": 10.3,
         "date": "2026-12-16"
       },
       {
-        "sym": "MSTR",
-        "name": "Patten Jarrod M",
-        "role": "director",
-        "type": "exercise+sell",
-        "shares": 950,
-        "price": 57.045,
-        "total": 54193,
-        "pct": 3.2,
+        "sym": "PCVX",
+        "name": "Cowan Elvia",
+        "role": "SVP, Finance & CAO",
+        "type": "sale",
+        "shares": 1668,
+        "price": 48.069,
+        "total": 80182,
+        "pct": 6.0,
         "date": "2026-12-15"
       },
       {
-        "sym": "MSTR",
-        "name": "Patten Jarrod M",
-        "role": "director",
+        "sym": "PCVX",
+        "name": "GUGGENHIME ANDREW",
+        "role": "PRESIDENT AND CFO",
         "type": "exercise+sell",
-        "shares": 950,
-        "price": 61.355,
-        "total": 58287,
-        "pct": 3.2,
-        "date": "2026-12-11"
+        "shares": 31000,
+        "price": 53.0,
+        "total": 1643000,
+        "pct": 24.5,
+        "date": "2026-12-03"
       },
       {
-        "sym": "MSTR",
-        "name": "Chow Thomas C.",
-        "role": "EVP & General Counsel",
+        "sym": "PCVX",
+        "name": "Wassil Jim",
+        "role": "EVP, Chief Scientific Ofc, COO",
+        "type": "exercise+sell",
+        "shares": 2250,
+        "price": 48.189,
+        "total": 112836,
+        "pct": 0.1,
+        "date": "2026-12-01"
+      },
+      {
+        "sym": "PCVX",
+        "name": "PICKERING GRANT",
+        "role": "CHIEF EXECUTIVE OFFICER",
+        "type": "exercise+sell",
+        "shares": 32000,
+        "price": 62.936,
+        "total": 2019597,
+        "pct": 5.0,
+        "date": "2026-11-27"
+      }
+    ],
+    "MRVL": [
+      {
+        "sym": "MRVL",
+        "name": "Durn Daniel",
+        "role": "Chief Financial Officer",
         "type": "sale",
-        "shares": 906,
-        "price": 64.99,
-        "total": 57717,
-        "pct": 3.0,
-        "date": "2026-12-08"
+        "shares": 1525,
+        "price": 173.655,
+        "total": 264824,
+        "pct": 11.7,
+        "date": "2026-12-18"
       },
       {
-        "sym": "MSTR",
-        "name": "Patten Jarrod M",
-        "role": "director",
+        "sym": "MRVL",
+        "name": "MURPHY MATTHEW J",
+        "role": "Chairman of the Board and CEO",
+        "type": "sale",
+        "shares": 7500,
+        "price": 152.1,
+        "total": 1140750,
+        "pct": 1.0,
+        "date": "2026-12-15"
+      },
+      {
+        "sym": "MRVL",
+        "name": "Koopmans Chris",
+        "role": "President and COO",
+        "type": "sale",
+        "shares": 10000,
+        "price": 150.44,
+        "total": 1504400,
+        "pct": 4.9,
+        "date": "2026-12-01"
+      },
+      {
+        "sym": "MRVL",
+        "name": "MURPHY MATTHEW J",
+        "role": "Chairman of the Board and CEO",
+        "type": "sale",
+        "shares": 7500,
+        "price": 146.54,
+        "total": 1099050,
+        "pct": 1.0,
+        "date": "2026-11-16"
+      },
+      {
+        "sym": "MRVL",
+        "name": "Koopmans Chris",
+        "role": "President and COO",
+        "type": "sale",
+        "shares": 10000,
+        "price": 186.97,
+        "total": 1869700,
+        "pct": 4.7,
+        "date": "2026-11-02"
+      }
+    ],
+    "SPOT": [
+      {
+        "sym": "SPOT",
+        "name": "Jenkins Dustee",
+        "role": "Chief Public Affairs Officer",
         "type": "exercise+sell",
-        "shares": 950,
-        "price": 143.0,
-        "total": 135850,
+        "shares": 2557,
+        "price": 626.865,
+        "total": 1604367,
         "pct": 2.9,
-        "date": "2026-11-04"
+        "date": "2026-12-10"
+      },
+      {
+        "sym": "SPOT",
+        "name": "Soderstrom Gustav",
+        "role": "Co-Chief Executive Officer",
+        "type": "exercise+sell",
+        "shares": 20910,
+        "price": 638.38,
+        "total": 13468473,
+        "pct": 1.1,
+        "date": "2026-12-08"
+      }
+    ],
+    "BX": [
+      {
+        "sym": "BX",
+        "name": "Blackstone Holdings IV L.P.",
+        "role": "10 percent owner",
+        "type": "purchase",
+        "shares": 260525,
+        "price": 26.17,
+        "total": 6817939,
+        "pct": 1.0,
+        "date": "2026-12-22"
+      },
+      {
+        "sym": "BX",
+        "name": "Blackstone Holdings IV L.P.",
+        "role": "10 percent owner",
+        "type": "purchase",
+        "shares": 388222,
+        "price": 26.16,
+        "total": 10155887,
+        "pct": 1.3,
+        "date": "2026-11-20"
+      },
+      {
+        "sym": "BX",
+        "name": "Porat Ruth",
+        "role": "director",
+        "type": "purchase",
+        "shares": 452,
+        "price": 121.3769,
+        "total": 54557,
+        "pct": 0.6,
+        "date": "2026-11-09"
+      },
+      {
+        "sym": "BX",
+        "name": "Blackstone Holdings IV L.P.",
+        "role": "10 percent owner",
+        "type": "purchase",
+        "shares": 104053,
+        "price": 26.2,
+        "total": 2726189,
+        "pct": 0.9,
+        "date": "2026-10-21"
+      }
+    ],
+    "ADP": [
+      {
+        "sym": "ADP",
+        "name": "Michaud Brian L.",
+        "role": "Executive VP",
+        "type": "sale",
+        "shares": 1200,
+        "price": 321.71,
+        "total": 386052,
+        "pct": 6.4,
+        "date": "2026-12-09"
+      },
+      {
+        "sym": "ADP",
+        "name": "Orihuela Samantha D",
+        "role": "Chief Marketing Officer",
+        "type": "exercise+sell",
+        "shares": 2026,
+        "price": 306.905,
+        "total": 622327,
+        "pct": 9.7,
+        "date": "2026-11-20"
       }
     ],
     "MRK": [
@@ -4221,74 +3880,6 @@
         "total": 8611875,
         "pct": 34.0,
         "date": "2026-11-12"
-      }
-    ],
-    "MORN": [
-      {
-        "sym": "MORN",
-        "name": "Mansueto Joseph D",
-        "role": "Executive Chairman",
-        "type": "sale",
-        "shares": 69,
-        "price": 234.5183,
-        "total": 16474,
-        "pct": 0.0,
-        "date": "2026-12-02"
-      },
-      {
-        "sym": "MORN",
-        "name": "Mansueto Joseph D",
-        "role": "Executive Chairman",
-        "type": "sale",
-        "shares": 5916,
-        "price": 232.5594,
-        "total": 1376290,
-        "pct": 0.1,
-        "date": "2026-12-01"
-      },
-      {
-        "sym": "MORN",
-        "name": "Mansueto Joseph D",
-        "role": "Executive Chairman",
-        "type": "sale",
-        "shares": 96,
-        "price": 234.75,
-        "total": 22536,
-        "pct": 0.0,
-        "date": "2026-11-30"
-      },
-      {
-        "sym": "MORN",
-        "name": "Mansueto Joseph D",
-        "role": "Executive Chairman",
-        "type": "sale",
-        "shares": 6368,
-        "price": 237.3576,
-        "total": 1517801,
-        "pct": 0.0,
-        "date": "2026-11-25"
-      },
-      {
-        "sym": "MORN",
-        "name": "Mansueto Joseph D",
-        "role": "Executive Chairman",
-        "type": "sale",
-        "shares": 7250,
-        "price": 234.1598,
-        "total": 1736408,
-        "pct": 0.0,
-        "date": "2026-11-24"
-      },
-      {
-        "sym": "MORN",
-        "name": "Mansueto Joseph D",
-        "role": "Executive Chairman",
-        "type": "sale",
-        "shares": 7250,
-        "price": 232.8408,
-        "total": 1691036,
-        "pct": 0.1,
-        "date": "2026-11-23"
       }
     ],
     "SOUN": [
@@ -4370,28 +3961,89 @@
         "date": "2026-12-15"
       }
     ],
-    "SPOT": [
+    "BMNR": [
       {
-        "sym": "SPOT",
-        "name": "Jenkins Dustee",
-        "role": "Chief Public Affairs Officer",
+        "sym": "BMNR",
+        "name": "Sechan II Robert J",
+        "role": "director",
+        "type": "purchase",
+        "shares": 7017,
+        "price": 14.235,
+        "total": 99887,
+        "pct": 100.0,
+        "date": "2026-12-02"
+      },
+      {
+        "sym": "BMNR",
+        "name": "Lee Thomas Jong",
+        "role": "Executive Chairman",
+        "type": "purchase",
+        "shares": 6944,
+        "price": 14.2396,
+        "total": 98880,
+        "pct": 1.4,
+        "date": "2026-12-01"
+      }
+    ],
+    "SPCX": [
+      {
+        "sym": "SPCX",
+        "name": "Shotwell Gwynne",
+        "role": "President and COO",
         "type": "exercise+sell",
-        "shares": 2557,
-        "price": 626.865,
-        "total": 1604367,
-        "pct": 2.9,
+        "shares": 123970,
+        "price": 151.66,
+        "total": 18870732,
+        "pct": 1.6,
+        "date": "2026-12-21"
+      }
+    ],
+    "DDD": [
+      {
+        "sym": "DDD",
+        "name": "ERICKSON THOMAS W",
+        "role": "director",
+        "type": "purchase",
+        "shares": 120000,
+        "price": 1.36,
+        "total": 163200,
+        "pct": 23.3,
+        "date": "2026-11-18"
+      },
+      {
+        "sym": "DDD",
+        "name": "KEVER JIM D",
+        "role": "director",
+        "type": "purchase",
+        "shares": 400000,
+        "price": 1.43,
+        "total": 572000,
+        "pct": 41.6,
+        "date": "2026-11-16"
+      }
+    ],
+    "KULR": [
+      {
+        "sym": "KULR",
+        "name": "Yamamoto Jay Koichi",
+        "role": "General Counsel & Secretary",
+        "type": "purchase",
+        "shares": 15000,
+        "price": 1.3,
+        "total": 19500,
+        "pct": 8.2,
         "date": "2026-12-10"
       },
       {
-        "sym": "SPOT",
-        "name": "Soderstrom Gustav",
-        "role": "Co-Chief Executive Officer",
-        "type": "exercise+sell",
-        "shares": 20910,
-        "price": 638.38,
-        "total": 13468473,
-        "pct": 1.1,
-        "date": "2026-12-08"
+        "sym": "KULR",
+        "name": "Kimel Michael Philip",
+        "role": "Chief Financial Officer",
+        "type": "purchase",
+        "shares": 13000,
+        "price": 1.3089,
+        "total": 17016,
+        "pct": 6.1,
+        "date": "2026-12-10"
       }
     ],
     "DIS": [
@@ -4418,100 +4070,6 @@
         "date": "2026-12-15"
       }
     ],
-    "ASST": [
-      {
-        "sym": "ASST",
-        "name": "Pham Benjamin",
-        "role": "Chief Financial Officer",
-        "type": "sale",
-        "shares": 4209,
-        "price": 31.3343,
-        "total": 131886,
-        "pct": 19.5,
-        "date": "2026-10-05"
-      },
-      {
-        "sym": "ASST",
-        "name": "Cole Matthew Ryan",
-        "role": "Chief Executive Officer",
-        "type": "sale",
-        "shares": 58789,
-        "price": 31.3343,
-        "total": 1842112,
-        "pct": 6.5,
-        "date": "2026-10-05"
-      },
-      {
-        "sym": "ASST",
-        "name": "MACEY JONATHAN R",
-        "role": "director",
-        "type": "sale",
-        "shares": 6700,
-        "price": 30.32,
-        "total": 203144,
-        "pct": 45.2,
-        "date": "2026-10-05"
-      },
-      {
-        "sym": "ASST",
-        "name": "Lavish James",
-        "role": "director",
-        "type": "sale",
-        "shares": 6000,
-        "price": 30.755,
-        "total": 184530,
-        "pct": 40.5,
-        "date": "2026-10-05"
-      },
-      {
-        "sym": "ASST",
-        "name": "Beirne Brian Logan",
-        "role": "Chief Legal Officer",
-        "type": "sale",
-        "shares": 20077,
-        "price": 31.3343,
-        "total": 629099,
-        "pct": 32.6,
-        "date": "2026-10-05"
-      },
-      {
-        "sym": "ASST",
-        "name": "Sarkhani Arshia",
-        "role": "Chief Marketing Officer",
-        "type": "sale",
-        "shares": 5634,
-        "price": 31.3343,
-        "total": 176537,
-        "pct": 32.3,
-        "date": "2026-10-05"
-      }
-    ],
-    "SPCX": [
-      {
-        "sym": "SPCX",
-        "name": "Shotwell Gwynne",
-        "role": "President and COO",
-        "type": "exercise+sell",
-        "shares": 123970,
-        "price": 151.66,
-        "total": 18870732,
-        "pct": 1.6,
-        "date": "2026-12-21"
-      }
-    ],
-    "SBAC": [
-      {
-        "sym": "SBAC",
-        "name": "STOOPS JEFFREY",
-        "role": "director, other: CHAIRMAN",
-        "type": "sale",
-        "shares": 49098,
-        "price": 185.0,
-        "total": 9083130,
-        "pct": 38.8,
-        "date": "2026-12-16"
-      }
-    ],
     "UPS": [
       {
         "sym": "UPS",
@@ -4525,50 +4083,63 @@
         "date": "2026-10-28"
       }
     ],
-    "AMT": [
+    "RXRX": [
       {
-        "sym": "AMT",
-        "name": "Font Juan",
-        "role": "SVP, Pres. & CEO, CoreSite",
+        "sym": "RXRX",
+        "name": "Khan Najat",
+        "role": "CEO and President",
         "type": "sale",
-        "shares": 592,
-        "price": 189.63,
-        "total": 112261,
-        "pct": 2.1,
-        "date": "2026-10-30"
+        "shares": 17623,
+        "price": 3.103,
+        "total": 54684,
+        "pct": 0.9,
+        "date": "2026-12-07"
       },
       {
-        "sym": "AMT",
-        "name": "Dowling Ruth T",
-        "role": "EVP, Chief Admin Ofr, GC & Sec",
-        "type": "sale",
-        "shares": 952,
-        "price": 185.81,
-        "total": 176891,
-        "pct": 3.5,
-        "date": "2026-10-29"
-      },
-      {
-        "sym": "AMT",
-        "name": "Dowling Ruth T",
-        "role": "EVP, Chief Admin Ofr, GC & Sec",
-        "type": "sale",
-        "shares": 626,
-        "price": 182.0,
-        "total": 113932,
-        "pct": 2.3,
-        "date": "2026-10-28"
-      },
-      {
-        "sym": "AMT",
-        "name": "Clarke Teresa Hillary",
+        "sym": "RXRX",
+        "name": "Borgeson Blake",
         "role": "director",
-        "type": "purchase",
-        "shares": 42,
-        "price": 183.2,
-        "total": 7694,
+        "type": "sale",
+        "shares": 40000,
+        "price": 3.88,
+        "total": 155200,
         "pct": 0.7,
-        "date": "2026-10-20"
+        "date": "2026-11-03"
+      },
+      {
+        "sym": "RXRX",
+        "name": "Borgeson Blake",
+        "role": "director",
+        "type": "sale",
+        "shares": 50000,
+        "price": 4.84,
+        "total": 242000,
+        "pct": 0.8,
+        "date": "2026-10-06"
+      },
+      {
+        "sym": "RXRX",
+        "name": "HERSHBERG ROBERT",
+        "role": "director",
+        "type": "exercise+sell",
+        "shares": 25000,
+        "price": 5.0,
+        "total": 125000,
+        "pct": 13.4,
+        "date": "2026-10-06"
+      }
+    ],
+    "KMB": [
+      {
+        "sym": "KMB",
+        "name": "Perry Kirk",
+        "role": "director",
+        "type": "sale",
+        "shares": 48551,
+        "price": 107.935,
+        "total": 5240352,
+        "pct": 100.0,
+        "date": "2026-11-24"
       }
     ],
     "DKNG": [
@@ -4584,17 +4155,39 @@
         "date": "2026-12-15"
       }
     ],
-    "NOW": [
+    "NVDA": [
       {
-        "sym": "NOW",
-        "name": "Canney Jacqueline P",
-        "role": "Chief People & AI Enblmt. Off.",
+        "sym": "NVDA",
+        "name": "Teter Timothy S.",
+        "role": "EVP, General Counsel and Sec",
         "type": "sale",
-        "shares": 474,
-        "price": 93.0,
-        "total": 44082,
-        "pct": 1.6,
-        "date": "2026-11-18"
+        "shares": 30463,
+        "price": 127.2796,
+        "total": 3915374,
+        "pct": 0.2,
+        "date": "2026-12-14"
+      },
+      {
+        "sym": "NVDA",
+        "name": "Kress Colette",
+        "role": "EVP & Chief Financial Officer",
+        "type": "sale",
+        "shares": 7451,
+        "price": 130.8437,
+        "total": 980904,
+        "pct": 0.0,
+        "date": "2026-12-10"
+      },
+      {
+        "sym": "NVDA",
+        "name": "Dabiri John",
+        "role": "director",
+        "type": "sale",
+        "shares": 439,
+        "price": 129.72,
+        "total": 56947,
+        "pct": 2.9,
+        "date": "2026-12-07"
       }
     ],
     "AAPL": [
@@ -4764,50 +4357,470 @@
         "date": "2026-10-20"
       }
     ],
-    "RXRX": [
+    "MORN": [
       {
-        "sym": "RXRX",
-        "name": "Khan Najat",
-        "role": "CEO and President",
+        "sym": "MORN",
+        "name": "Mansueto Joseph D",
+        "role": "Executive Chairman",
         "type": "sale",
-        "shares": 17623,
-        "price": 3.103,
-        "total": 54684,
-        "pct": 0.9,
-        "date": "2026-12-07"
+        "shares": 69,
+        "price": 234.5183,
+        "total": 16474,
+        "pct": 0.0,
+        "date": "2026-12-02"
       },
       {
-        "sym": "RXRX",
-        "name": "Borgeson Blake",
+        "sym": "MORN",
+        "name": "Mansueto Joseph D",
+        "role": "Executive Chairman",
+        "type": "sale",
+        "shares": 5916,
+        "price": 232.5594,
+        "total": 1376290,
+        "pct": 0.1,
+        "date": "2026-12-01"
+      },
+      {
+        "sym": "MORN",
+        "name": "Mansueto Joseph D",
+        "role": "Executive Chairman",
+        "type": "sale",
+        "shares": 96,
+        "price": 234.75,
+        "total": 22536,
+        "pct": 0.0,
+        "date": "2026-11-30"
+      },
+      {
+        "sym": "MORN",
+        "name": "Mansueto Joseph D",
+        "role": "Executive Chairman",
+        "type": "sale",
+        "shares": 6368,
+        "price": 237.3576,
+        "total": 1517801,
+        "pct": 0.0,
+        "date": "2026-11-25"
+      },
+      {
+        "sym": "MORN",
+        "name": "Mansueto Joseph D",
+        "role": "Executive Chairman",
+        "type": "sale",
+        "shares": 7250,
+        "price": 234.1598,
+        "total": 1736408,
+        "pct": 0.0,
+        "date": "2026-11-24"
+      },
+      {
+        "sym": "MORN",
+        "name": "Mansueto Joseph D",
+        "role": "Executive Chairman",
+        "type": "sale",
+        "shares": 7250,
+        "price": 232.8408,
+        "total": 1691036,
+        "pct": 0.1,
+        "date": "2026-11-23"
+      }
+    ],
+    "ODFL": [
+      {
+        "sym": "ODFL",
+        "name": "Stith Thomas A. III",
         "role": "director",
         "type": "sale",
-        "shares": 40000,
-        "price": 3.88,
-        "total": 155200,
-        "pct": 0.7,
-        "date": "2026-11-03"
-      },
+        "shares": 550,
+        "price": 173.83,
+        "total": 95606,
+        "pct": 11.4,
+        "date": "2026-11-13"
+      }
+    ],
+    "MSTR": [
       {
-        "sym": "RXRX",
-        "name": "Borgeson Blake",
-        "role": "director",
-        "type": "sale",
-        "shares": 50000,
-        "price": 4.84,
-        "total": 242000,
-        "pct": 0.8,
-        "date": "2026-10-06"
-      },
-      {
-        "sym": "RXRX",
-        "name": "HERSHBERG ROBERT",
+        "sym": "MSTR",
+        "name": "Patten Jarrod M",
         "role": "director",
         "type": "exercise+sell",
-        "shares": 25000,
-        "price": 5.0,
-        "total": 125000,
-        "pct": 13.4,
+        "shares": 1900,
+        "price": 53.025,
+        "total": 100282,
+        "pct": 3.1,
+        "date": "2026-12-16"
+      },
+      {
+        "sym": "MSTR",
+        "name": "Patten Jarrod M",
+        "role": "director",
+        "type": "exercise+sell",
+        "shares": 950,
+        "price": 57.045,
+        "total": 54193,
+        "pct": 3.2,
+        "date": "2026-12-15"
+      },
+      {
+        "sym": "MSTR",
+        "name": "Patten Jarrod M",
+        "role": "director",
+        "type": "exercise+sell",
+        "shares": 950,
+        "price": 61.355,
+        "total": 58287,
+        "pct": 3.2,
+        "date": "2026-12-11"
+      },
+      {
+        "sym": "MSTR",
+        "name": "Chow Thomas C.",
+        "role": "EVP & General Counsel",
+        "type": "sale",
+        "shares": 906,
+        "price": 64.99,
+        "total": 57717,
+        "pct": 3.0,
+        "date": "2026-12-08"
+      },
+      {
+        "sym": "MSTR",
+        "name": "Patten Jarrod M",
+        "role": "director",
+        "type": "exercise+sell",
+        "shares": 950,
+        "price": 143.0,
+        "total": 135850,
+        "pct": 2.9,
+        "date": "2026-11-04"
+      }
+    ],
+    "PYPL": [
+      {
+        "sym": "PYPL",
+        "name": "Kereere Suzan",
+        "role": "Pres., Payment Serv. & Crypto",
+        "type": "sale",
+        "shares": 3378,
+        "price": 57.9871,
+        "total": 195880,
+        "pct": 9.8,
+        "date": "2026-12-03"
+      },
+      {
+        "sym": "PYPL",
+        "name": "Natali Chris",
+        "role": "SVP, Chief Accounting Officer",
+        "type": "sale",
+        "shares": 424,
+        "price": 57.58,
+        "total": 24414,
+        "pct": 9.6,
+        "date": "2026-12-03"
+      },
+      {
+        "sym": "PYPL",
+        "name": "Keller Frank",
+        "role": "Pres., Checkout Sol. & PayPal",
+        "type": "sale",
+        "shares": 4612,
+        "price": 57.636,
+        "total": 265817,
+        "pct": 10.0,
+        "date": "2026-12-03"
+      }
+    ],
+    "VST": [
+      {
+        "sym": "VST",
+        "name": "Moore Stephanie Zapata",
+        "role": "EVP and General Counsel",
+        "type": "sale",
+        "shares": 200,
+        "price": 150.005,
+        "total": 30001,
+        "pct": 0.2,
+        "date": "2026-12-21"
+      },
+      {
+        "sym": "VST",
+        "name": "Moldovan Kristopher E.",
+        "role": "EVP and CFO",
+        "type": "sale",
+        "shares": 20000,
+        "price": 165.0,
+        "total": 3300000,
+        "pct": 10.0,
+        "date": "2026-10-07"
+      },
+      {
+        "sym": "VST",
+        "name": "HUDSON SCOTT A",
+        "role": "EVP & President Vistra Retail",
+        "type": "sale",
+        "shares": 22222,
+        "price": 160.14,
+        "total": 3558631,
+        "pct": 6.7,
         "date": "2026-10-06"
+      }
+    ],
+    "BABA": [
+      {
+        "sym": "BABA",
+        "name": "Jiang Fan (FJ)",
+        "role": "CEO of Business Group",
+        "type": "sale",
+        "shares": 13579,
+        "price": 10.45,
+        "total": 141901,
+        "pct": 1.1,
+        "date": "2026-12-28"
+      },
+      {
+        "sym": "BABA",
+        "name": "Xu Hong",
+        "role": "Chief Financial Officer",
+        "type": "sale",
+        "shares": 13046,
+        "price": 10.45,
+        "total": 136331,
+        "pct": 1.2,
+        "date": "2026-12-28"
+      },
+      {
+        "sym": "BABA",
+        "name": "Jiang Fang",
+        "role": "Chief People Officer",
+        "type": "sale",
+        "shares": 4889,
+        "price": 10.45,
+        "total": 51090,
+        "pct": 0.1,
+        "date": "2026-12-28"
+      },
+      {
+        "sym": "BABA",
+        "name": "Yu Siying",
+        "role": "General Counsel",
+        "type": "sale",
+        "shares": 6772,
+        "price": 10.45,
+        "total": 70767,
+        "pct": 1.1,
+        "date": "2026-12-28"
+      }
+    ],
+    "NFLX": [
+      {
+        "sym": "NFLX",
+        "name": "Peters Gregory K",
+        "role": "Co-CEO",
+        "type": "sale",
+        "shares": 27312,
+        "price": 63.6186,
+        "total": 1737551,
+        "pct": 18.6,
+        "date": "2026-11-09"
+      },
+      {
+        "sym": "NFLX",
+        "name": "SARANDOS THEODORE A",
+        "role": "Co-CEO",
+        "type": "sale",
+        "shares": 27312,
+        "price": 66.1998,
+        "total": 1808049,
+        "pct": 13.2,
+        "date": "2026-11-04"
+      }
+    ],
+    "AMZN": [
+      {
+        "sym": "AMZN",
+        "name": "Herrington Douglas J",
+        "role": "CEO Worldwide Amazon Stores",
+        "type": "sale",
+        "shares": 1000,
+        "price": 254.52,
+        "total": 254520,
+        "pct": 0.2,
+        "date": "2026-12-01"
+      },
+      {
+        "sym": "AMZN",
+        "name": "Jassy Andrew R",
+        "role": "President and CEO",
+        "type": "sale",
+        "shares": 20000,
+        "price": 251.5436,
+        "total": 5126831,
+        "pct": 0.0,
+        "date": "2026-11-23"
+      },
+      {
+        "sym": "AMZN",
+        "name": "Garman Matthew S",
+        "role": "CEO Amazon Web Services",
+        "type": "sale",
+        "shares": 13934,
+        "price": 252.7204,
+        "total": 3571289,
+        "pct": 1.2,
+        "date": "2026-11-23"
+      }
+    ],
+    "GERN": [
+      {
+        "sym": "GERN",
+        "name": "Williams Timothy",
+        "role": "EVP and Chief Legal Officer",
+        "type": "purchase",
+        "shares": 12000,
+        "price": 0.94,
+        "total": 11280,
+        "pct": 100.0,
+        "date": "2026-11-16"
+      },
+      {
+        "sym": "GERN",
+        "name": "Semerjian Harout",
+        "role": "President & CEO",
+        "type": "purchase",
+        "shares": 53500,
+        "price": 0.95,
+        "total": 50825,
+        "pct": 100.0,
+        "date": "2026-11-13"
+      }
+    ],
+    "AMT": [
+      {
+        "sym": "AMT",
+        "name": "Font Juan",
+        "role": "SVP, Pres. & CEO, CoreSite",
+        "type": "sale",
+        "shares": 592,
+        "price": 189.63,
+        "total": 112261,
+        "pct": 2.1,
+        "date": "2026-10-30"
+      },
+      {
+        "sym": "AMT",
+        "name": "Dowling Ruth T",
+        "role": "EVP, Chief Admin Ofr, GC & Sec",
+        "type": "sale",
+        "shares": 952,
+        "price": 185.81,
+        "total": 176891,
+        "pct": 3.5,
+        "date": "2026-10-29"
+      },
+      {
+        "sym": "AMT",
+        "name": "Dowling Ruth T",
+        "role": "EVP, Chief Admin Ofr, GC & Sec",
+        "type": "sale",
+        "shares": 626,
+        "price": 182.0,
+        "total": 113932,
+        "pct": 2.3,
+        "date": "2026-10-28"
+      },
+      {
+        "sym": "AMT",
+        "name": "Clarke Teresa Hillary",
+        "role": "director",
+        "type": "purchase",
+        "shares": 42,
+        "price": 183.2,
+        "total": 7694,
+        "pct": 0.7,
+        "date": "2026-10-20"
+      }
+    ],
+    "PGR": [
+      {
+        "sym": "PGR",
+        "name": "Broz Steven",
+        "role": "Chief Information Officer",
+        "type": "sale",
+        "shares": 1227,
+        "price": 226.39,
+        "total": 277781,
+        "pct": 4.4,
+        "date": "2026-12-21"
+      },
+      {
+        "sym": "PGR",
+        "name": "Clawson William L. II",
+        "role": "Chief Human Resources Officer",
+        "type": "sale",
+        "shares": 2734,
+        "price": 227.38,
+        "total": 621657,
+        "pct": 14.7,
+        "date": "2026-12-18"
+      },
+      {
+        "sym": "PGR",
+        "name": "Clawson William L. II",
+        "role": "Chief Human Resources Officer",
+        "type": "sale",
+        "shares": 2733,
+        "price": 236.22,
+        "total": 645589,
+        "pct": 12.8,
+        "date": "2026-11-30"
+      },
+      {
+        "sym": "PGR",
+        "name": "Broz Steven",
+        "role": "Chief Information Officer",
+        "type": "sale",
+        "shares": 1225,
+        "price": 233.39,
+        "total": 285903,
+        "pct": 4.3,
+        "date": "2026-11-20"
+      },
+      {
+        "sym": "PGR",
+        "name": "Broz Steven",
+        "role": "Chief Information Officer",
+        "type": "sale",
+        "shares": 1225,
+        "price": 223.32,
+        "total": 273567,
+        "pct": 4.1,
+        "date": "2026-10-22"
+      }
+    ],
+    "NOW": [
+      {
+        "sym": "NOW",
+        "name": "Canney Jacqueline P",
+        "role": "Chief People & AI Enblmt. Off.",
+        "type": "sale",
+        "shares": 474,
+        "price": 93.0,
+        "total": 44082,
+        "pct": 1.6,
+        "date": "2026-11-18"
+      }
+    ],
+    "SBAC": [
+      {
+        "sym": "SBAC",
+        "name": "STOOPS JEFFREY",
+        "role": "director, other: CHAIRMAN",
+        "type": "sale",
+        "shares": 49098,
+        "price": 185.0,
+        "total": 9083130,
+        "pct": 38.8,
+        "date": "2026-12-16"
       }
     ]
   },
@@ -4818,7 +4831,7 @@
       "price": 88.19,
       "change": 0.74,
       "changePct": 0.85,
-      "date": "2027-01-01"
+      "date": "2027-01-02"
     },
     {
       "sector": "Energy",
@@ -4826,7 +4839,7 @@
       "price": 62.74,
       "change": 0.07,
       "changePct": 0.11,
-      "date": "2027-01-01"
+      "date": "2027-01-02"
     },
     {
       "sector": "Consumer Staples",
@@ -4834,7 +4847,7 @@
       "price": 87.88,
       "change": -0.22,
       "changePct": -0.25,
-      "date": "2027-01-01"
+      "date": "2027-01-02"
     },
     {
       "sector": "Materials",
@@ -4842,7 +4855,7 @@
       "price": 48.92,
       "change": -0.21,
       "changePct": -0.43,
-      "date": "2027-01-01"
+      "date": "2027-01-02"
     },
     {
       "sector": "Communication Services",
@@ -4850,7 +4863,7 @@
       "price": 113.92,
       "change": -0.58,
       "changePct": -0.51,
-      "date": "2027-01-01"
+      "date": "2027-01-02"
     },
     {
       "sector": "Healthcare",
@@ -4858,7 +4871,7 @@
       "price": 179.66,
       "change": -1.04,
       "changePct": -0.58,
-      "date": "2027-01-01"
+      "date": "2027-01-02"
     },
     {
       "sector": "Consumer Discretionary",
@@ -4866,7 +4879,7 @@
       "price": 116.83,
       "change": -0.85,
       "changePct": -0.72,
-      "date": "2027-01-01"
+      "date": "2027-01-02"
     },
     {
       "sector": "Utilities",
@@ -4874,7 +4887,7 @@
       "price": 42.62,
       "change": -0.38,
       "changePct": -0.88,
-      "date": "2027-01-01"
+      "date": "2027-01-02"
     },
     {
       "sector": "Financial Services",
@@ -4882,7 +4895,7 @@
       "price": 54.92,
       "change": -0.51,
       "changePct": -0.92,
-      "date": "2027-01-01"
+      "date": "2027-01-02"
     },
     {
       "sector": "Real Estate",
@@ -4890,7 +4903,7 @@
       "price": 43.7,
       "change": -0.59,
       "changePct": -1.33,
-      "date": "2027-01-01"
+      "date": "2027-01-02"
     },
     {
       "sector": "Technology",
@@ -4898,7 +4911,7 @@
       "price": 162.99,
       "change": -2.26,
       "changePct": -1.37,
-      "date": "2027-01-01"
+      "date": "2027-01-02"
     },
     {
       "sector": "Industrials",
@@ -4906,7 +4919,7 @@
       "price": 165.39,
       "change": -2.5,
       "changePct": -1.49,
-      "date": "2027-01-01"
+      "date": "2027-01-02"
     }
   ],
   "macro_events": [
@@ -4965,22 +4978,13 @@
   "grades": {
     "changes": [
       {
-        "sym": "KMX",
+        "sym": "WFC",
         "date": "2026-12-18",
-        "firm": "JP Morgan",
+        "firm": "Oppenheimer",
         "action": "upgrade",
-        "from": "Neutral",
-        "to": "Overweight",
-        "daysAgo": 14
-      },
-      {
-        "sym": "KMX",
-        "date": "2026-12-18",
-        "firm": "UBS",
-        "action": "upgrade",
-        "from": "Neutral",
-        "to": "Buy",
-        "daysAgo": 14
+        "from": "Perform",
+        "to": "Outperform",
+        "daysAgo": 15
       },
       {
         "sym": "ACN",
@@ -4989,7 +4993,7 @@
         "action": "upgrade",
         "from": "Hold",
         "to": "Buy",
-        "daysAgo": 14
+        "daysAgo": 15
       },
       {
         "sym": "ACN",
@@ -4998,16 +5002,25 @@
         "action": "upgrade",
         "from": "Market Perform",
         "to": "Outperform",
-        "daysAgo": 14
+        "daysAgo": 15
       },
       {
-        "sym": "WFC",
+        "sym": "KMX",
         "date": "2026-12-18",
-        "firm": "Oppenheimer",
+        "firm": "JP Morgan",
         "action": "upgrade",
-        "from": "Perform",
-        "to": "Outperform",
-        "daysAgo": 14
+        "from": "Neutral",
+        "to": "Overweight",
+        "daysAgo": 15
+      },
+      {
+        "sym": "KMX",
+        "date": "2026-12-18",
+        "firm": "UBS",
+        "action": "upgrade",
+        "from": "Neutral",
+        "to": "Buy",
+        "daysAgo": 15
       },
       {
         "sym": "WFC",
@@ -5016,7 +5029,7 @@
         "action": "upgrade",
         "from": "Neutral",
         "to": "Overweight",
-        "daysAgo": 15
+        "daysAgo": 16
       },
       {
         "sym": "SPOT",
@@ -5025,16 +5038,7 @@
         "action": "downgrade",
         "from": "Outperform",
         "to": "Peer Perform",
-        "daysAgo": 17
-      },
-      {
-        "sym": "NFLX",
-        "date": "2026-12-11",
-        "firm": "Piper Sandler",
-        "action": "downgrade",
-        "from": "Overweight",
-        "to": "Neutral",
-        "daysAgo": 21
+        "daysAgo": 18
       },
       {
         "sym": "UBER",
@@ -5043,7 +5047,16 @@
         "action": "downgrade",
         "from": "Overweight",
         "to": "Equal Weight",
-        "daysAgo": 21
+        "daysAgo": 22
+      },
+      {
+        "sym": "NFLX",
+        "date": "2026-12-11",
+        "firm": "Piper Sandler",
+        "action": "downgrade",
+        "from": "Overweight",
+        "to": "Neutral",
+        "daysAgo": 22
       },
       {
         "sym": "UPS",
@@ -5052,7 +5065,7 @@
         "action": "downgrade",
         "from": "Neutral",
         "to": "Underweight",
-        "daysAgo": 22
+        "daysAgo": 23
       },
       {
         "sym": "ADP",
@@ -5061,7 +5074,7 @@
         "action": "upgrade",
         "from": "Underweight",
         "to": "Neutral",
-        "daysAgo": 23
+        "daysAgo": 24
       },
       {
         "sym": "ODFL",
@@ -5070,15 +5083,6 @@
         "action": "upgrade",
         "from": "Equal Weight",
         "to": "Overweight",
-        "daysAgo": 23
-      },
-      {
-        "sym": "HOOD",
-        "date": "2026-12-08",
-        "firm": "Rothschild & Co",
-        "action": "upgrade",
-        "from": "Sell",
-        "to": "Neutral",
         "daysAgo": 24
       },
       {
@@ -5088,7 +5092,16 @@
         "action": "downgrade",
         "from": "Buy",
         "to": "Neutral",
-        "daysAgo": 24
+        "daysAgo": 25
+      },
+      {
+        "sym": "HOOD",
+        "date": "2026-12-08",
+        "firm": "Rothschild & Co",
+        "action": "upgrade",
+        "from": "Sell",
+        "to": "Neutral",
+        "daysAgo": 25
       },
       {
         "sym": "UNH",
@@ -5097,7 +5110,7 @@
         "action": "upgrade",
         "from": "Outperform",
         "to": "Strong Buy",
-        "daysAgo": 29
+        "daysAgo": 30
       },
       {
         "sym": "NVO",
@@ -5106,7 +5119,7 @@
         "action": "downgrade",
         "from": "Neutral",
         "to": "Underperform",
-        "daysAgo": 31
+        "daysAgo": 32
       },
       {
         "sym": "PGR",
@@ -5115,7 +5128,7 @@
         "action": "downgrade",
         "from": "Equal Weight",
         "to": "Underweight",
-        "daysAgo": 32
+        "daysAgo": 33
       },
       {
         "sym": "NVDA",
@@ -5124,15 +5137,6 @@
         "action": "upgrade",
         "from": "Hold",
         "to": "Buy",
-        "daysAgo": 38
-      },
-      {
-        "sym": "NVDA",
-        "date": "2026-11-23",
-        "firm": "Bernstein",
-        "action": "upgrade",
-        "from": "Market Perform",
-        "to": "Outperform",
         "daysAgo": 39
       },
       {
@@ -5142,7 +5146,16 @@
         "action": "downgrade",
         "from": "Overweight",
         "to": "Equal Weight",
-        "daysAgo": 39
+        "daysAgo": 40
+      },
+      {
+        "sym": "NVDA",
+        "date": "2026-11-23",
+        "firm": "Bernstein",
+        "action": "upgrade",
+        "from": "Market Perform",
+        "to": "Outperform",
+        "daysAgo": 40
       },
       {
         "sym": "UNH",
@@ -5151,7 +5164,7 @@
         "action": "upgrade",
         "from": "Hold",
         "to": "Buy",
-        "daysAgo": 42
+        "daysAgo": 43
       },
       {
         "sym": "SPXC",
@@ -5160,7 +5173,7 @@
         "action": "upgrade",
         "from": "Hold",
         "to": "Buy",
-        "daysAgo": 46
+        "daysAgo": 47
       },
       {
         "sym": "NVDA",
@@ -5169,7 +5182,7 @@
         "action": "downgrade",
         "from": "Buy",
         "to": "Hold",
-        "daysAgo": 49
+        "daysAgo": 50
       },
       {
         "sym": "NVDA",
@@ -5178,7 +5191,7 @@
         "action": "downgrade",
         "from": "Buy",
         "to": "Hold",
-        "daysAgo": 50
+        "daysAgo": 51
       },
       {
         "sym": "NVDA",
@@ -5187,7 +5200,7 @@
         "action": "downgrade",
         "from": "Outperform",
         "to": "In Line",
-        "daysAgo": 50
+        "daysAgo": 51
       },
       {
         "sym": "NVDA",
@@ -5196,7 +5209,7 @@
         "action": "downgrade",
         "from": "Outperform",
         "to": "Perform",
-        "daysAgo": 50
+        "daysAgo": 51
       },
       {
         "sym": "NVDA",
@@ -5205,7 +5218,7 @@
         "action": "downgrade",
         "from": "Outperform",
         "to": "Market Perform",
-        "daysAgo": 50
+        "daysAgo": 51
       },
       {
         "sym": "NVDA",
@@ -5214,7 +5227,7 @@
         "action": "downgrade",
         "from": "Buy",
         "to": "Hold",
-        "daysAgo": 50
+        "daysAgo": 51
       },
       {
         "sym": "NVDA",
@@ -5223,7 +5236,7 @@
         "action": "downgrade",
         "from": "Outperform",
         "to": "Market Perform",
-        "daysAgo": 50
+        "daysAgo": 51
       },
       {
         "sym": "NVDA",
@@ -5232,7 +5245,7 @@
         "action": "downgrade",
         "from": "Buy",
         "to": "Hold",
-        "daysAgo": 50
+        "daysAgo": 51
       },
       {
         "sym": "NVDA",
@@ -5241,15 +5254,6 @@
         "action": "downgrade",
         "from": "Overweight",
         "to": "Sector Weight",
-        "daysAgo": 50
-      },
-      {
-        "sym": "NVDA",
-        "date": "2026-11-11",
-        "firm": "Baird",
-        "action": "downgrade",
-        "from": "Outperform",
-        "to": "Neutral",
         "daysAgo": 51
       },
       {
@@ -5259,7 +5263,16 @@
         "action": "upgrade",
         "from": "Hold",
         "to": "Buy",
-        "daysAgo": 51
+        "daysAgo": 52
+      },
+      {
+        "sym": "NVDA",
+        "date": "2026-11-11",
+        "firm": "Baird",
+        "action": "downgrade",
+        "from": "Outperform",
+        "to": "Neutral",
+        "daysAgo": 52
       },
       {
         "sym": "DKNG",
@@ -5268,7 +5281,7 @@
         "action": "downgrade",
         "from": "Overweight",
         "to": "Equal Weight",
-        "daysAgo": 52
+        "daysAgo": 53
       },
       {
         "sym": "DKNG",
@@ -5277,7 +5290,7 @@
         "action": "downgrade",
         "from": "Buy",
         "to": "Neutral",
-        "daysAgo": 53
+        "daysAgo": 54
       },
       {
         "sym": "DKNG",
@@ -5286,7 +5299,7 @@
         "action": "downgrade",
         "from": "Buy",
         "to": "Hold",
-        "daysAgo": 53
+        "daysAgo": 54
       },
       {
         "sym": "DKNG",
@@ -5295,7 +5308,7 @@
         "action": "downgrade",
         "from": "Overweight",
         "to": "Neutral",
-        "daysAgo": 53
+        "daysAgo": 54
       },
       {
         "sym": "SWKS",
@@ -5304,7 +5317,7 @@
         "action": "downgrade",
         "from": "Overweight",
         "to": "Equal Weight",
-        "daysAgo": 57
+        "daysAgo": 58
       },
       {
         "sym": "FISV",
@@ -5313,7 +5326,7 @@
         "action": "upgrade",
         "from": "Hold",
         "to": "Buy",
-        "daysAgo": 58
+        "daysAgo": 59
       },
       {
         "sym": "VST",
@@ -5322,7 +5335,7 @@
         "action": "downgrade",
         "from": "Overweight",
         "to": "Sector Weight",
-        "daysAgo": 58
+        "daysAgo": 59
       },
       {
         "sym": "MRVL",
@@ -5331,7 +5344,7 @@
         "action": "downgrade",
         "from": "Buy",
         "to": "Hold",
-        "daysAgo": 59
+        "daysAgo": 60
       },
       {
         "sym": "MRVL",
@@ -5340,7 +5353,7 @@
         "action": "downgrade",
         "from": "Buy",
         "to": "Neutral",
-        "daysAgo": 59
+        "daysAgo": 60
       },
       {
         "sym": "MBLY",
@@ -5349,7 +5362,7 @@
         "action": "downgrade",
         "from": "Buy",
         "to": "Hold",
-        "daysAgo": 63
+        "daysAgo": 64
       },
       {
         "sym": "PYPL",
@@ -5358,7 +5371,7 @@
         "action": "downgrade",
         "from": "Equal Weight",
         "to": "Underweight",
-        "daysAgo": 64
+        "daysAgo": 65
       },
       {
         "sym": "XYZ",
@@ -5367,7 +5380,7 @@
         "action": "downgrade",
         "from": "Overweight",
         "to": "Equal Weight",
-        "daysAgo": 67
+        "daysAgo": 68
       },
       {
         "sym": "IONS",
@@ -5376,7 +5389,7 @@
         "action": "upgrade",
         "from": "Market Perform",
         "to": "Outperform",
-        "daysAgo": 71
+        "daysAgo": 72
       },
       {
         "sym": "NFLX",
@@ -5385,15 +5398,6 @@
         "action": "downgrade",
         "from": "Outperform",
         "to": "Peer Perform",
-        "daysAgo": 71
-      },
-      {
-        "sym": "ACN",
-        "date": "2026-10-21",
-        "firm": "Baird",
-        "action": "downgrade",
-        "from": "Outperform",
-        "to": "Neutral",
         "daysAgo": 72
       },
       {
@@ -5403,7 +5407,7 @@
         "action": "downgrade",
         "from": "Buy",
         "to": "Hold",
-        "daysAgo": 72
+        "daysAgo": 73
       },
       {
         "sym": "MBLY",
@@ -5412,7 +5416,16 @@
         "action": "downgrade",
         "from": "Sector Perform",
         "to": "Underperform",
-        "daysAgo": 72
+        "daysAgo": 73
+      },
+      {
+        "sym": "ACN",
+        "date": "2026-10-21",
+        "firm": "Baird",
+        "action": "downgrade",
+        "from": "Outperform",
+        "to": "Neutral",
+        "daysAgo": 73
       },
       {
         "sym": "AAPL",
@@ -5421,16 +5434,7 @@
         "action": "downgrade",
         "from": "Buy",
         "to": "Hold",
-        "daysAgo": 73
-      },
-      {
-        "sym": "KMX",
-        "date": "2026-10-15",
-        "firm": "B of A Securities",
-        "action": "upgrade",
-        "from": "Underperform",
-        "to": "Buy",
-        "daysAgo": 78
+        "daysAgo": 74
       },
       {
         "sym": "IONS",
@@ -5439,7 +5443,7 @@
         "action": "upgrade",
         "from": "Neutral",
         "to": "Buy",
-        "daysAgo": 78
+        "daysAgo": 79
       },
       {
         "sym": "SPOT",
@@ -5448,7 +5452,16 @@
         "action": "downgrade",
         "from": "Buy",
         "to": "Hold",
-        "daysAgo": 78
+        "daysAgo": 79
+      },
+      {
+        "sym": "KMX",
+        "date": "2026-10-15",
+        "firm": "B of A Securities",
+        "action": "upgrade",
+        "from": "Underperform",
+        "to": "Buy",
+        "daysAgo": 79
       },
       {
         "sym": "FISV",
@@ -5457,7 +5470,7 @@
         "action": "downgrade",
         "from": "Outperform",
         "to": "Perform",
-        "daysAgo": 85
+        "daysAgo": 86
       },
       {
         "sym": "MRVL",
@@ -5466,7 +5479,7 @@
         "action": "upgrade",
         "from": "Hold",
         "to": "Buy",
-        "daysAgo": 86
+        "daysAgo": 87
       },
       {
         "sym": "ODFL",
@@ -5475,7 +5488,7 @@
         "action": "upgrade",
         "from": "Underperform",
         "to": "Peer Perform",
-        "daysAgo": 86
+        "daysAgo": 87
       },
       {
         "sym": "SWKS",
@@ -5484,7 +5497,7 @@
         "action": "upgrade",
         "from": "Neutral",
         "to": "Buy",
-        "daysAgo": 87
+        "daysAgo": 88
       },
       {
         "sym": "WFC",
@@ -5493,7 +5506,7 @@
         "action": "upgrade",
         "from": "Equal Weight",
         "to": "Overweight",
-        "daysAgo": 88
+        "daysAgo": 89
       },
       {
         "sym": "DKNG",
@@ -5502,7 +5515,7 @@
         "action": "upgrade",
         "from": "Neutral",
         "to": "Buy",
-        "daysAgo": 88
+        "daysAgo": 89
       }
     ],
     "consensus": {}
@@ -5519,7 +5532,7 @@
       "amount_mid": 8000,
       "transaction_date": "2026-12-11",
       "disclosure_date": "2026-12-23",
-      "days_ago": 9,
+      "days_ago": 10,
       "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038106.pdf"
     },
     {
@@ -5533,7 +5546,7 @@
       "amount_mid": 8000,
       "transaction_date": "2026-11-27",
       "disclosure_date": "2026-12-22",
-      "days_ago": 10,
+      "days_ago": 11,
       "link": "https://efdsearch.senate.gov/search/view/ptr/9285785f-5c74-4160-b9cb-6a3d8d364f9f/"
     },
     {
@@ -5547,7 +5560,7 @@
       "amount_mid": 8000,
       "transaction_date": "2026-11-10",
       "disclosure_date": "2026-12-22",
-      "days_ago": 10,
+      "days_ago": 11,
       "link": "https://efdsearch.senate.gov/search/view/ptr/9285785f-5c74-4160-b9cb-6a3d8d364f9f/"
     },
     {
@@ -5561,7 +5574,7 @@
       "amount_mid": 8000,
       "transaction_date": "2026-11-19",
       "disclosure_date": "2026-12-22",
-      "days_ago": 10,
+      "days_ago": 11,
       "link": "https://efdsearch.senate.gov/search/view/ptr/faa857d3-c22a-44c7-ad42-79020a0f256c/"
     },
     {
@@ -5575,7 +5588,7 @@
       "amount_mid": 8000,
       "transaction_date": "2026-11-05",
       "disclosure_date": "2026-12-22",
-      "days_ago": 10,
+      "days_ago": 11,
       "link": "https://efdsearch.senate.gov/search/view/ptr/faa857d3-c22a-44c7-ad42-79020a0f256c/"
     },
     {
@@ -5589,7 +5602,7 @@
       "amount_mid": 8000,
       "transaction_date": "2025-12-02",
       "disclosure_date": "2026-12-22",
-      "days_ago": 10,
+      "days_ago": 11,
       "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
     },
     {
@@ -5603,7 +5616,7 @@
       "amount_mid": 8000,
       "transaction_date": "2026-04-14",
       "disclosure_date": "2026-12-22",
-      "days_ago": 10,
+      "days_ago": 11,
       "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
     },
     {
@@ -5617,7 +5630,7 @@
       "amount_mid": 8000,
       "transaction_date": "2025-08-07",
       "disclosure_date": "2026-12-22",
-      "days_ago": 10,
+      "days_ago": 11,
       "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
     },
     {
@@ -5631,7 +5644,7 @@
       "amount_mid": 8000,
       "transaction_date": "2025-05-07",
       "disclosure_date": "2026-12-22",
-      "days_ago": 10,
+      "days_ago": 11,
       "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
     },
     {
@@ -5645,7 +5658,7 @@
       "amount_mid": 8000,
       "transaction_date": "2019-11-27",
       "disclosure_date": "2026-12-22",
-      "days_ago": 10,
+      "days_ago": 11,
       "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
     },
     {
@@ -5659,7 +5672,7 @@
       "amount_mid": 8000,
       "transaction_date": "2025-03-04",
       "disclosure_date": "2026-12-22",
-      "days_ago": 10,
+      "days_ago": 11,
       "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
     },
     {
@@ -5673,7 +5686,7 @@
       "amount_mid": 8000,
       "transaction_date": "2025-05-21",
       "disclosure_date": "2026-12-22",
-      "days_ago": 10,
+      "days_ago": 11,
       "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
     },
     {
@@ -5687,7 +5700,7 @@
       "amount_mid": 8000,
       "transaction_date": "2023-08-25",
       "disclosure_date": "2026-12-22",
-      "days_ago": 10,
+      "days_ago": 11,
       "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
     },
     {
@@ -5701,7 +5714,7 @@
       "amount_mid": 8000,
       "transaction_date": "2023-09-11",
       "disclosure_date": "2026-12-22",
-      "days_ago": 10,
+      "days_ago": 11,
       "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
     },
     {
@@ -5715,7 +5728,7 @@
       "amount_mid": 8000,
       "transaction_date": "2022-03-14",
       "disclosure_date": "2026-12-22",
-      "days_ago": 10,
+      "days_ago": 11,
       "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
     },
     {
@@ -5729,7 +5742,7 @@
       "amount_mid": 8000,
       "transaction_date": "2023-02-23",
       "disclosure_date": "2026-12-22",
-      "days_ago": 10,
+      "days_ago": 11,
       "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
     },
     {
@@ -5743,7 +5756,7 @@
       "amount_mid": 8000,
       "transaction_date": "2026-08-11",
       "disclosure_date": "2026-12-22",
-      "days_ago": 10,
+      "days_ago": 11,
       "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
     },
     {
@@ -5757,7 +5770,7 @@
       "amount_mid": 8000,
       "transaction_date": "2026-05-12",
       "disclosure_date": "2026-12-22",
-      "days_ago": 10,
+      "days_ago": 11,
       "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
     },
     {
@@ -5771,7 +5784,7 @@
       "amount_mid": 8000,
       "transaction_date": "2026-08-12",
       "disclosure_date": "2026-12-22",
-      "days_ago": 10,
+      "days_ago": 11,
       "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
     },
     {
@@ -5785,7 +5798,7 @@
       "amount_mid": 8000,
       "transaction_date": "2026-05-14",
       "disclosure_date": "2026-12-22",
-      "days_ago": 10,
+      "days_ago": 11,
       "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
     },
     {
@@ -5799,7 +5812,7 @@
       "amount_mid": 8000,
       "transaction_date": "2026-09-23",
       "disclosure_date": "2026-12-22",
-      "days_ago": 10,
+      "days_ago": 11,
       "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
     },
     {
@@ -5813,7 +5826,7 @@
       "amount_mid": 8000,
       "transaction_date": "2023-10-26",
       "disclosure_date": "2026-12-22",
-      "days_ago": 10,
+      "days_ago": 11,
       "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
     },
     {
@@ -5827,7 +5840,7 @@
       "amount_mid": 8000,
       "transaction_date": "2026-04-14",
       "disclosure_date": "2026-12-22",
-      "days_ago": 10,
+      "days_ago": 11,
       "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
     },
     {
@@ -5841,7 +5854,7 @@
       "amount_mid": 8000,
       "transaction_date": "2025-11-12",
       "disclosure_date": "2026-12-22",
-      "days_ago": 10,
+      "days_ago": 11,
       "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
     },
     {
@@ -5855,7 +5868,7 @@
       "amount_mid": 8000,
       "transaction_date": "2025-10-30",
       "disclosure_date": "2026-12-22",
-      "days_ago": 10,
+      "days_ago": 11,
       "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
     },
     {
@@ -5869,7 +5882,7 @@
       "amount_mid": 8000,
       "transaction_date": "2025-01-09",
       "disclosure_date": "2026-12-22",
-      "days_ago": 10,
+      "days_ago": 11,
       "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
     },
     {
@@ -5883,7 +5896,7 @@
       "amount_mid": 8000,
       "transaction_date": "2025-07-03",
       "disclosure_date": "2026-12-22",
-      "days_ago": 10,
+      "days_ago": 11,
       "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
     },
     {
@@ -5897,7 +5910,7 @@
       "amount_mid": 8000,
       "transaction_date": "2025-07-14",
       "disclosure_date": "2026-12-22",
-      "days_ago": 10,
+      "days_ago": 11,
       "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
     },
     {
@@ -5911,7 +5924,7 @@
       "amount_mid": 8000,
       "transaction_date": "2023-09-08",
       "disclosure_date": "2026-12-22",
-      "days_ago": 10,
+      "days_ago": 11,
       "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
     },
     {
@@ -5925,7 +5938,7 @@
       "amount_mid": 8000,
       "transaction_date": "2023-08-04",
       "disclosure_date": "2026-12-22",
-      "days_ago": 10,
+      "days_ago": 11,
       "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
     },
     {
@@ -5939,7 +5952,7 @@
       "amount_mid": 8000,
       "transaction_date": "2024-05-23",
       "disclosure_date": "2026-12-22",
-      "days_ago": 10,
+      "days_ago": 11,
       "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
     },
     {
@@ -5953,7 +5966,7 @@
       "amount_mid": 8000,
       "transaction_date": "2026-09-04",
       "disclosure_date": "2026-12-22",
-      "days_ago": 10,
+      "days_ago": 11,
       "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
     },
     {
@@ -5967,7 +5980,7 @@
       "amount_mid": 8000,
       "transaction_date": "2026-11-03",
       "disclosure_date": "2026-12-22",
-      "days_ago": 10,
+      "days_ago": 11,
       "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
     },
     {
@@ -5981,7 +5994,7 @@
       "amount_mid": 8000,
       "transaction_date": "2019-08-23",
       "disclosure_date": "2026-12-22",
-      "days_ago": 10,
+      "days_ago": 11,
       "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
     },
     {
@@ -5995,7 +6008,7 @@
       "amount_mid": 8000,
       "transaction_date": "2026-04-24",
       "disclosure_date": "2026-12-22",
-      "days_ago": 10,
+      "days_ago": 11,
       "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
     },
     {
@@ -6009,7 +6022,7 @@
       "amount_mid": 8000,
       "transaction_date": "2025-04-08",
       "disclosure_date": "2026-12-22",
-      "days_ago": 10,
+      "days_ago": 11,
       "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
     },
     {
@@ -6023,7 +6036,7 @@
       "amount_mid": 8000,
       "transaction_date": "2025-04-30",
       "disclosure_date": "2026-12-22",
-      "days_ago": 10,
+      "days_ago": 11,
       "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
     },
     {
@@ -6037,7 +6050,7 @@
       "amount_mid": 8000,
       "transaction_date": "2026-03-02",
       "disclosure_date": "2026-12-22",
-      "days_ago": 10,
+      "days_ago": 11,
       "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
     },
     {
@@ -6051,7 +6064,7 @@
       "amount_mid": 8000,
       "transaction_date": "2022-08-30",
       "disclosure_date": "2026-12-22",
-      "days_ago": 10,
+      "days_ago": 11,
       "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
     },
     {
@@ -6065,7 +6078,7 @@
       "amount_mid": 8000,
       "transaction_date": "2026-02-27",
       "disclosure_date": "2026-12-22",
-      "days_ago": 10,
+      "days_ago": 11,
       "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
     },
     {
@@ -6079,7 +6092,7 @@
       "amount_mid": 8000,
       "transaction_date": "2020-03-05",
       "disclosure_date": "2026-12-22",
-      "days_ago": 10,
+      "days_ago": 11,
       "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
     },
     {
@@ -6093,7 +6106,7 @@
       "amount_mid": 8000,
       "transaction_date": "2020-04-16",
       "disclosure_date": "2026-12-22",
-      "days_ago": 10,
+      "days_ago": 11,
       "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
     },
     {
@@ -6107,7 +6120,7 @@
       "amount_mid": 8000,
       "transaction_date": "2025-07-25",
       "disclosure_date": "2026-12-22",
-      "days_ago": 10,
+      "days_ago": 11,
       "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
     },
     {
@@ -6121,7 +6134,7 @@
       "amount_mid": 8000,
       "transaction_date": "2025-07-03",
       "disclosure_date": "2026-12-22",
-      "days_ago": 10,
+      "days_ago": 11,
       "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
     },
     {
@@ -6135,7 +6148,7 @@
       "amount_mid": 8000,
       "transaction_date": "2025-07-14",
       "disclosure_date": "2026-12-22",
-      "days_ago": 10,
+      "days_ago": 11,
       "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
     },
     {
@@ -6149,7 +6162,7 @@
       "amount_mid": 8000,
       "transaction_date": "2023-02-01",
       "disclosure_date": "2026-12-22",
-      "days_ago": 10,
+      "days_ago": 11,
       "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
     },
     {
@@ -6163,7 +6176,7 @@
       "amount_mid": 8000,
       "transaction_date": "2023-01-30",
       "disclosure_date": "2026-12-22",
-      "days_ago": 10,
+      "days_ago": 11,
       "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
     },
     {
@@ -6177,7 +6190,7 @@
       "amount_mid": 8000,
       "transaction_date": "2026-06-23",
       "disclosure_date": "2026-12-22",
-      "days_ago": 10,
+      "days_ago": 11,
       "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
     },
     {
@@ -6191,7 +6204,7 @@
       "amount_mid": 8000,
       "transaction_date": "2026-04-17",
       "disclosure_date": "2026-12-22",
-      "days_ago": 10,
+      "days_ago": 11,
       "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
     },
     {
@@ -6205,7 +6218,7 @@
       "amount_mid": 8000,
       "transaction_date": "2026-04-28",
       "disclosure_date": "2026-12-22",
-      "days_ago": 10,
+      "days_ago": 11,
       "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
     },
     {
@@ -6219,7 +6232,7 @@
       "amount_mid": 8000,
       "transaction_date": "2025-12-19",
       "disclosure_date": "2026-12-22",
-      "days_ago": 10,
+      "days_ago": 11,
       "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
     },
     {
@@ -6233,7 +6246,7 @@
       "amount_mid": 8000,
       "transaction_date": "2025-03-14",
       "disclosure_date": "2026-12-22",
-      "days_ago": 10,
+      "days_ago": 11,
       "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
     },
     {
@@ -6247,7 +6260,7 @@
       "amount_mid": 8000,
       "transaction_date": "2025-02-21",
       "disclosure_date": "2026-12-22",
-      "days_ago": 10,
+      "days_ago": 11,
       "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
     },
     {
@@ -6261,7 +6274,7 @@
       "amount_mid": 8000,
       "transaction_date": "2025-04-02",
       "disclosure_date": "2026-12-22",
-      "days_ago": 10,
+      "days_ago": 11,
       "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
     },
     {
@@ -6275,7 +6288,7 @@
       "amount_mid": 8000,
       "transaction_date": "2026-10-30",
       "disclosure_date": "2026-12-22",
-      "days_ago": 10,
+      "days_ago": 11,
       "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
     },
     {
@@ -6289,7 +6302,7 @@
       "amount_mid": 8000,
       "transaction_date": "2026-06-09",
       "disclosure_date": "2026-12-22",
-      "days_ago": 10,
+      "days_ago": 11,
       "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
     },
     {
@@ -6303,7 +6316,7 @@
       "amount_mid": 8000,
       "transaction_date": "2026-06-22",
       "disclosure_date": "2026-12-22",
-      "days_ago": 10,
+      "days_ago": 11,
       "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
     },
     {
@@ -6317,7 +6330,7 @@
       "amount_mid": 8000,
       "transaction_date": "2026-06-30",
       "disclosure_date": "2026-12-22",
-      "days_ago": 10,
+      "days_ago": 11,
       "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
     },
     {
@@ -6331,7 +6344,7 @@
       "amount_mid": 8000,
       "transaction_date": "2026-07-07",
       "disclosure_date": "2026-12-22",
-      "days_ago": 10,
+      "days_ago": 11,
       "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
     },
     {
@@ -6345,7 +6358,7 @@
       "amount_mid": 8000,
       "transaction_date": "2026-04-24",
       "disclosure_date": "2026-12-22",
-      "days_ago": 10,
+      "days_ago": 11,
       "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
     },
     {
@@ -6359,7 +6372,7 @@
       "amount_mid": 8000,
       "transaction_date": "2026-03-23",
       "disclosure_date": "2026-12-22",
-      "days_ago": 10,
+      "days_ago": 11,
       "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
     },
     {
@@ -6373,7 +6386,7 @@
       "amount_mid": 8000,
       "transaction_date": "2026-06-23",
       "disclosure_date": "2026-12-22",
-      "days_ago": 10,
+      "days_ago": 11,
       "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
     },
     {
@@ -6387,7 +6400,7 @@
       "amount_mid": 8000,
       "transaction_date": "2026-06-09",
       "disclosure_date": "2026-12-22",
-      "days_ago": 10,
+      "days_ago": 11,
       "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
     },
     {
@@ -6401,7 +6414,7 @@
       "amount_mid": 8000,
       "transaction_date": "2026-06-22",
       "disclosure_date": "2026-12-22",
-      "days_ago": 10,
+      "days_ago": 11,
       "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
     },
     {
@@ -6415,7 +6428,7 @@
       "amount_mid": 8000,
       "transaction_date": "2026-07-31",
       "disclosure_date": "2026-12-22",
-      "days_ago": 10,
+      "days_ago": 11,
       "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
     },
     {
@@ -6429,7 +6442,7 @@
       "amount_mid": 8000,
       "transaction_date": "2025-11-19",
       "disclosure_date": "2026-12-22",
-      "days_ago": 10,
+      "days_ago": 11,
       "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
     },
     {
@@ -6443,7 +6456,7 @@
       "amount_mid": 8000,
       "transaction_date": "2025-09-17",
       "disclosure_date": "2026-12-22",
-      "days_ago": 10,
+      "days_ago": 11,
       "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
     },
     {
@@ -6457,7 +6470,7 @@
       "amount_mid": 8000,
       "transaction_date": "2025-04-14",
       "disclosure_date": "2026-12-22",
-      "days_ago": 10,
+      "days_ago": 11,
       "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
     },
     {
@@ -6471,7 +6484,7 @@
       "amount_mid": 8000,
       "transaction_date": "2026-07-22",
       "disclosure_date": "2026-12-22",
-      "days_ago": 10,
+      "days_ago": 11,
       "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
     },
     {
@@ -6485,7 +6498,7 @@
       "amount_mid": 8000,
       "transaction_date": "2025-08-07",
       "disclosure_date": "2026-12-22",
-      "days_ago": 10,
+      "days_ago": 11,
       "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
     },
     {
@@ -6499,7 +6512,7 @@
       "amount_mid": 8000,
       "transaction_date": "2024-11-13",
       "disclosure_date": "2026-12-22",
-      "days_ago": 10,
+      "days_ago": 11,
       "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
     },
     {
@@ -6513,7 +6526,7 @@
       "amount_mid": 8000,
       "transaction_date": "2024-10-07",
       "disclosure_date": "2026-12-22",
-      "days_ago": 10,
+      "days_ago": 11,
       "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
     },
     {
@@ -6527,7 +6540,7 @@
       "amount_mid": 8000,
       "transaction_date": "2024-09-27",
       "disclosure_date": "2026-12-22",
-      "days_ago": 10,
+      "days_ago": 11,
       "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
     },
     {
@@ -6541,7 +6554,7 @@
       "amount_mid": 8000,
       "transaction_date": "2021-03-30",
       "disclosure_date": "2026-12-22",
-      "days_ago": 10,
+      "days_ago": 11,
       "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
     },
     {
@@ -6555,7 +6568,7 @@
       "amount_mid": 8000,
       "transaction_date": "2021-02-25",
       "disclosure_date": "2026-12-22",
-      "days_ago": 10,
+      "days_ago": 11,
       "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
     },
     {
@@ -6569,7 +6582,7 @@
       "amount_mid": 8000,
       "transaction_date": "2026-05-14",
       "disclosure_date": "2026-12-22",
-      "days_ago": 10,
+      "days_ago": 11,
       "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
     },
     {
@@ -6583,7 +6596,7 @@
       "amount_mid": 8000,
       "transaction_date": "2026-08-20",
       "disclosure_date": "2026-12-22",
-      "days_ago": 10,
+      "days_ago": 11,
       "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
     },
     {
@@ -6597,7 +6610,7 @@
       "amount_mid": 8000,
       "transaction_date": "2026-11-12",
       "disclosure_date": "2026-12-22",
-      "days_ago": 10,
+      "days_ago": 11,
       "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
     },
     {
@@ -6611,7 +6624,7 @@
       "amount_mid": 8000,
       "transaction_date": "2020-06-17",
       "disclosure_date": "2026-12-22",
-      "days_ago": 10,
+      "days_ago": 11,
       "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
     },
     {
@@ -6625,7 +6638,7 @@
       "amount_mid": 8000,
       "transaction_date": "2025-02-21",
       "disclosure_date": "2026-12-22",
-      "days_ago": 10,
+      "days_ago": 11,
       "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
     },
     {
@@ -6639,7 +6652,7 @@
       "amount_mid": 8000,
       "transaction_date": "2025-10-30",
       "disclosure_date": "2026-12-22",
-      "days_ago": 10,
+      "days_ago": 11,
       "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
     },
     {
@@ -6653,7 +6666,7 @@
       "amount_mid": 8000,
       "transaction_date": "2025-11-12",
       "disclosure_date": "2026-12-22",
-      "days_ago": 10,
+      "days_ago": 11,
       "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
     },
     {
@@ -6667,7 +6680,7 @@
       "amount_mid": 8000,
       "transaction_date": "2025-12-19",
       "disclosure_date": "2026-12-22",
-      "days_ago": 10,
+      "days_ago": 11,
       "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
     },
     {
@@ -6681,7 +6694,7 @@
       "amount_mid": 8000,
       "transaction_date": "2026-02-05",
       "disclosure_date": "2026-12-22",
-      "days_ago": 10,
+      "days_ago": 11,
       "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
     },
     {
@@ -6695,7 +6708,7 @@
       "amount_mid": 8000,
       "transaction_date": "2025-01-24",
       "disclosure_date": "2026-12-22",
-      "days_ago": 10,
+      "days_ago": 11,
       "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
     },
     {
@@ -6709,7 +6722,7 @@
       "amount_mid": 8000,
       "transaction_date": "2025-01-09",
       "disclosure_date": "2026-12-22",
-      "days_ago": 10,
+      "days_ago": 11,
       "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
     },
     {
@@ -6723,7 +6736,7 @@
       "amount_mid": 8000,
       "transaction_date": "2023-03-30",
       "disclosure_date": "2026-12-22",
-      "days_ago": 10,
+      "days_ago": 11,
       "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
     },
     {
@@ -6737,7 +6750,7 @@
       "amount_mid": 8000,
       "transaction_date": "2023-04-03",
       "disclosure_date": "2026-12-22",
-      "days_ago": 10,
+      "days_ago": 11,
       "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
     },
     {
@@ -6751,7 +6764,7 @@
       "amount_mid": 8000,
       "transaction_date": "2024-06-14",
       "disclosure_date": "2026-12-22",
-      "days_ago": 10,
+      "days_ago": 11,
       "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
     },
     {
@@ -6765,7 +6778,7 @@
       "amount_mid": 8000,
       "transaction_date": "2024-11-13",
       "disclosure_date": "2026-12-22",
-      "days_ago": 10,
+      "days_ago": 11,
       "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
     },
     {
@@ -6779,7 +6792,7 @@
       "amount_mid": 8000,
       "transaction_date": "2024-02-22",
       "disclosure_date": "2026-12-22",
-      "days_ago": 10,
+      "days_ago": 11,
       "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
     },
     {
@@ -6793,7 +6806,7 @@
       "amount_mid": 8000,
       "transaction_date": "2024-01-31",
       "disclosure_date": "2026-12-22",
-      "days_ago": 10,
+      "days_ago": 11,
       "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
     },
     {
@@ -6807,7 +6820,7 @@
       "amount_mid": 8000,
       "transaction_date": "2023-09-12",
       "disclosure_date": "2026-12-22",
-      "days_ago": 10,
+      "days_ago": 11,
       "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
     },
     {
@@ -6821,7 +6834,7 @@
       "amount_mid": 8000,
       "transaction_date": "2023-03-20",
       "disclosure_date": "2026-12-22",
-      "days_ago": 10,
+      "days_ago": 11,
       "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
     },
     {
@@ -6835,7 +6848,7 @@
       "amount_mid": 8000,
       "transaction_date": "2022-11-30",
       "disclosure_date": "2026-12-22",
-      "days_ago": 10,
+      "days_ago": 11,
       "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
     },
     {
@@ -6849,7 +6862,7 @@
       "amount_mid": 8000,
       "transaction_date": "2026-10-20",
       "disclosure_date": "2026-12-22",
-      "days_ago": 10,
+      "days_ago": 11,
       "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
     },
     {
@@ -6863,7 +6876,7 @@
       "amount_mid": 8000,
       "transaction_date": "2026-11-12",
       "disclosure_date": "2026-12-22",
-      "days_ago": 10,
+      "days_ago": 11,
       "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
     },
     {
@@ -6877,7 +6890,7 @@
       "amount_mid": 8000,
       "transaction_date": "2026-06-30",
       "disclosure_date": "2026-12-22",
-      "days_ago": 10,
+      "days_ago": 11,
       "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
     },
     {
@@ -6891,7 +6904,7 @@
       "amount_mid": 8000,
       "transaction_date": "2021-05-10",
       "disclosure_date": "2026-12-22",
-      "days_ago": 10,
+      "days_ago": 11,
       "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
     },
     {
@@ -6905,7 +6918,7 @@
       "amount_mid": 8000,
       "transaction_date": "2026-07-31",
       "disclosure_date": "2026-12-22",
-      "days_ago": 10,
+      "days_ago": 11,
       "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
     },
     {
@@ -6919,7 +6932,7 @@
       "amount_mid": 8000,
       "transaction_date": "2026-07-07",
       "disclosure_date": "2026-12-22",
-      "days_ago": 10,
+      "days_ago": 11,
       "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
     },
     {
@@ -6933,7 +6946,7 @@
       "amount_mid": 8000,
       "transaction_date": "2026-07-22",
       "disclosure_date": "2026-12-22",
-      "days_ago": 10,
+      "days_ago": 11,
       "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
     },
     {
@@ -6947,7 +6960,7 @@
       "amount_mid": 32500,
       "transaction_date": "2026-12-01",
       "disclosure_date": "2026-12-15",
-      "days_ago": 17,
+      "days_ago": 18,
       "link": "https://efdsearch.senate.gov/search/view/ptr/8025fb1f-7af2-4781-8bfc-4e6baa319996/"
     },
     {
@@ -6961,7 +6974,7 @@
       "amount_mid": 8000,
       "transaction_date": "2026-11-05",
       "disclosure_date": "2026-11-25",
-      "days_ago": 37,
+      "days_ago": 38,
       "link": "https://efdsearch.senate.gov/search/view/ptr/99dc7269-2f99-4c8b-8d0c-a3a91328af84/"
     },
     {
@@ -6975,7 +6988,7 @@
       "amount_mid": 8000,
       "transaction_date": "2026-11-07",
       "disclosure_date": "2026-11-25",
-      "days_ago": 37,
+      "days_ago": 38,
       "link": "https://efdsearch.senate.gov/search/view/ptr/99dc7269-2f99-4c8b-8d0c-a3a91328af84/"
     },
     {
@@ -6989,7 +7002,7 @@
       "amount_mid": 8000,
       "transaction_date": "2026-11-09",
       "disclosure_date": "2026-11-25",
-      "days_ago": 37,
+      "days_ago": 38,
       "link": "https://efdsearch.senate.gov/search/view/ptr/99dc7269-2f99-4c8b-8d0c-a3a91328af84/"
     },
     {
@@ -7003,7 +7016,7 @@
       "amount_mid": 8000,
       "transaction_date": "2026-10-21",
       "disclosure_date": "2026-11-04",
-      "days_ago": 58,
+      "days_ago": 59,
       "link": "https://efdsearch.senate.gov/search/view/ptr/a89c0c6b-4c12-4955-98f9-3a54ca52d8a3/"
     },
     {
@@ -7017,7 +7030,7 @@
       "amount_mid": 8000,
       "transaction_date": "2026-10-15",
       "disclosure_date": "2026-11-02",
-      "days_ago": 60,
+      "days_ago": 61,
       "link": "https://efdsearch.senate.gov/search/view/ptr/02b5fe88-e8e1-4ef3-b6b5-6a46b420fb3c/"
     },
     {
@@ -7031,7 +7044,7 @@
       "amount_mid": 32500,
       "transaction_date": "2026-08-11",
       "disclosure_date": "2026-09-09",
-      "days_ago": 114,
+      "days_ago": 115,
       "link": "https://efdsearch.senate.gov/search/view/ptr/e5144197-e49c-4f74-bec4-19f1f3124668/"
     },
     {
@@ -7045,7 +7058,7 @@
       "amount_mid": 32500,
       "transaction_date": "2026-08-13",
       "disclosure_date": "2026-09-02",
-      "days_ago": 121,
+      "days_ago": 122,
       "link": "https://efdsearch.senate.gov/search/view/ptr/f8d003c0-ca1e-4c39-9d66-632d220180e1/"
     },
     {
@@ -7059,7 +7072,7 @@
       "amount_mid": 8000,
       "transaction_date": "2025-11-21",
       "disclosure_date": "2026-08-24",
-      "days_ago": 130,
+      "days_ago": 131,
       "link": "https://efdsearch.senate.gov/search/view/ptr/51455bcd-4966-4e77-b481-09897ada81ae/"
     },
     {
@@ -7073,7 +7086,7 @@
       "amount_mid": 8000,
       "transaction_date": "2025-04-16",
       "disclosure_date": "2026-08-20",
-      "days_ago": 134,
+      "days_ago": 135,
       "link": "https://efdsearch.senate.gov/search/view/ptr/f727289a-4d72-4c90-a3ea-63d5bcd23398/"
     },
     {
@@ -7087,7 +7100,7 @@
       "amount_mid": 8000,
       "transaction_date": "2025-04-22",
       "disclosure_date": "2026-08-20",
-      "days_ago": 134,
+      "days_ago": 135,
       "link": "https://efdsearch.senate.gov/search/view/ptr/f727289a-4d72-4c90-a3ea-63d5bcd23398/"
     },
     {
@@ -7101,7 +7114,7 @@
       "amount_mid": 8000,
       "transaction_date": "2026-07-30",
       "disclosure_date": "2026-08-17",
-      "days_ago": 137,
+      "days_ago": 138,
       "link": "https://efdsearch.senate.gov/search/view/ptr/4184cc9a-78e0-45f3-84f7-642011e6ff98/"
     },
     {
@@ -7115,7 +7128,7 @@
       "amount_mid": 8000,
       "transaction_date": "2026-07-30",
       "disclosure_date": "2026-08-17",
-      "days_ago": 137,
+      "days_ago": 138,
       "link": "https://efdsearch.senate.gov/search/view/ptr/4a558db2-e492-4e8f-8a28-7b703a5c8e08/"
     },
     {
@@ -7129,7 +7142,7 @@
       "amount_mid": 32500,
       "transaction_date": "2025-04-15",
       "disclosure_date": "2026-08-05",
-      "days_ago": 149,
+      "days_ago": 150,
       "link": "https://efdsearch.senate.gov/search/view/ptr/014817f0-9809-457f-8ac5-048948608e02/"
     },
     {
@@ -7143,7 +7156,7 @@
       "amount_mid": 32500,
       "transaction_date": "2025-04-15",
       "disclosure_date": "2026-08-05",
-      "days_ago": 149,
+      "days_ago": 150,
       "link": "https://efdsearch.senate.gov/search/view/ptr/014817f0-9809-457f-8ac5-048948608e02/"
     },
     {
@@ -7157,7 +7170,7 @@
       "amount_mid": 8000,
       "transaction_date": "2024-05-08",
       "disclosure_date": "2026-08-05",
-      "days_ago": 149,
+      "days_ago": 150,
       "link": "https://efdsearch.senate.gov/search/view/ptr/0a25588d-a3f8-4ed6-971a-706097f78e3a/"
     },
     {
@@ -7171,7 +7184,7 @@
       "amount_mid": 175000,
       "transaction_date": "2024-05-03",
       "disclosure_date": "2026-08-05",
-      "days_ago": 149,
+      "days_ago": 150,
       "link": "https://efdsearch.senate.gov/search/view/ptr/0a25588d-a3f8-4ed6-971a-706097f78e3a/"
     },
     {
@@ -7185,7 +7198,7 @@
       "amount_mid": 32500,
       "transaction_date": "2025-10-07",
       "disclosure_date": "2026-08-05",
-      "days_ago": 149,
+      "days_ago": 150,
       "link": "https://efdsearch.senate.gov/search/view/ptr/1a5e6752-653a-4b11-82b6-efd51d466bb6/"
     },
     {
@@ -7199,7 +7212,7 @@
       "amount_mid": 32500,
       "transaction_date": "2025-10-07",
       "disclosure_date": "2026-08-05",
-      "days_ago": 149,
+      "days_ago": 150,
       "link": "https://efdsearch.senate.gov/search/view/ptr/1a5e6752-653a-4b11-82b6-efd51d466bb6/"
     },
     {
@@ -7213,7 +7226,7 @@
       "amount_mid": 32500,
       "transaction_date": "2024-08-26",
       "disclosure_date": "2026-08-05",
-      "days_ago": 149,
+      "days_ago": 150,
       "link": "https://efdsearch.senate.gov/search/view/ptr/2758f09a-fda9-4fb4-a465-270173a8125d/"
     },
     {
@@ -7227,7 +7240,7 @@
       "amount_mid": 32500,
       "transaction_date": "2024-08-26",
       "disclosure_date": "2026-08-05",
-      "days_ago": 149,
+      "days_ago": 150,
       "link": "https://efdsearch.senate.gov/search/view/ptr/2758f09a-fda9-4fb4-a465-270173a8125d/"
     },
     {
@@ -7241,7 +7254,7 @@
       "amount_mid": 32500,
       "transaction_date": "2024-10-29",
       "disclosure_date": "2026-08-05",
-      "days_ago": 149,
+      "days_ago": 150,
       "link": "https://efdsearch.senate.gov/search/view/ptr/2b076d77-6bc1-4b67-8be9-8f45a787479f/"
     },
     {
@@ -7255,7 +7268,7 @@
       "amount_mid": 32500,
       "transaction_date": "2024-10-29",
       "disclosure_date": "2026-08-05",
-      "days_ago": 149,
+      "days_ago": 150,
       "link": "https://efdsearch.senate.gov/search/view/ptr/2b076d77-6bc1-4b67-8be9-8f45a787479f/"
     },
     {
@@ -7269,7 +7282,7 @@
       "amount_mid": 32500,
       "transaction_date": "2024-03-12",
       "disclosure_date": "2026-08-05",
-      "days_ago": 149,
+      "days_ago": 150,
       "link": "https://efdsearch.senate.gov/search/view/ptr/548cacbf-7cf2-42cb-9f23-71250938caae/"
     },
     {
@@ -7283,7 +7296,7 @@
       "amount_mid": 8000,
       "transaction_date": "2024-03-12",
       "disclosure_date": "2026-08-05",
-      "days_ago": 149,
+      "days_ago": 150,
       "link": "https://efdsearch.senate.gov/search/view/ptr/548cacbf-7cf2-42cb-9f23-71250938caae/"
     },
     {
@@ -7297,7 +7310,7 @@
       "amount_mid": 75000,
       "transaction_date": "2025-12-17",
       "disclosure_date": "2026-08-05",
-      "days_ago": 149,
+      "days_ago": 150,
       "link": "https://efdsearch.senate.gov/search/view/ptr/57cf1745-e3dd-4afd-8685-228153848631/"
     },
     {
@@ -7311,7 +7324,7 @@
       "amount_mid": 32500,
       "transaction_date": "2024-10-29",
       "disclosure_date": "2026-08-05",
-      "days_ago": 149,
+      "days_ago": 150,
       "link": "https://efdsearch.senate.gov/search/view/ptr/cce52b36-d00c-4710-a8ee-e84893fb4be1/"
     },
     {
@@ -7325,7 +7338,7 @@
       "amount_mid": 32500,
       "transaction_date": "2024-10-29",
       "disclosure_date": "2026-08-05",
-      "days_ago": 149,
+      "days_ago": 150,
       "link": "https://efdsearch.senate.gov/search/view/ptr/cce52b36-d00c-4710-a8ee-e84893fb4be1/"
     },
     {
@@ -7339,7 +7352,7 @@
       "amount_mid": 32500,
       "transaction_date": "2025-01-10",
       "disclosure_date": "2026-08-05",
-      "days_ago": 149,
+      "days_ago": 150,
       "link": "https://efdsearch.senate.gov/search/view/ptr/d1afafd0-a78f-44ef-ae47-da99dfb01317/"
     },
     {
@@ -7353,7 +7366,7 @@
       "amount_mid": 32500,
       "transaction_date": "2025-01-10",
       "disclosure_date": "2026-08-05",
-      "days_ago": 149,
+      "days_ago": 150,
       "link": "https://efdsearch.senate.gov/search/view/ptr/d1afafd0-a78f-44ef-ae47-da99dfb01317/"
     },
     {
@@ -7367,7 +7380,7 @@
       "amount_mid": 32500,
       "transaction_date": "2026-07-21",
       "disclosure_date": "2026-08-04",
-      "days_ago": 150,
+      "days_ago": 151,
       "link": "https://efdsearch.senate.gov/search/view/ptr/60c01547-0cf9-46c6-9ce6-f0102f5941f6/"
     },
     {
@@ -7381,7 +7394,7 @@
       "amount_mid": 8000,
       "transaction_date": "2026-03-30",
       "disclosure_date": "2026-07-21",
-      "days_ago": 164,
+      "days_ago": 165,
       "link": "https://efdsearch.senate.gov/search/view/ptr/fda235b3-bad7-4637-8fa1-053f354d929c/"
     },
     {
@@ -7395,7 +7408,7 @@
       "amount_mid": 8000,
       "transaction_date": "2026-03-27",
       "disclosure_date": "2026-07-21",
-      "days_ago": 164,
+      "days_ago": 165,
       "link": "https://efdsearch.senate.gov/search/view/ptr/fda235b3-bad7-4637-8fa1-053f354d929c/"
     },
     {
@@ -7409,7 +7422,7 @@
       "amount_mid": 32500,
       "transaction_date": "2026-03-27",
       "disclosure_date": "2026-07-21",
-      "days_ago": 164,
+      "days_ago": 165,
       "link": "https://efdsearch.senate.gov/search/view/ptr/fda235b3-bad7-4637-8fa1-053f354d929c/"
     }
   ],
